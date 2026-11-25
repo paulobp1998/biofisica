@@ -56,9 +56,8 @@ const TOPICS_DATA = [
 // CONTROLO DE ACESSO DO DOCENTE POR TÓPICO
 // =========================================================================
 // Define quais os tópicos atualmente acessíveis aos estudantes (1 a 5).
-// Tópicos 1 a 4 ativos e disponibilizados (200 questões cada).
-// Tópico 5 temporariamente bloqueado pelo docente.
-const UNLOCKED_TOPIC_IDS = [1, 2, 3, 4];
+// Tópicos 1 a 5 ativos e disponibilizados (200 questões cada).
+const UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5];
 
 // Banco integral de questões por tópico (totalmente preservado para desbloqueio futuro)
 const ALL_TOPIC_COLLECTIONS = {

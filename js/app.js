@@ -583,7 +583,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     const footerInfo = document.getElementById('footer-info');
     if (footerInfo) {
-      footerInfo.textContent = ` • ${n} Questões de Biofísica Ativas (${topicsShort}) • Os restantes tópicos estão temporariamente bloqueados aos alunos`;
+      const allOpen = TOPICS_DATA.every(t => ids.includes(t.id));
+      footerInfo.textContent = ` • ${n} Questões de Biofísica Ativas (${topicsShort})` + (allOpen ? '' : ' • Os restantes tópicos estão temporariamente bloqueados aos alunos');
     }
   }
 
