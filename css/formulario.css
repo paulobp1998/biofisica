@@ -1,0 +1,30 @@
+/* Painel flutuante "Formulário" (não modal) */
+#formulario-panel{position:fixed;right:16px;bottom:16px;z-index:1200;width:min(420px,calc(100vw - 32px));max-height:80vh;display:flex;flex-direction:column;background:var(--bg-surface,#fff);color:var(--text-primary,#0f172a);border:1px solid var(--border-subtle,#e2e8f0);border-radius:12px;box-shadow:0 10px 30px rgba(15,23,42,.25);overflow:hidden;font-family:var(--font-family,system-ui,sans-serif)}
+#formulario-panel[hidden],#formulario-fab[hidden]{display:none}
+.formulario-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-bottom:3px solid #2e75b6}
+.formulario-title{margin:0;font-size:1.15rem;font-weight:700;color:#1f4e79}
+.formulario-actions{display:flex;gap:6px}
+.formulario-btn{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--border-subtle,#e2e8f0);border-radius:8px;background:var(--bg-subtle,#f1f5f9);color:var(--text-primary,#0f172a);font-size:1.1rem;line-height:1;cursor:pointer}
+.formulario-btn:hover{background:var(--color-brand-light,#e0f2fe)}
+.formulario-btn:focus-visible,#formulario-fab:focus-visible{outline:2px solid var(--color-brand,#0369a1);outline-offset:2px}
+.formulario-body{overflow-y:auto;padding:0}
+.formulario-grid{display:grid;grid-template-columns:1fr 1fr}
+.formulario-cell{display:flex;align-items:center;min-height:52px;padding:8px 14px;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.1rem;white-space:nowrap}
+.formulario-cell:nth-child(4n+1),.formulario-cell:nth-child(4n+2){background:var(--bg-subtle,#f1f5f9)}
+.formulario-frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;text-align:center;margin:0 3px}
+.formulario-frac>span:first-child{padding:0 3px 2px}
+.formulario-frac>span:last-child{border-top:1.5px solid currentColor;padding:2px 3px 0}
+.formulario-sqrt-bar{border-top:1.5px solid currentColor;padding:0 2px}
+#formulario-fab{position:fixed;right:16px;bottom:16px;z-index:1200;padding:10px 16px;border:0;border-radius:999px;background:#1f4e79;color:#fff;font:600 .95rem var(--font-family,system-ui,sans-serif);cursor:pointer;box-shadow:0 6px 18px rgba(15,23,42,.3)}
+#formulario-fab:hover{background:#2e75b6}
+[data-theme="dark"] .formulario-title{color:#7dc0f0}
+@media (max-width:520px){
+  #formulario-panel{right:8px;left:8px;bottom:8px;width:auto}
+  #formulario-fab{right:8px;bottom:8px}
+  #formulario-panel{max-height:60vh}
+  .formulario-cell{min-height:44px;padding:6px 8px;font-size:.9rem}
+}
+.formulario-eq{display:inline;white-space:nowrap}
+.formulario-eq sub,.formulario-eq sup{font-size:.72em;line-height:0;position:relative}
+.formulario-eq sub{vertical-align:-0.3em}
+.formulario-eq sup{vertical-align:0.55em}
