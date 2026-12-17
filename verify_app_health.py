@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
 """
 Comprehensive verification test suite for the Biofísica Enfermagem Web App.
-Verifies Topics 1 to 5 (200 qs each, 1000 questions in the bank).
-UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5]: all five topics are active for students (1000 questions).
+Verifies Biofísica Topics 1 to 5 and Bioquímica Topic 1 (topicId 11): 200 qs each, 1200 in the bank.
+UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11]: all six topics are active for students (1200 questions).
 """
 
 import json
 import re
+
+TOPIC_IDS = [1, 2, 3, 4, 5, 11]
 
 def test_app():
     print("=" * 80)
@@ -24,6 +26,7 @@ def test_app():
         'js/data/topic3.js',
         'js/data/topic4.js',
         'js/data/topic5.js',
+        'js/data/bq-topic1.js',
         'js/questions-data.js',
         'js/quiz-engine.js',
         'js/lib/paho-mqtt.min.js',
@@ -38,35 +41,29 @@ def test_app():
         assert exp_script in scripts, f"Missing script: {exp_script}"
     print("✓ All required script tags in index.html are present and ordered correctly.")
 
-    # 2. Check UI text reflects active Topics 1 to 3 (600 questions) and locked topics
-    assert "600 Questões de Biofísica Ativas (Tópicos 1 a 3)" in html
-    assert "600 perguntas" in html or "600 Questões" in html
-    assert "bloqueados" in html.lower()
-    print("✓ UI metadata in index.html properly reflects active Topics 1 to 3 (600 questions) and teacher panel (600 questions).")
+    # 2. Check UI text reflects the active topics and the subject switch
+    assert "1000 Questões de Biofísica Ativas (Tópicos 1 a 5)" in html
+    assert html.count('class="subject-btn" data-subject="bioquimica"') == 3, "Subject switch missing (home, study, stats)"
+    print("✓ UI metadata in index.html reflects the active topics and the Biofísica/Bioquímica switch.")
 
     # 3. Load Questions Data
     all_questions = []
     topic_counts = {}
-    for t in range(1, 6):
-        path = f"js/data/topic{t}.js"
+    for t in TOPIC_IDS:
+        path, const = (f"js/data/topic{t}.js", f"TOPIC_{t}_QUESTIONS") if t < 11 else (f"js/data/bq-topic{t - 10}.js", f"BQ_TOPIC_{t - 10}_QUESTIONS")
         with open(path, "r", encoding="utf-8") as f:
             content = f.read()
-        m = re.search(rf"const\s+TOPIC_{t}_QUESTIONS\s*=\s*(\[[\s\S]*\]);?", content)
-        assert m, f"Could not extract TOPIC_{t}_QUESTIONS from {path}"
+        m = re.search(rf"const\s+{const}\s*=\s*(\[[\s\S]*\]);?", content)
+        assert m, f"Could not extract {const} from {path}"
         data = json.loads(m.group(1))
         topic_counts[t] = len(data)
         all_questions.extend(data)
 
     print(f"✓ Topic counts: {topic_counts}")
-    assert topic_counts[1] == 200, f"Topic 1 has {topic_counts[1]} questions (expected 200)"
-    assert topic_counts[2] == 200, f"Topic 2 has {topic_counts[2]} questions (expected 200)"
-    assert topic_counts[3] == 200, f"Topic 3 has {topic_counts[3]} questions (expected 200)"
-    for t in range(4, 6):
+    for t in TOPIC_IDS:
         assert topic_counts[t] == 200, f"Topic {t} has {topic_counts[t]} questions (expected 200)"
-    assert len(all_questions) == 1000, f"Total questions is {len(all_questions)} (expected 1000)"
-    active_questions = [q for q in all_questions if q["topicId"] in (1, 2, 3)]
-    assert len(active_questions) == 600, f"Active questions: {len(active_questions)} (expected 600)"
-    print("✓ Question count verified: 200 in each of Topics 1-5 (Total: 1000 questions; 600 active in Topics 1-3).")
+    assert len(all_questions) == 1200, f"Total questions is {len(all_questions)} (expected 1200)"
+    print("✓ Question count verified: 200 in each topic (Total: 1200 questions).")
 
     # 4. Check IDs are contiguous and distinct
     ids = [q["id"] for q in all_questions]
@@ -85,7 +82,7 @@ def test_app():
     t5_ids = sorted(q["id"] for q in all_questions if q["topicId"] == 5)
     assert t4_ids == list(range(4001, 4201)), "Topic 4 IDs must be 4001-4200"
     assert t5_ids == list(range(5001, 5201)), "Topic 5 IDs must be 5001-5200"
-    for t in range(1, 6):
+    for t in TOPIC_IDS:
         assert all(q["id"] // 1000 == q["topicId"] for q in all_questions), "Question ID does not match its topicId"
     print("✓ All 1000 IDs are unique (1001-1200, 2201-2404 without the 4 removed IDs, 3001-3208 without the 8 removed IDs, 4001-4200, 5001-5200).")
 
@@ -95,13 +92,13 @@ def test_app():
         matches = [q for q in all_questions if kw.lower() in q["question"].lower() or kw.lower() in q["explanation"].lower() or any(kw.lower() in opt.lower() for opt in q["options"])]
         print(f"  • Search '{kw}': {len(matches)} matching questions found.")
         assert len(matches) > 0, f"Expected matches for keyword '{kw}'"
-    print("✓ Search capability simulation successful across 1000 questions.")
+    print("✓ Search capability simulation successful across 1200 questions.")
 
     # 6. Check Unlocked Questions in questions-data.js
     with open("js/questions-data.js", "r", encoding="utf-8") as f:
         q_data_js = f.read()
-    assert "UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5]" in q_data_js, "UNLOCKED_TOPIC_IDS not set to [1, 2, 3, 4, 5]"
-    print("✓ UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5] verified in questions-data.js.")
+    assert "UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11]" in q_data_js, "UNLOCKED_TOPIC_IDS not set to [1, 2, 3, 4, 5, 11]"
+    print("✓ UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11] verified in questions-data.js.")
 
     # 7. Check Distractor Analysis and Options
     for q in all_questions:
@@ -111,7 +108,7 @@ def test_app():
         assert q["correctIndex"] in (0, 1, 2, 3), f"Q#{q['id']} correctIndex out of range"
         for d in q["distractorAnalysis"]:
             assert d.startswith("Está incorreta: "), f"Q#{q['id']} invalid distractor format"
-    print("✓ All 1000 questions satisfy: 4 unique options, 3 distractors starting with 'Está incorreta: ', correctIndex in 0-3.")
+    print("✓ All 1200 questions satisfy: 4 unique options, 3 distractors starting with 'Está incorreta: ', correctIndex in 0-3.")
 
     # 8. Check Official AI Disclaimer Announcement in index.html
     expected_ai_notice = (

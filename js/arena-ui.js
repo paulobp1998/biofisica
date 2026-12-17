@@ -413,9 +413,15 @@ class ArenaUI {
     const unlocked = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS : [1];
     const active = typeof QUESTIONS_DATA !== 'undefined' ? QUESTIONS_DATA : [];
     const countFor = (id) => active.filter(q => q.topicId === id).length;
-    const list = unlocked.length > 1
-      ? `${unlocked.slice(0, -1).join(', ')} e ${unlocked[unlocked.length - 1]}`
-      : String(unlocked[0]);
+    const rangeText = (ids) => ids.length > 1
+      ? `Tópicos ${ids.slice(0, -1).map(topicNumber).join(', ')} e ${topicNumber(ids[ids.length - 1])}`
+      : topicLabel(ids[0]);
+    // Um grupo por unidade curricular: o sorteio nunca mistura Biofísica e Bioquímica
+    const group = (subject) => {
+      const g = document.createElement('optgroup');
+      g.label = SUBJECTS[subject].name;
+      return g;
+    };
     const opt = (value, text, selected = false) => {
       const o = document.createElement('option');
       o.value = value;
@@ -428,16 +434,25 @@ class ArenaUI {
     if (this.arenaConfigTopic) {
       const prev = this.arenaConfigTopic.value;
       this.arenaConfigTopic.innerHTML = '';
-      if (unlocked.length > 1) {
-        this.arenaConfigTopic.appendChild(opt('all',
-          `🎯 Todos os Tópicos Ativos (${list}) - ${active.length} Questões, em partes iguais por tópico`));
-      }
-      unlocked.forEach(id => {
-        const t = TOPICS_DATA.find(item => item.id === id);
-        if (t) this.arenaConfigTopic.appendChild(opt(String(id), `Tópico ${id}: ${t.shortTitle} (${countFor(id)} Questões)`));
+      Object.keys(SUBJECTS).forEach(subject => {
+        const ids = unlockedIdsOf(subject);
+        if (!ids.length) return;
+        const g = group(subject);
+        if (ids.length > 1) {
+          const n = ids.reduce((sum, id) => sum + countFor(id), 0);
+          g.appendChild(opt(ids.join(','),
+            `🎯 Todos os Tópicos Ativos de ${SUBJECTS[subject].name} (${rangeText(ids)}) - ${n} Questões, em partes iguais por tópico`));
+        }
+        ids.forEach(id => {
+          const t = TOPICS_DATA.find(item => item.id === id);
+          if (t) g.appendChild(opt(String(id), `${topicLabel(id)}: ${t.shortTitle} (${countFor(id)} Questões)`));
+        });
+        this.arenaConfigTopic.appendChild(g);
       });
       const values = Array.from(this.arenaConfigTopic.options, o => o.value);
-      this.arenaConfigTopic.value = values.includes(prev) ? prev : values[0];
+      const own = unlockedIdsOf(getSubject()).join(',');
+      this.arenaConfigTopic.value = values.includes(prev) && this.arenaTopicSubject === getSubject() ? prev : own;
+      this.arenaTopicSubject = getSubject();
     }
 
     // Filtro da seleção manual de perguntas
@@ -447,14 +462,18 @@ class ArenaUI {
         ? Object.values(ALL_TOPIC_COLLECTIONS).reduce((n, arr) => n + (arr ? arr.length : 0), 0)
         : 0;
       this.arenaCustomFilterTopic.innerHTML = '';
-      this.arenaCustomFilterTopic.appendChild(opt('all-unlocked', `🎯 Tópicos Ativos (Tópicos ${list} - ${active.length} Questões)`));
-      TOPICS_DATA.forEach(t => {
-        const open = unlocked.includes(t.id);
-        const n = typeof ALL_TOPIC_COLLECTIONS !== 'undefined' && ALL_TOPIC_COLLECTIONS[t.id] ? ALL_TOPIC_COLLECTIONS[t.id].length : 0;
-        this.arenaCustomFilterTopic.appendChild(opt(String(t.id),
-          open ? `Tópico ${t.id}: ${t.shortTitle} (${n})` : `🔒 Tópico ${t.id}: ${t.shortTitle} (${n}, bloqueado aos alunos)`));
+      this.arenaCustomFilterTopic.appendChild(opt('all-unlocked', `🎯 Todos os Tópicos Ativos (Biofísica e Bioquímica - ${active.length} Questões)`));
+      Object.keys(SUBJECTS).forEach(subject => {
+        const g = group(subject);
+        TOPICS_DATA.filter(t => subjectOfTopic(t.id) === subject).forEach(t => {
+          const open = unlocked.includes(t.id);
+          const n = typeof ALL_TOPIC_COLLECTIONS !== 'undefined' && ALL_TOPIC_COLLECTIONS[t.id] ? ALL_TOPIC_COLLECTIONS[t.id].length : 0;
+          g.appendChild(opt(String(t.id),
+            open ? `${topicLabel(t.id)}: ${t.shortTitle} (${n})` : `🔒 ${topicLabel(t.id)}: ${t.shortTitle} (${n}, bloqueado aos alunos)`));
+        });
+        this.arenaCustomFilterTopic.appendChild(g);
       });
-      this.arenaCustomFilterTopic.appendChild(opt('all', `🌐 Banco Integral (Tópicos 1 a ${TOPICS_DATA.length} - ${all} Questões)`));
+      this.arenaCustomFilterTopic.appendChild(opt('all', `🌐 Banco Integral (Biofísica e Bioquímica - ${all} Questões)`));
       const values = Array.from(this.arenaCustomFilterTopic.options, o => o.value);
       this.arenaCustomFilterTopic.value = values.includes(prev) ? prev : 'all-unlocked';
     }
@@ -1055,10 +1074,10 @@ class ArenaUI {
 
     // 3. Início de Pergunta no Projetor
     this.engine.onUI('question_started', (data) => {
-      if (this.arenaLiveQIndex) this.arenaLiveQIndex.textContent = `Pergunta ${data.questionIndex} de ${data.totalQuestions} • Tópico ${Math.floor(data.question.id / 1000)}`;
+      if (this.arenaLiveQIndex) this.arenaLiveQIndex.textContent = `Pergunta ${data.questionIndex} de ${data.totalQuestions} • ${topicLabel(data.question.topicId || Math.floor(data.question.id / 1000), true)}`;
       if (this.arenaLiveQTopic) this.arenaLiveQTopic.textContent = (() => {
         const meta = TOPICS_DATA.find(t => t.id === data.question.topicId);
-        return `Tópico ${data.question.topicId}${meta ? `: ${meta.shortTitle}` : ''}`;
+        return `${topicLabel(data.question.topicId)}${meta ? `: ${meta.shortTitle}` : ''}`;
       })();
       if (this.arenaLiveQuestionText) this.arenaLiveQuestionText.innerHTML = arenaRichText(data.question.question);
       if (this.arenaLiveTimer) this.arenaLiveTimer.textContent = `⏱️ ${data.timeRemaining}s`;
@@ -2047,11 +2066,7 @@ class ArenaUI {
     if (this.allQuestionsPool && this.allQuestionsPool.length > 0) return;
     let all = [];
     if (typeof ALL_TOPIC_COLLECTIONS !== 'undefined') {
-      for (let t = 1; t <= 5; t++) {
-        if (ALL_TOPIC_COLLECTIONS[t] && Array.isArray(ALL_TOPIC_COLLECTIONS[t])) {
-          all.push(...ALL_TOPIC_COLLECTIONS[t]);
-        }
-      }
+      TOPICS_DATA.forEach(t => all.push(...(ALL_TOPIC_COLLECTIONS[t.id] || [])));
     } else if (typeof TOPIC_1_QUESTIONS !== 'undefined') {
       all = [...TOPIC_1_QUESTIONS];
     }
@@ -2225,7 +2240,7 @@ class ArenaUI {
     let html = '';
     itemsToDisplay.forEach(q => {
       const isSelected = this.selectedCustomQuestionIds.has(q.id);
-      let topicShort = `Tópico ${q.topicId}`;
+      let topicShort = topicLabel(q.topicId, true);
       if (typeof TOPICS_DATA !== 'undefined') {
         const t = TOPICS_DATA.find(item => item.id == q.topicId);
         if (t) topicShort = t.shortTitle || t.title;

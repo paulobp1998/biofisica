@@ -333,7 +333,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function updateQuickActionCounters() {
-    countStarred.textContent = getStarred().length;
+    countStarred.textContent = starredSubjectQuestions().length;
+  }
+
+  // Perguntas marcadas com estrela da unidade curricular ativa
+  function starredSubjectQuestions() {
+    const starred = getStarred();
+    return subjectQuestions().filter(q => starred.includes(q.id));
   }
 
   updateQuickActionCounters();
@@ -448,12 +454,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Abertura das Perguntas Marcadas
   btnOpenStarred.addEventListener('click', () => {
-    const starred = getStarred();
-    if (starred.length === 0) {
+    const questions = starredSubjectQuestions();
+    if (questions.length === 0) {
       showToast('⭐ Ainda não tens perguntas marcadas! Usa o ícone ⭐ durante os testes para guardar dúvidas.', 'toast-badge');
       return;
     }
-    const questions = QUESTIONS_DATA.filter(q => starred.includes(q.id));
     openCustomSessionModal('⭐ Perguntas Marcadas', questions, `Tens ${questions.length} questões favoritas guardadas:`);
   });
 
@@ -562,29 +567,34 @@ document.addEventListener('DOMContentLoaded', () => {
   // 7b. Textos dinâmicos, aviso minimizável e conceitos de estudo
   // =========================================================================
   function activeFocusPhrase() {
-    const ids = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS : [1];
-    const n = QUESTIONS_DATA.length;
+    const ids = subjectUnlockedIds();
+    const n = subjectQuestions().length;
     return ids.length === 1
-      ? `Foca o teu estudo nas ${n} questões ativas do Tópico ${ids[0]}!`
+      ? `Foca o teu estudo nas ${n} questões ativas do ${topicLabel(ids[0])}!`
       : `Foca o teu estudo nas ${n} questões dos tópicos ativos!`;
   }
 
   function renderDynamicTexts() {
-    const ids = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS : [1];
-    const n = QUESTIONS_DATA.length;
+    const ids = subjectUnlockedIds();
+    const nums = ids.map(topicNumber);
+    const subject = SUBJECTS[getSubject()];
+    const n = subjectQuestions().length;
     const topics = ids.map(id => TOPICS_DATA.find(t => t.id === id)).filter(Boolean);
-    const topicsShort = ids.length === 1 ? `Tópico ${ids[0]}` : `Tópicos ${ids.slice(0, -1).join(', ')} e ${ids[ids.length - 1]}`;
-    const longNames = topics.map(t => `Tópico ${t.id} (${t.shortTitle})`);
+    const topicsShort = ids.length === 1 ? topicLabel(ids[0]) : `Tópicos ${nums.slice(0, -1).join(', ')} e ${nums[nums.length - 1]}`;
+    const longNames = topics.map(t => `${topicLabel(t.id)} (${t.shortTitle})`);
     const topicsLong = longNames.length > 1 ? `${longNames.slice(0, -1).join(', ')} e ${longNames[longNames.length - 1]}` : longNames.join('');
 
-    if (heroTag) heroTag.textContent = `✨ 100% Gratuito • ${n} Questões de Biofísica Ativas (${topicsShort}) • Ensino Superior`;
+    if (heroTag) heroTag.textContent = `✨ 100% Gratuito • ${n} Questões de ${subject.name} Ativas (${topicsShort}) • Ensino Superior`;
     if (heroDesc) {
-      heroDesc.innerHTML = `Consolida os conteúdos das tuas aulas com <strong>${n} questões de Biofísica</strong> rigorosas do <strong>${topicsLong}</strong>, com justificações científicas completas, análise detalhada de distratores e notas de aplicação prática.`;
+      heroDesc.innerHTML = `Consolida os conteúdos das tuas aulas com <strong>${n} questões de ${subject.name}</strong> rigorosas do <strong>${topicsLong}</strong>, com justificações científicas completas, análise detalhada de distratores e notas de aplicação prática.`;
     }
+    const heroTitle = document.getElementById('hero-title');
+    if (heroTitle) heroTitle.textContent = subject.heroTitle;
+    document.querySelectorAll('.subject-name').forEach(el => { el.textContent = subject.name; });
     const footerInfo = document.getElementById('footer-info');
     if (footerInfo) {
-      const allOpen = TOPICS_DATA.every(t => ids.includes(t.id));
-      footerInfo.textContent = ` • ${n} Questões de Biofísica Ativas (${topicsShort})` + (allOpen ? '' : ' • Os restantes tópicos estão temporariamente bloqueados aos alunos');
+      const allOpen = subjectTopics().every(t => ids.includes(t.id));
+      footerInfo.textContent = ` • ${n} Questões de ${subject.name} Ativas (${topicsShort})` + (allOpen ? '' : ' • Os restantes tópicos estão temporariamente bloqueados aos alunos');
     }
   }
 
@@ -593,17 +603,18 @@ document.addEventListener('DOMContentLoaded', () => {
   // Seletor de tópicos da ficha, gerado a partir dos tópicos abertos aos alunos
   function renderWorksheetTopicOptions() {
     if (!worksheetTopicSelect) return;
-    const ids = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS : [1];
+    const ids = subjectUnlockedIds();
+    const nums = ids.map(topicNumber);
     const prev = worksheetTopicSelect.value;
-    const list = ids.length > 1 ? `${ids.slice(0, -1).join(', ')} e ${ids[ids.length - 1]}` : String(ids[0]);
+    const list = ids.length > 1 ? `${nums.slice(0, -1).join(', ')} e ${nums[nums.length - 1]}` : String(nums[0]);
     const opts = [];
     if (ids.length > 1) {
-      opts.push(['all', `🎯 Simulação Geral (Tópicos ${list} - ${QUESTIONS_DATA.length} Questões, em partes iguais por tópico)`, false]);
+      opts.push(['all', `🎯 Simulação Geral (Tópicos ${list} - ${subjectQuestions().length} Questões, em partes iguais por tópico)`, false]);
     }
-    TOPICS_DATA.forEach(t => {
+    subjectTopics().forEach(t => {
       const open = ids.includes(t.id);
       const n = QUESTIONS_DATA.filter(q => q.topicId === t.id).length;
-      opts.push([String(t.id), open ? `Tópico ${t.id}: ${t.shortTitle} (Ativo - ${n} Questões)` : `🔒 Tópico ${t.id}: ${t.shortTitle} (Bloqueado)`, !open]);
+      opts.push([String(t.id), open ? `${topicLabel(t.id)}: ${t.shortTitle} (Ativo - ${n} Questões)` : `🔒 ${topicLabel(t.id)}: ${t.shortTitle} (Bloqueado)`, !open]);
     });
     opts.push(['starred', '⭐ Apenas Perguntas Marcadas com Estrela', false]);
     worksheetTopicSelect.innerHTML = '';
@@ -671,7 +682,7 @@ document.addEventListener('DOMContentLoaded', () => {
     theoryConceptId = conceptId;
     const topicMeta = TOPICS_DATA.find(t => t.id === block.topicId);
     modalTheoryTitle.textContent = `${block.icon} ${block.title}`;
-    modalTheorySub.textContent = topicMeta ? `Tópico ${topicMeta.id}: ${topicMeta.shortTitle}` : '';
+    modalTheorySub.textContent = topicMeta ? `${topicLabel(topicMeta.id, true)}: ${topicMeta.shortTitle}` : '';
     modalTheoryBody.innerHTML = renderBlockHtml(block);
     const count = conceptQuestions(conceptId).length;
     btnTheoryPractice.classList.toggle('hidden', count === 0);
@@ -728,7 +739,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   function renderTopicCards() {
     topicsGrid.innerHTML = '';
-    TOPICS_DATA.forEach(topic => {
+    subjectTopics().forEach(topic => {
       const isUnlocked = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS.includes(topic.id) : (topic.id === 1);
       const qCount = (ALL_TOPIC_COLLECTIONS[topic.id] || []).length;
       const card = document.createElement('div');
@@ -738,12 +749,12 @@ document.addEventListener('DOMContentLoaded', () => {
         card.innerHTML = `
           <div class="topic-header">
             <span class="topic-icon">${topic.icon}</span>
-            <span class="topic-badge">Tópico ${topic.id} • Ativo</span>
+            <span class="topic-badge">${topicLabel(topic.id)} • Ativo</span>
           </div>
           <h3 class="topic-title">${topic.title}</h3>
           <p class="topic-desc">${topic.description}</p>
           <div class="topic-footer">
-            <span class="topic-count">${qCount} Questões Clínicas</span>
+            <span class="topic-count">${qCount} ${subjectOfTopic(topic.id) === 'bioquimica' ? 'Questões' : 'Questões Clínicas'}</span>
             <button class="btn btn-primary btn-sm btn-start-topic" data-topic="${topic.id}">
               Praticar ➔
             </button>
@@ -885,29 +896,31 @@ document.addEventListener('DOMContentLoaded', () => {
       timerSeconds: 0
     };
 
-    const isSingleTopic = typeof UNLOCKED_TOPIC_IDS !== 'undefined' && UNLOCKED_TOPIC_IDS.length === 1;
+    const examIds = subjectUnlockedIds();
+    const isSingleTopic = examIds.length === 1;
     if (isSingleTopic) {
-      modalSessionTitle.textContent = `🎯 Simulação de Exame: Tópico 1`;
-      modalSessionSubtitle.textContent = `20 ou 40 questões sorteadas das ${QUESTIONS_DATA.length} questões ativas do Tópico 1 (os restantes tópicos estão temporariamente bloqueados pelo docente):`;
+      const label = topicLabel(examIds[0]);
+      modalSessionTitle.textContent = `🎯 Simulação de Exame: ${label}`;
+      modalSessionSubtitle.textContent = `20 ou 40 questões sorteadas das ${subjectQuestions().length} questões ativas de ${SUBJECTS[getSubject()].name} (${label}):`;
 
       sessionOptionsGrid.innerHTML = `
         <button class="session-option-card selected" data-count="20">
           <span class="session-icon">🎓</span>
           <div class="session-info">
             <strong>20 Questões (0 a 20 Val.)</strong>
-            <span>Simulação Padrão Tópico 1 • ~20 min</span>
+            <span>Simulação Padrão ${label} • ~20 min</span>
           </div>
         </button>
         <button class="session-option-card" data-count="40">
           <span class="session-icon">🏆</span>
           <div class="session-info">
             <strong>40 Questões (Exame Alargado)</strong>
-            <span>Simulação Aprofundada Tópico 1 • ~40 min</span>
+            <span>Simulação Aprofundada ${label} • ~40 min</span>
           </div>
         </button>
       `;
     } else {
-      modalSessionTitle.textContent = `🎯 Simulação Global de Exame`;
+      modalSessionTitle.textContent = `🎯 Simulação Global de Exame: ${SUBJECTS[getSubject()].name}`;
       modalSessionSubtitle.textContent = `Questões sorteadas proporcionalmente dos tópicos ativos da cadeira:`;
 
       sessionOptionsGrid.innerHTML = `
@@ -915,14 +928,14 @@ document.addEventListener('DOMContentLoaded', () => {
           <span class="session-icon">🎓</span>
           <div class="session-info">
             <strong>20 Questões (0 a 20 Val.)</strong>
-            <span>${Math.floor(20 / UNLOCKED_TOPIC_IDS.length)} perguntas por tópico ativo • ~20 min</span>
+            <span>${Math.floor(20 / examIds.length)} perguntas por tópico ativo • ~20 min</span>
           </div>
         </button>
         <button class="session-option-card" data-count="40">
           <span class="session-icon">🏆</span>
           <div class="session-info">
             <strong>40 Questões (Exame Alargado)</strong>
-            <span>${Math.floor(40 / UNLOCKED_TOPIC_IDS.length)} perguntas por tópico ativo • ~40 min</span>
+            <span>${Math.floor(40 / examIds.length)} perguntas por tópico ativo • ~40 min</span>
           </div>
         </button>
       `;
@@ -1785,6 +1798,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const history = (store.getJSON('biofisica_history', null) || []);
     const attempt = {
       date: new Date().toLocaleDateString('pt-PT', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }),
+      subject: subjectOfTopic(Object.keys(summary.topicBreakdown || {})[0]),
       mode: quiz.mode,
       topicId: quiz.activeTopicId,
       customTitle: quiz.customTitle,
@@ -1798,7 +1812,19 @@ document.addEventListener('DOMContentLoaded', () => {
       confidence: confidenceStatsFromAnswers(summary.answers)
     };
     history.unshift(attempt);
-    store.set('biofisica_history', JSON.stringify(history.slice(0, 30)));
+    // As 30 tentativas mais recentes de cada unidade curricular
+    const seen = {};
+    const kept = history.filter(h => {
+      const subject = attemptSubject(h);
+      seen[subject] = (seen[subject] || 0) + 1;
+      return seen[subject] <= 30;
+    });
+    store.set('biofisica_history', JSON.stringify(kept));
+  }
+
+  // Tentativas guardadas antes de existir a Bioquímica não têm o campo subject
+  function attemptSubject(h) {
+    return h.subject || subjectOfTopic(h.topicId);
   }
 
   btnRetryQuiz.addEventListener('click', () => {
@@ -1818,9 +1844,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   const BADGES_DEFINITIONS = [
     { id: 'first_quiz', icon: '🎓', title: 'Primeiro Passo', desc: 'Completou o primeiro teste na plataforma' },
-    { id: 'topic4_master', icon: '🌊', title: 'Mestre dos Fluidos', desc: 'Aproveitamento ≥ 80% no Tópico 3 ou 4 (Hidrodinâmica e Hidrostática)' },
-    { id: 'biomech_expert', icon: '🦴', title: 'Biólogo Biomecânico', desc: 'Aproveitamento ≥ 80% no Tópico 1 ou 2 (Mecânica)' },
-    { id: 'nuclear_expert', icon: '⚛️', title: 'Físico Nuclear Clínico', desc: 'Aproveitamento ≥ 80% no Tópico 5 (Física Atómica e Nuclear)' },
+    { id: 'topic4_master', icon: '🌊', title: 'Mestre dos Fluidos', desc: 'Aproveitamento ≥ 80% no Tópico 3 ou 4 de Biofísica (Hidrodinâmica e Hidrostática)' },
+    { id: 'biomech_expert', icon: '🦴', title: 'Biólogo Biomecânico', desc: 'Aproveitamento ≥ 80% no Tópico 1 ou 2 de Biofísica (Mecânica)' },
+    { id: 'nuclear_expert', icon: '⚛️', title: 'Físico Nuclear Clínico', desc: 'Aproveitamento ≥ 80% no Tópico 5 de Biofísica (Física Atómica e Nuclear)' },
+    { id: 'biochem_start', icon: '🧬', title: 'Alquimista da Vida', desc: 'Aproveitamento ≥ 80% no Tópico 1 de Bioquímica (Introdução e Compostos Orgânicos)' },
     { id: 'honor_roll', icon: '🌟', title: 'Aluno de Honra', desc: 'Nota ≥ 18,0 valores num teste de 20 ou mais questões' },
     { id: 'real_exam_pass', icon: '⏱️', title: 'Prova de Fogo', desc: 'Aprovado em Simulação Real de Frequência (≥ 9,5 val.)' },
     { id: 'marathon', icon: '🏃', title: 'Maratonista Clínico', desc: 'Completou 50 ou mais questões numa única sessão' },
@@ -1873,6 +1900,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (summary.topicBreakdown[5] && summary.topicBreakdown[5].percentage >= 80) {
         unlockBadge('nuclear_expert');
       }
+      if (summary.topicBreakdown[11] && summary.topicBreakdown[11].percentage >= 80) {
+        unlockBadge('biochem_start');
+      }
     }
   }
 
@@ -1899,7 +1929,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   // 13. Funcionalidade 2E: Motor de Pesquisa Rápida e Glossário
   // =========================================================================
-  const SEARCH_SUGGESTIONS = ['atrito', 'momento', 'alavanca', 'centro de gravidade', 'inércia', 'binário'];
+  function glossarySubject(entry) {
+    const block = getStudyBlock(entry.c);
+    return block ? subjectOfTopic(block.topicId) : 'biofisica';
+  }
 
   function openSearchModal() {
     modalSearch.classList.remove('hidden');
@@ -1910,7 +1943,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="empty-state" style="padding: 2rem 1rem;">
         <p>💡 Procura um termo para ver a <strong>definição curta</strong> e as <strong>perguntas</strong> relacionadas.</p>
         <div class="search-suggestions">
-          ${SEARCH_SUGGESTIONS.map(t => `<button type="button" class="search-chip" data-term="${t}">${t}</button>`).join('')}
+          ${SUBJECTS[getSubject()].searchSuggestions.map(t => `<button type="button" class="search-chip" data-term="${t}">${t}</button>`).join('')}
         </div>
       </div>
     `;
@@ -2018,16 +2051,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       const nq = normalizeSearchText(q);
-      const matches = QUESTIONS_DATA.filter(item => {
+      const matches = subjectQuestions().filter(item => {
         return normalizeSearchText(item.question).includes(nq) ||
                normalizeSearchText(item.explanation).includes(nq) ||
                normalizeSearchText(item.nursingApplication).includes(nq) ||
                item.options.some(opt => normalizeSearchText(opt).includes(nq));
       });
       const glossaryMatches = GLOSSARY.filter(g =>
-        normalizeSearchText(g.t).includes(nq) ||
-        (g.a || []).some(alias => normalizeSearchText(alias).includes(nq)) ||
-        normalizeSearchText(g.d).includes(nq)
+        glossarySubject(g) === getSubject() && (
+          normalizeSearchText(g.t).includes(nq) ||
+          (g.a || []).some(alias => normalizeSearchText(alias).includes(nq)) ||
+          normalizeSearchText(g.d).includes(nq)
+        )
       ).sort((x, y) => {
         // Termos cujo nome corresponde à pesquisa vêm primeiro
         const rx = normalizeSearchText(x.t).includes(nq) ? 0 : 1;
@@ -2056,7 +2091,7 @@ document.addEventListener('DOMContentLoaded', () => {
         searchResultsList.innerHTML = glossaryHtml + `
           <div class="empty-state">
             <p>Nenhuma pergunta encontrada com o termo "<strong>${richText(searchInput.value.trim())}</strong>".</p>
-            ${glossaryMatches.length === 0 ? '<p>Tenta termos como <em>atrito, momento, alavanca, inércia, Hooke, módulo de Young</em>.</p>' : ''}
+            ${glossaryMatches.length === 0 ? `<p>Tenta termos como <em>${SUBJECTS[getSubject()].searchTip}</em>.</p>` : ''}
           </div>
         `;
         return;
@@ -2079,7 +2114,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="search-result-card">
             <div class="search-res-header">
               <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
-                <span class="search-res-topic">${topicMeta ? `${topicMeta.icon} Tópico ${topicMeta.id}` : ''} • Pergunta ${item.id % 1000}</span>
+                <span class="search-res-topic">${topicMeta ? `${topicMeta.icon} ${topicLabel(topicMeta.id)}` : ''} • Pergunta ${item.id % 1000}</span>
                 <button type="button" class="btn-copy-review-qid btn-outline btn-sm" data-qid="${questionLabel(item.id)}" title="Copiar ID da pergunta" style="padding: 0.12rem 0.5rem; font-size: 0.74rem;">
                   📋 Copiar ID
                 </button>
@@ -2168,20 +2203,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const includeSolutions = worksheetIncludeSolutions.checked;
 
     let pool = [];
-    let sheetTitle = 'Simulação Geral Abrangente de Biofísica';
+    let sheetTitle = `Simulação Geral Abrangente de ${SUBJECTS[getSubject()].name}`;
 
     if (selectedTopic === 'all') {
       // Partes iguais por tópico ativo (ex.: 20 questões e 4 tópicos = 5 por tópico)
-      pool = pickBalancedQuestions(UNLOCKED_TOPIC_IDS, count);
-      const isSingleTopic = UNLOCKED_TOPIC_IDS.length === 1;
-      sheetTitle = isSingleTopic ? `Ficha de Avaliação e Treino: Tópico ${UNLOCKED_TOPIC_IDS[0]}` : 'Simulação Geral Abrangente de Biofísica';
+      pool = pickBalancedQuestions(subjectUnlockedIds(), count);
     } else if (selectedTopic === 'starred') {
-      const starred = getStarred();
-      if (starred.length === 0) {
+      pool = starredSubjectQuestions();
+      if (pool.length === 0) {
         showToast('Não tem perguntas marcadas com estrela para gerar a ficha.', 'toast-info');
         return;
       }
-      pool = QUESTIONS_DATA.filter(q => starred.includes(q.id));
       sheetTitle = 'Ficha Especial: Perguntas Marcadas (⭐)';
     } else {
       const tId = parseInt(selectedTopic, 10);
@@ -2191,7 +2223,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       pool = QUESTIONS_DATA.filter(q => q.topicId === tId);
       const tMeta = TOPICS_DATA.find(t => t.id === tId);
-      sheetTitle = tMeta ? `Tópico ${tMeta.id}: ${tMeta.title}` : `Tópico ${tId}`;
+      sheetTitle = tMeta ? `${topicLabel(tId)}: ${tMeta.title}` : topicLabel(tId);
     }
 
     const selectedQuestions = quiz.shuffleArray(pool).slice(0, count);
@@ -2200,7 +2232,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const letters = ['A', 'B', 'C', 'D'];
     let printHtml = `
       <div class="print-school-header">
-        <h1 class="print-school-title">Escola Superior de Enfermagem • Biofísica Médica (1.º Ano)</h1>
+        <h1 class="print-school-title">Escola Superior de Enfermagem • ${SUBJECTS[getSubject()].examTitle} (1.º Ano)</h1>
         <p class="print-school-sub"><strong>FICHA DE AUTOAVALIAÇÃO E CONSOLIDAÇÃO DE CONHECIMENTOS</strong> • ${sheetTitle}</p>
         <div class="print-meta-grid">
           <div class="print-meta-field">Nome do Aluno: __________________________________________________</div>
@@ -2273,7 +2305,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   function renderStudySection() {
     studyTopicsAccordion.innerHTML = '';
-    TOPIC_SUMMARIES.forEach(item => {
+    TOPIC_SUMMARIES.filter(item => subjectOfTopic(item.topicId) === getSubject()).forEach(item => {
       const topicMeta = TOPICS_DATA.find(t => t.id === item.topicId);
       const isUnlocked = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS.includes(item.topicId) : (item.topicId === 1);
       const blocks = STUDY_BLOCKS.filter(b => b.topicId === item.topicId);
@@ -2602,12 +2634,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderStatsSection() {
     renderBadgesSection();
-
-    const history = (store.getJSON('biofisica_history', null) || []);
+    const history = (store.getJSON('biofisica_history', null) || []).filter(h => attemptSubject(h) === getSubject());
     if (history.length === 0) {
       statsContent.innerHTML = `
         <div class="empty-state">
-          <p>Ainda não realizaste nenhum teste de prática.</p>
+          <p>Ainda não realizaste nenhum teste de prática de ${SUBJECTS[getSubject()].name}.</p>
           <p>Completa um teste por tópico ou uma simulação de exame para acompanhares aqui as tuas notas, evolução e medalhas!</p>
         </div>
       `;
@@ -2701,8 +2732,10 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   btnClearStats.addEventListener('click', () => {
-    if (confirm('Desejas limpar todo o histórico de testes e estatísticas guardadas no teu navegador?')) {
-      localStorage.removeItem('biofisica_history');
+    if (confirm(`Desejas limpar o histórico de testes e estatísticas de ${SUBJECTS[getSubject()].name} guardado no teu navegador?`)) {
+      const others = (store.getJSON('biofisica_history', null) || []).filter(h => attemptSubject(h) !== getSubject());
+      if (others.length) store.set('biofisica_history', JSON.stringify(others));
+      else localStorage.removeItem('biofisica_history');
       renderStatsSection();
     }
   });
@@ -2712,6 +2745,30 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   renderTopicCards();
   renderStudySection();
+
+  // Seletor Biofísica | Bioquímica (página inicial, resumos e estatísticas)
+  function renderSubjectSwitches() {
+    document.documentElement.setAttribute('data-subject', getSubject());
+    document.querySelectorAll('.subject-btn').forEach(btn => {
+      btn.setAttribute('aria-pressed', String(btn.dataset.subject === getSubject()));
+    });
+  }
+
+  function applySubject(subject) {
+    setSubject(subject);
+    renderSubjectSwitches();
+    renderDynamicTexts();
+    renderWorksheetTopicOptions();
+    renderTopicCards();
+    renderStudySection();
+    updateQuickActionCounters();
+    if (!statsView.classList.contains('hidden')) renderStatsSection();
+  }
+
+  document.querySelectorAll('.subject-btn').forEach(btn => {
+    btn.addEventListener('click', () => applySubject(btn.dataset.subject));
+  });
+  renderSubjectSwitches();
 
   // Inicializar Arena BioFísica (Modo Batalha em Grupo ao Vivo)
   if (typeof ArenaUI !== 'undefined') {

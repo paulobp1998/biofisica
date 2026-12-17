@@ -3,9 +3,11 @@
  */
 
 // Rótulo visível de uma pergunta. O ID interno (ex.: 1041) mantém-se nos dados;
-// o número mostrado é a posição dentro do tópico (1041 -> Pergunta 41 · Tópico 1).
+// o número mostrado é a posição dentro do tópico (1041 -> Pergunta 41 · Tópico 1;
+// 11041 -> Pergunta 41 · Bioquímica, Tópico 1).
 function questionLabel(id) {
-  return `Pergunta ${id % 1000} · Tópico ${Math.floor(id / 1000)}`;
+  const topicId = Math.floor(id / 1000);
+  return `Pergunta ${id % 1000} · ${topicLabel(topicId, subjectOfTopic(topicId) !== 'biofisica')}`;
 }
 
 // Texto de perguntas com índices (<sub>) e expoentes (<sup>): escapa tudo o resto.
@@ -187,9 +189,9 @@ class QuizEngine {
     this.timerDuration = timerSeconds;
     this.startTime = Date.now();
 
-    const activeTopics = (typeof UNLOCKED_TOPIC_IDS !== 'undefined')
-      ? TOPICS_DATA.filter(t => UNLOCKED_TOPIC_IDS.includes(t.id))
-      : TOPICS_DATA;
+    // Só a unidade curricular ativa: nunca se misturam Biofísica e Bioquímica
+    const activeIds = subjectUnlockedIds();
+    const activeTopics = TOPICS_DATA.filter(t => activeIds.includes(t.id));
 
     let pool = [];
     if (activeTopics.length === 1) {
@@ -204,7 +206,7 @@ class QuizEngine {
       });
       const needed = numQuestions - pool.length;
       if (needed > 0) {
-        const remaining = QUESTIONS_DATA.filter(q => !pool.some(p => p.id === q.id));
+        const remaining = subjectQuestions().filter(q => !pool.some(p => p.id === q.id));
         const extra = this.shuffleArray(remaining).slice(0, needed);
         pool.push(...extra);
       }
@@ -432,7 +434,7 @@ class QuizEngine {
     let gradeClassification = "";
     let badgeClass = "";
     if (grade20 >= 17.5) {
-      gradeClassification = "Excelente (18 a 20 valores) - Domínio extraordinário dos conceitos de Biofísica!";
+      gradeClassification = `Excelente (18 a 20 valores) - Domínio extraordinário dos conceitos de ${SUBJECTS[subjectOfTopic(answers[0] && answers[0].topicId)].name}!`;
       badgeClass = "badge-excellent";
     } else if (grade20 >= 15.5) {
       gradeClassification = "Muito Bom (16 a 17 valores) - Sólida preparação científica para enfermagem.";

@@ -251,10 +251,9 @@ class ArenaEngine {
   // Sorteio aleatório: com vários tópicos, as perguntas repartem-se em partes iguais
   // pelos tópicos ativos (ver pickBalancedQuestions em questions-data.js).
   pickQuestions(topicId, count) {
-    const unlocked = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS : [1];
     let topicIds;
     if (topicId === 'all' || topicId === 'all-unlocked') {
-      topicIds = [...unlocked];
+      topicIds = subjectUnlockedIds();
     } else if (String(topicId).includes(',')) {
       topicIds = String(topicId).split(',').map(Number);
     } else {
@@ -270,13 +269,14 @@ class ArenaEngine {
     }
     if (String(topicId).includes(',')) {
       const ids = String(topicId).split(',');
-      return 'Tópicos ' + ids.slice(0, -1).join(', ') + ' e ' + ids[ids.length - 1];
+      const nums = ids.map(topicNumber);
+      return SUBJECTS[subjectOfTopic(ids[0])].name + ', Tópicos ' + nums.slice(0, -1).join(', ') + ' e ' + nums[nums.length - 1];
     }
     if (typeof TOPICS_DATA !== 'undefined') {
       const t = TOPICS_DATA.find(item => item.id == topicId);
       if (t) return t.title;
     }
-    return 'Tópico ' + topicId;
+    return topicLabel(topicId, true);
   }
 
   getTeamsList() {

@@ -1,10 +1,10 @@
 /**
- * Banco de Perguntas Científicas - Biofísica para Enfermagem (1º Ano)
+ * Banco de Perguntas Científicas - Biofísica e Bioquímica para Enfermagem (1º Ano)
  * Conteúdo estritamente alinhado com o Programa da Unidade Curricular.
  *
  * Cada questão contém:
  * - id: Identificador único
- * - topicId: ID do tópico (1 a 5)
+ * - topicId: ID do tópico (Biofísica: 1 a 5; Bioquímica: 11 a 19, em que 11 = Tópico 1)
  * - question: Enunciado claro e cientificamente rigoroso
  * - options: Array com exatamente 4 opções de resposta
  * - correctIndex: Índice da resposta correta (0 a 3)
@@ -48,6 +48,14 @@ const TOPICS_DATA = [
     shortTitle: "Física Atómica e Nuclear",
     icon: "⚛️",
     description: "Núcleo atómico e forças nucleares, isótopos, isóbaros e isótonos, partículas α, β e radiação γ, Raios X, efeitos biológicos das radiações ionizantes, radioisótopos em medicina nuclear e radioproteção (ALARA)."
+  },
+  {
+    id: 11,
+    subject: "bioquimica",
+    title: "Introdução à Bioquímica e Compostos Orgânicos",
+    shortTitle: "Introdução e Compostos Orgânicos",
+    icon: "🧬",
+    description: "Célula e organelos, ramos da Bioquímica e metabolismo, insulina e regulação da glicemia, bioelementos, química do carbono, hidrocarbonetos, compostos aromáticos e grupos funcionais (álcoois, éteres, aldeídos, cetonas, ácidos carboxílicos, ésteres, aminas e amidas)."
   }
 ];
 
@@ -55,9 +63,9 @@ const TOPICS_DATA = [
 // =========================================================================
 // CONTROLO DE ACESSO DO DOCENTE POR TÓPICO
 // =========================================================================
-// Define quais os tópicos atualmente acessíveis aos estudantes (1 a 5).
-// Tópicos 1 a 5 ativos e disponibilizados (200 questões cada).
-const UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5];
+// Define quais os tópicos atualmente acessíveis aos estudantes.
+// Biofísica: tópicos 1 a 5. Bioquímica: tópico 1 (ID 11). 200 questões cada.
+const UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11];
 
 // Banco integral de questões por tópico (totalmente preservado para desbloqueio futuro)
 const ALL_TOPIC_COLLECTIONS = {
@@ -65,8 +73,81 @@ const ALL_TOPIC_COLLECTIONS = {
   2: TOPIC_2_QUESTIONS,
   3: TOPIC_3_QUESTIONS,
   4: TOPIC_4_QUESTIONS,
-  5: TOPIC_5_QUESTIONS
+  5: TOPIC_5_QUESTIONS,
+  11: BQ_TOPIC_1_QUESTIONS
 };
+
+// =========================================================================
+// UNIDADES CURRICULARES (BIOFÍSICA | BIOQUÍMICA)
+// =========================================================================
+// Os quizzes, resumos, pesquisa, fichas e estatísticas mostram só a unidade
+// curricular ativa. IDs de tópico: Biofísica 1 a 9, Bioquímica 11 a 19.
+const SUBJECTS = {
+  biofisica: {
+    name: 'Biofísica',
+    heroTitle: 'Prática Interativa de Biofísica Médica',
+    examTitle: 'Biofísica Médica',
+    searchSuggestions: ['atrito', 'momento', 'alavanca', 'centro de gravidade', 'inércia', 'binário'],
+    searchTip: 'atrito, momento, alavanca, inércia, Hooke, módulo de Young'
+  },
+  bioquimica: {
+    name: 'Bioquímica',
+    heroTitle: 'Prática Interativa de Bioquímica',
+    examTitle: 'Bioquímica',
+    searchSuggestions: ['célula', 'metabolismo', 'insulina', 'oligoelementos', 'hidrocarboneto', 'grupo funcional'],
+    searchTip: 'insulina, oligoelemento, carbono, hidrocarboneto, álcool, cetona, éster'
+  }
+};
+
+function subjectOfTopic(topicId) {
+  const n = Number(topicId);
+  return n >= 11 && n <= 19 ? 'bioquimica' : 'biofisica';
+}
+
+// Número do tópico dentro da sua unidade curricular (11 -> 1)
+function topicNumber(topicId) {
+  const n = Number(topicId);
+  return subjectOfTopic(n) === 'bioquimica' ? n - 10 : n;
+}
+
+// "Tópico 1"; com a unidade curricular onde as duas aparecem juntas: "Bioquímica, Tópico 1"
+function topicLabel(topicId, withSubject) {
+  const label = `Tópico ${topicNumber(topicId)}`;
+  return withSubject ? `${SUBJECTS[subjectOfTopic(topicId)].name}, ${label}` : label;
+}
+
+let currentSubject = 'biofisica';
+try {
+  const savedSubject = localStorage.getItem('biofisica_subject');
+  if (SUBJECTS[savedSubject]) currentSubject = savedSubject;
+} catch (e) {}
+
+function getSubject() {
+  return currentSubject;
+}
+
+function setSubject(subject) {
+  if (!SUBJECTS[subject]) return;
+  currentSubject = subject;
+  try { localStorage.setItem('biofisica_subject', subject); } catch (e) {}
+}
+
+function unlockedIdsOf(subject) {
+  return UNLOCKED_TOPIC_IDS.filter(id => subjectOfTopic(id) === subject);
+}
+
+// Tópicos, IDs desbloqueados e questões da unidade curricular ativa
+function subjectTopics() {
+  return TOPICS_DATA.filter(t => subjectOfTopic(t.id) === currentSubject);
+}
+
+function subjectUnlockedIds() {
+  return unlockedIdsOf(currentSubject);
+}
+
+function subjectQuestions() {
+  return QUESTIONS_DATA.filter(q => subjectOfTopic(q.topicId) === currentSubject);
+}
 
 // Função global para carregar IDs de questões excluídas/eliminadas pelo docente
 function getExcludedQuestionIds() {
@@ -226,5 +307,11 @@ const TOPIC_SUMMARIES = [
         </li>
       </ul>
     `
+  },
+  {
+    topicId: 11,
+    title: "Tópico 1: Introdução à Bioquímica e Compostos Orgânicos",
+    // Conteúdo estruturado em blocos: ver STUDY_BLOCKS em js/study-content.js
+    summary: ''
   }
 ];

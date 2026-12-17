@@ -1,6 +1,6 @@
 /**
- * Painel do Docente: Gestão e Auditoria do Banco de Questões de Biofísica Médica
- * Permite ao docente rever as perguntas do repositório (Tópicos 1 a 5 - 1000 questões; 600 ativas nos Tópicos 1 a 3)
+ * Painel do Docente: Gestão e Auditoria do Banco de Questões de Biofísica e Bioquímica
+ * Permite ao docente rever as perguntas do repositório (Biofísica, Tópicos 1 a 5; Bioquímica, Tópico 1; 200 questões por tópico)
  * e selecionar questões para eliminação, com proteção obrigatória por PIN Mestre.
  */
 
@@ -56,11 +56,7 @@ class TeacherManager {
     if (this.allQuestions.length > 0) return;
     const pool = [];
     if (typeof ALL_TOPIC_COLLECTIONS !== 'undefined') {
-      for (let t = 1; t <= 5; t++) {
-        if (ALL_TOPIC_COLLECTIONS[t] && Array.isArray(ALL_TOPIC_COLLECTIONS[t])) {
-          pool.push(...ALL_TOPIC_COLLECTIONS[t]);
-        }
-      }
+      TOPICS_DATA.forEach(t => pool.push(...(ALL_TOPIC_COLLECTIONS[t.id] || [])));
     } else if (typeof TOPIC_1_QUESTIONS !== 'undefined') {
       pool.push(...TOPIC_1_QUESTIONS);
     }
@@ -246,11 +242,11 @@ class TeacherManager {
       const unlocked = typeof UNLOCKED_TOPIC_IDS !== 'undefined' ? UNLOCKED_TOPIC_IDS : [1];
       const sizeOf = (id) => (ALL_TOPIC_COLLECTIONS[id] || []).length;
       const total = TOPICS_DATA.reduce((n, t) => n + sizeOf(t.id), 0);
-      const opts = [['all', `Todos os Tópicos (${total} Questões nos Tópicos 1 a ${TOPICS_DATA.length})`]];
+      const opts = [['all', `Todos os Tópicos (${total} Questões de Biofísica e Bioquímica)`]];
       TOPICS_DATA.forEach(t => {
         opts.push([String(t.id), unlocked.includes(t.id)
-          ? `Tópico ${t.id}: ${t.shortTitle} (${sizeOf(t.id)} Questões)`
-          : `🔒 Tópico ${t.id}: ${t.shortTitle} (${sizeOf(t.id)} Questões, bloqueado aos alunos)`]);
+          ? `${topicLabel(t.id, true)}: ${t.shortTitle} (${sizeOf(t.id)} Questões)`
+          : `🔒 ${topicLabel(t.id, true)}: ${t.shortTitle} (${sizeOf(t.id)} Questões, bloqueado aos alunos)`]);
       });
       this.topicSelect.innerHTML = '';
       opts.forEach(([value, text]) => {
@@ -518,7 +514,7 @@ class TeacherManager {
     if (this.statTopicLabel) {
       this.statTopicLabel.textContent = this.currentTopic === 'all' 
         ? 'Todos os Tópicos' 
-        : `No Tópico ${this.currentTopic}`;
+        : topicLabel(this.currentTopic, true);
     }
 
     // Contadores das abas no contexto do tópico selecionado
@@ -587,7 +583,7 @@ class TeacherManager {
                 <input type="checkbox" class="teacher-q-checkbox" data-id="${q.id}" ${isSelected ? 'checked' : ''}>
                 <span class="teacher-q-id">${questionLabel(q.id)}</span>
               </label>
-              <span class="teacher-topic-badge">Tópico ${q.topicId}</span>
+              <span class="teacher-topic-badge">${topicLabel(q.topicId, true)}</span>
               ${isExcluded 
                 ? '<span class="teacher-status-badge badge-danger">🗑️ Para Eliminar do Repositório</span>' 
                 : '<span class="teacher-status-badge badge-success">✅ Ativa no Banco</span>'}
@@ -742,7 +738,6 @@ class TeacherManager {
 
     // Agrupar por Tópico
     const byTopic = {};
-    for (let t = 1; t <= 5; t++) byTopic[t] = [];
 
     excludedArray.forEach(id => {
       const q = this.allQuestions.find(item => item.id === id);
@@ -753,13 +748,13 @@ class TeacherManager {
 
     let text = `Por favor elimina do repositório as seguintes perguntas selecionadas no Painel do Docente:\n\n`;
     let totalCount = 0;
-    for (let t = 1; t <= 5; t++) {
+    Object.keys(byTopic).map(Number).sort((a, b) => a - b).forEach(t => {
       if (byTopic[t] && byTopic[t].length > 0) {
-        text += `- Tópico ${t} (${byTopic[t].length} perguntas): [${byTopic[t].join(', ')}]\n`;
+        text += `- ${topicLabel(t, true)} (${byTopic[t].length} perguntas): [${byTopic[t].join(', ')}]\n`;
         totalCount += byTopic[t].length;
       }
-    }
-    text += `\nTotal: ${totalCount} perguntas a remover permanentemente dos ficheiros topicX.js no repositório GitHub.`;
+    });
+    text += `\nTotal: ${totalCount} perguntas a remover permanentemente dos ficheiros js/data/ (topicX.js e bq-topicX.js) no repositório GitHub.`;
 
     this.textareaRepoIds.value = text;
     this.modalRepoIds.classList.remove('hidden');
@@ -778,24 +773,27 @@ class TeacherManager {
     const remaining = questionsInTopic.filter(q => !this.excludedIds.has(q.id));
     const excludedCount = questionsInTopic.length - remaining.length;
 
-    const fileContent = `const TOPIC_${tId}_QUESTIONS = ${JSON.stringify(remaining, null, 2)};\n`;
+    const isBq = subjectOfTopic(tId) === 'bioquimica';
+    const constName = `${isBq ? 'BQ_' : ''}TOPIC_${topicNumber(tId)}_QUESTIONS`;
+    const fileName = `${isBq ? 'bq-' : ''}topic${topicNumber(tId)}.js`;
+    const fileContent = `const ${constName} = ${JSON.stringify(remaining, null, 2)};\n`;
     const blob = new Blob([fileContent], { type: 'application/javascript;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `topic${tId}.js`;
+    a.download = fileName;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
 
-    this.toast(`💾 Ficheiro topic${tId}.js descarregado com sucesso (${remaining.length} perguntas guardadas, ${excludedCount} eliminadas)!`, 'toast-success');
+    this.toast(`💾 Ficheiro ${fileName} descarregado com sucesso (${remaining.length} perguntas guardadas, ${excludedCount} eliminadas)!`, 'toast-success');
   }
 
   // Exportar relatório de auditoria
   exportAuditReport() {
     const excludedArray = [...this.excludedIds].sort((a, b) => a - b);
-    let report = `RELATÓRIO DE AUDITORIA E ELIMINAÇÃO DE QUESTÕES - BIOFÍSICA MÉDICA\n`;
+    let report = `RELATÓRIO DE AUDITORIA E ELIMINAÇÃO DE QUESTÕES - BIOFÍSICA E BIOQUÍMICA\n`;
     report += `Data de Emissão: ${new Date().toLocaleString('pt-PT')}\n`;
     report += `Total de Questões no Banco: ${this.allQuestions.length}\n`;
     report += `Total de Questões Marcadas para Eliminação: ${excludedArray.length}\n`;
