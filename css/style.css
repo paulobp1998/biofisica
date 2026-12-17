@@ -243,6 +243,54 @@ body {
   display: none !important;
 }
 
+/* Seletor de unidade curricular (Biofísica | Bioquímica) */
+.subject-switch {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 1.25rem auto;
+  padding: 0.3rem;
+  gap: 0.3rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+}
+
+.subject-btn {
+  min-height: 44px;
+  padding: 0.5rem 1.4rem;
+  border: none;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.subject-btn:hover { color: var(--text-primary); }
+.subject-btn:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
+
+.subject-btn[aria-pressed="true"] {
+  background-color: var(--color-brand-light);
+  color: var(--color-brand);
+}
+
+.subject-switch-compact { margin: 0 0 1.25rem 0; }
+
+/* Conteúdo só de Biofísica: formulário de Física, Bases e aviso do Tópico 1 */
+html[data-subject="bioquimica"] #formulario-panel,
+html[data-subject="bioquimica"] #formulario-fab,
+html[data-subject="bioquimica"] #btn-view-bases,
+html[data-subject="bioquimica"] #btn-study-to-bases,
+html[data-subject="bioquimica"] #cluny-notice-banner {
+  display: none !important;
+}
+
+@media (max-width: 480px) {
+  .subject-btn { padding: 0.5rem 0.9rem; }
+}
+
 /* Secção Hero */
 .hero-section {
   text-align: center;
@@ -2123,7 +2171,7 @@ mark {
   }
 
   /* Ocultar toda a interface do site */
-  .navbar, .footer, .hero-section, .topics-grid, .hero-actions,
+  .navbar, .footer, .subject-switch, .hero-section, .topics-grid, .hero-actions,
   .btn, .modal-backdrop, #view-home, #view-quiz, #view-results,
   #view-study, #view-stats, .toast-container, #modal-session,
   #modal-search, #modal-worksheet {

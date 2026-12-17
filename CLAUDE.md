@@ -1,4 +1,4 @@
-# Biofísica — question bank rules
+# Biofísica e Bioquímica — question bank rules
 
 Static quiz site for 1st-year Nursing students (Licenciatura em Enfermagem, Portugal).
 Question banks live in `js/data/topicN.js` (topics 1–5: 1 Força/Equilíbrio/Alavancas, 2 Elasticidade/Osteomedular, 3 Hidrodinâmica, 4 Hidrostática, 5 Física atómica e nuclear), each a `const TOPIC_N_QUESTIONS = [ ... ];` array.
@@ -9,6 +9,16 @@ Question banks live in `js/data/topicN.js` (topics 1–5: 1 Força/Equilíbrio/A
 - Write new questions straight into the file (append before the closing `];`). Do not print them in chat; reply with a short summary (IDs added, subtopics covered).
 - Work in batches of 10–20 questions.
 - Run the validation script below after each batch.
+
+## Bioquímica section
+
+- Second subject on the same site, kept apart by the home-page switch (`SUBJECTS`, `getSubject()`, `subjectOfTopic()`, `subjectQuestions()` in `js/questions-data.js`; choice saved in `biofisica_subject`). Any new view that lists questions, topics or stats must use the subject helpers, so the two subjects never mix.
+- Topic IDs 11–19 = Bioquímica topics 1–9. Always display with `topicLabel()` ("Tópico 1" / "Bioquímica, Tópico 1"), never "Tópico 11".
+- Topic 1 (Introdução à Bioquímica e compostos orgânicos): `js/data/bq-topic1.js` (`BQ_TOPIC_1_QUESTIONS`), 200 questions, IDs 11001–11200. Next topics: `bq-topicN.js`, IDs (10+N)001 onwards.
+- Theory blocks and the question ranges of each concept are in `js/study-content.js` (`bq1-*`). Questions are ordered by concept, so a replacement question must stay within the same concept range.
+- Same object format, language and distractor rules as below. Questions come from the lecture content, but never mention slides, pages, figures or "a aula".
+- Formulas with `<sub>`/`<sup>` (CH<sub>3</sub>, H<sup>+</sup>); bonds with an en dash (CH<sub>3</sub>–CH<sub>2</sub>–OH, –COOH).
+- Accuracy: β-hidroxibutirato counts as a "corpo cetónico" but is not chemically a ketone; CO<sub>2</sub>, carbonates and cyanides are inorganic although they contain carbon; "apolar" applies to hydrocarbons, not to all organic compounds; a fenol has the –OH directly on the aromatic ring, so it is not an álcool; bacteria have DNA but no nucleus or mitochondria.
 
 ## Class quizzes (Arena)
 
@@ -33,7 +43,7 @@ Question banks live in `js/data/topicN.js` (topics 1–5: 1 Força/Equilíbrio/A
 }
 ```
 
-- IDs: topic N uses the range N001–N999, consecutive, never reused. Topic 1 has 200 questions (1001–1200); topic 2 has 200 (2201–2404; 2234, 2235, 2273 and 2298 were removed because they relied on k = E·A/L₀, and their IDs stay unused). Topic 3 has 200 (3001–3208; 3096, 3097, 3098, 3100, 3110, 3144, 3145 and 3147 were removed because the lecture slides do not cover them, and their IDs stay unused). Topic 4 has 200 (4001–4200) and topic 5 has 200 (5001–5200). Students see only topics listed in `UNLOCKED_TOPIC_IDS` in `js/questions-data.js` (currently 1–5). Always confirm the last ID with `tail` before adding.
+- IDs: topic N uses the range N001–N999, consecutive, never reused. Topic 1 has 200 questions (1001–1200); topic 2 has 200 (2201–2404; 2234, 2235, 2273 and 2298 were removed because they relied on k = E·A/L₀, and their IDs stay unused). Topic 3 has 200 (3001–3208; 3096, 3097, 3098, 3100, 3110, 3144, 3145 and 3147 were removed because the lecture slides do not cover them, and their IDs stay unused). Topic 4 has 200 (4001–4200) and topic 5 has 200 (5001–5200). Students see only topics listed in `UNLOCKED_TOPIC_IDS` in `js/questions-data.js` (currently 1–5 and 11). Always confirm the last ID with `tail` before adding.
 - Exactly 4 options. Exactly 3 entries in `distractorAnalysis`, one per WRONG option, **in the same order as the wrong options appear** (skip the correct index).
 - Each distractor entry starts with "Está incorreta:" and says *why* that option is wrong. It must not just restate the option.
 - `correctIndex` must be balanced across a batch (roughly equal counts of 0, 1, 2, 3).

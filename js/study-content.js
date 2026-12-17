@@ -1,5 +1,5 @@
 /**
- * Conteúdo de estudo estruturado (Tópicos 1 a 3) e glossário de termos.
+ * Conteúdo de estudo estruturado (Biofísica, Tópicos 1 a 3; Bioquímica, Tópico 1) e glossário de termos.
  *
  * - STUDY_BLOCKS: resumo teórico dividido em conceitos. Cada conceito tem fórmulas,
  *   corpo, erro comum e aplicação em enfermagem. Os conceitos são ligados às perguntas
@@ -302,6 +302,225 @@ const STUDY_BLOCKS = [
       </ul>`,
     pitfall: 'Na lei de Poiseuille entra o raio à 4.ª potência, não o diâmetro nem R². Para comparar dois tubos, basta a razão dos raios elevada à 4.ª potência.',
     nursing: 'Para perfundir rapidamente, um cateter de maior calibre (menor número G) e mais curto permite maior caudal; a escolha segue sempre a prescrição e o protocolo da instituição.'
+  },
+  // ------------------------------------------------- Bioquímica, Tópico 1
+  {
+    id: 'bq1-celula',
+    topicId: 11,
+    icon: '🦠',
+    title: 'A célula: procariontes e eucariontes',
+    formulas: [
+      { expr: '1 mm = 1000 µm', note: 'conversão usada nas dimensões celulares' },
+      { expr: '≈ 1–10 µm', note: 'célula procariótica' },
+      { expr: '≈ 10–100 µm', note: 'célula eucariótica' }
+    ],
+    body: `
+      <ul>
+        <li><strong>Célula:</strong> unidade básica da vida. As menores células são bactérias, com cerca de 0,2–0,3 µm.</li>
+        <li><strong>Procariontes</strong> (bactérias): estrutura simples, sem núcleo e sem organelos membranares. O ADN é geralmente circular e está livre no citoplasma.</li>
+        <li><strong>Eucariontes</strong> (células humanas, fungos, plantas): estrutura complexa, com ADN linear dentro do núcleo, delimitado pela membrana nuclear, e com organelos membranares, como as mitocôndrias.</li>
+        <li><strong>O que têm em comum:</strong> membrana celular, citoplasma, ADN e ribossomas.</li>
+        <li><strong>Níveis de organização:</strong> átomo → molécula → célula → tecido → órgão → sistema → organismo.</li>
+      </ul>`,
+    pitfall: 'Os procariontes têm material genético. O que lhes falta é o núcleo que o separa do citoplasma.',
+    nursing: 'Muitos antibióticos atuam em estruturas próprias das bactérias, o que permite atingi-las com menor dano para as células do utente.'
+  },
+  {
+    id: 'bq1-metabolismo',
+    topicId: 11,
+    icon: '🔥',
+    title: 'Bioquímica e metabolismo',
+    formulas: [
+      { expr: 'Catabolismo', note: 'moléculas complexas → simples; liberta energia' },
+      { expr: 'Anabolismo', note: 'moléculas simples → complexas; consome energia' }
+    ],
+    example: 'Degradar glicogénio em glicose é catabolismo; unir aminoácidos para formar uma proteína é anabolismo.',
+    body: `
+      <ul>
+        <li><strong>Bioquímica:</strong> estudo das reações químicas que ocorrem nos organismos vivos.</li>
+        <li><strong>Catabolismo:</strong> degradação de substâncias, como as dos alimentos, para obter energia.</li>
+        <li><strong>Anabolismo:</strong> biossíntese dos compostos de que a célula necessita.</li>
+        <li><strong>Metabolismo:</strong> conjunto das duas vias. Parte da energia do catabolismo, guardada no ATP, é usada no anabolismo.</li>
+        <li><strong>Três ramos:</strong> a bioquímica <em>estrutural</em> estuda a estrutura química e a forma tridimensional das biomoléculas; a <em>funcional</em>, a sua função na célula; a <em>bioenergética</em>, o fluxo de energia nas células vivas.</li>
+      </ul>`,
+    pitfall: 'Anabolismo e catabolismo ocorrem ao mesmo tempo na célula. O que varia é qual dos dois predomina.',
+    nursing: 'Num utente com uma queimadura extensa ou uma infeção grave predomina o catabolismo, pelo que se vigiam o peso e a ingestão alimentar.'
+  },
+  {
+    id: 'bq1-insulina',
+    topicId: 11,
+    icon: '🩸',
+    title: 'Insulina e ligações clínicas',
+    formulas: [
+      { expr: '21 + 30 = 51', note: 'aminoácidos da cadeia A + cadeia B da insulina' },
+      { expr: 'Recetor → sinal → GLUT4 → glicose entra', note: 'sequência da ação da insulina' }
+    ],
+    body: `
+      <ul>
+        <li><strong>Insulina:</strong> hormona formada por 51 aminoácidos em duas cadeias. Baixa a glicemia.</li>
+        <li><strong>Mecanismo de ação:</strong> 1) a insulina liga-se ao recetor na superfície da célula; 2) o recetor envia um sinal para o interior e as vesículas com GLUT4 deslocam-se para a membrana; 3) a glicose entra pelos transportadores GLUT4.</li>
+        <li><strong>Destino da glicose:</strong> produção de energia (ATP) ou reserva sob a forma de glicogénio.</li>
+        <li><strong>Sem insulina ou com resistência à insulina:</strong> entra menos glicose nas células que dependem dela e a glicemia sobe (hiperglicemia). Algumas células captam glicose sem insulina.</li>
+        <li><strong>Outras ligações clínicas:</strong> aterosclerose (excesso de colesterol LDL); anemia (hemoglobina diminuída, com fadiga e palidez); anemia falciforme (hemoglobina S, com um aminoácido trocado, eritrócitos em foice e crises dolorosas); trissomia 21 (um cromossoma 21 a mais, visível no cariótipo).</li>
+      </ul>`,
+    pitfall: 'A insulina não entra na célula com a glicose nem a transporta. Liga-se ao recetor, na superfície, e é o GLUT4 que deixa passar a glicose.',
+    nursing: 'Antes de administrar insulina rápida confirmam-se a glicemia capilar e a refeição, para prevenir a hipoglicemia.'
+  },
+  {
+    id: 'bq1-bioelementos',
+    topicId: 11,
+    icon: '🧂',
+    title: 'Bioelementos',
+    formulas: [
+      { expr: 'Primários: C, H, O, N, P, S', note: 'no conjunto, mais de 95 % da massa' },
+      { expr: 'Secundários: Na, K, Ca, Cl, Mg', note: '0,1 a 4 %' },
+      { expr: 'Oligoelementos: Fe, I, Zn, Cu, F', note: 'menos de 0,1 %' }
+    ],
+    body: `
+      <ul>
+        <li><strong>Bioelementos:</strong> elementos químicos que constituem os seres vivos, agrupados pela proporção em que existem.</li>
+        <li><strong>Primários:</strong> carbono, hidrogénio, oxigénio, azoto, fósforo e enxofre. Formam as biomoléculas.</li>
+        <li><strong>Secundários:</strong> sódio, potássio, cálcio, cloro e magnésio. Surgem muitas vezes como iões, com funções no equilíbrio de líquidos, na condução nervosa, na contração muscular e na constituição do osso (cálcio).</li>
+        <li><strong>Oligoelementos:</strong> ferro, iodo, zinco, cobre e flúor. O ferro faz parte da hemoglobina e o iodo das hormonas da tiroide.</li>
+      </ul>`,
+    pitfall: 'Pouca quantidade não significa pouca importância: a falta de ferro causa anemia e a falta de iodo altera a função da tiroide. O símbolo do azoto é N e o do sódio é Na.',
+    nursing: 'O ionograma mede iões como o sódio e o potássio no sangue; um valor alterado de potássio pode provocar arritmias.'
+  },
+  {
+    id: 'bq1-carbono',
+    topicId: 11,
+    icon: '⚫',
+    title: 'O carbono e os compostos orgânicos',
+    formulas: [
+      { expr: 'C: 4 eletrões de valência → 4 ligações covalentes', note: 'ex.: metano, CH<sub>4</sub>' },
+      { expr: 'C<sub>4</sub>H<sub>10</sub>', note: 'fórmula molecular do butano' },
+      { expr: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', note: 'fórmula condensada do butano' }
+    ],
+    example: 'No butano, cada CH<sub>3</sub> faz 3 ligações a H e 1 a C; cada CH<sub>2</sub> faz 2 a H e 2 a C. Em ambos, o carbono soma 4 ligações.',
+    body: `
+      <ul>
+        <li><strong>Carbono:</strong> com 4 eletrões de valência, forma 4 ligações covalentes. Liga-se a outros carbonos em cadeias lineares, ramificadas ou em anel, e a H, O, N, S, P e halogéneos (F, Cl, Br, I).</li>
+        <li><strong>Compostos orgânicos:</strong> têm um esqueleto de carbono. É o caso dos glícidos, lípidos, proteínas e ácidos nucleicos. Podem também ser sintetizados em laboratório.</li>
+        <li><strong>Exceções:</strong> o CO<sub>2</sub>, os carbonatos e os cianetos contêm carbono, mas são considerados inorgânicos.</li>
+        <li><strong>Classificação pela cadeia:</strong> aberta ou fechada; saturada (só ligações simples entre carbonos) ou insaturada (com ligações duplas ou triplas entre carbonos). <strong>Classificação pela função:</strong> segundo o grupo funcional.</li>
+        <li><strong>Representações:</strong> a fórmula molecular indica o número de átomos; a condensada mostra os grupos e a sua ordem; na de esqueleto, cada vértice e cada extremidade é um carbono e os H ligados a C não se desenham.</li>
+      </ul>`,
+    pitfall: 'Ter carbono não basta para ser orgânico (o CO<sub>2</sub> é inorgânico), e «orgânico» em química não quer dizer «natural».',
+    nursing: 'Quase todos os fármacos são compostos orgânicos, e a sua estrutura influencia a solubilidade, a ação e os efeitos adversos.'
+  },
+  {
+    id: 'bq1-hidrocarbonetos',
+    topicId: 11,
+    icon: '⛽',
+    title: 'Hidrocarbonetos: alcanos, alcenos e alcinos',
+    formulas: [
+      { expr: 'C<sub>n</sub>H<sub>2n+2</sub>', note: 'alcanos de cadeia aberta, sufixo -ano' },
+      { expr: 'C<sub>n</sub>H<sub>2n</sub>', note: 'alcenos com uma ligação dupla, sufixo -eno' },
+      { expr: 'C<sub>n</sub>H<sub>2n−2</sub>', note: 'alcinos com uma ligação tripla, sufixo -ino' }
+    ],
+    example: 'Com 3 carbonos: propano C<sub>3</sub>H<sub>8</sub>, propeno C<sub>3</sub>H<sub>6</sub> e propino C<sub>3</sub>H<sub>4</sub>.',
+    body: `
+      <ul>
+        <li><strong>Hidrocarbonetos:</strong> só têm carbono e hidrogénio. São apolares e, por isso, insolúveis em água.</li>
+        <li><strong>Alcanos:</strong> só ligações simples (saturados). <strong>Alcenos:</strong> pelo menos uma ligação dupla C=C. <strong>Alcinos:</strong> pelo menos uma ligação tripla C≡C. Alcenos e alcinos são insaturados.</li>
+        <li><strong>Cicloalcanos:</strong> cadeia fechada em anel, apenas com ligações simples.</li>
+        <li><strong>Prefixos (n.º de carbonos):</strong> met (1), et (2), prop (3), but (4), pent (5), hex (6), hept (7), oct (8), non (9), dec (10).</li>
+        <li><strong>Posição da ligação múltipla:</strong> indica-se com o número mais baixo possível. No pent-2-eno, a dupla começa no carbono 2.</li>
+        <li><strong>Ramificações:</strong> escolhe-se a cadeia mais longa e numera-se a partir da extremidade mais próxima do radical (ex.: 2-metilpentano).</li>
+      </ul>`,
+    pitfall: 'Um cicloalcano com um anel tem a fórmula C<sub>n</sub>H<sub>2n</sub>, igual à de um alceno, mas é saturado: perde 2 H por fechar o anel, e não por ter uma ligação dupla.',
+    nursing: 'A vaselina é uma mistura de hidrocarbonetos: por ser apolar, forma uma película que reduz a perda de água da pele.'
+  },
+  {
+    id: 'bq1-aromaticos',
+    topicId: 11,
+    icon: '⬡',
+    title: 'Aromáticos e hidrocarbonetos nos seres vivos',
+    formulas: [
+      { expr: 'C<sub>6</sub>H<sub>6</sub>', note: 'benzeno' },
+      { expr: 'C<sub>6</sub>H<sub>5</sub>–', note: 'grupo fenilo (benzeno com menos um H)' }
+    ],
+    body: `
+      <ul>
+        <li><strong>Benzeno:</strong> anel plano de 6 carbonos, com eletrões deslocalizados por todo o anel. As seis ligações C–C são iguais, o que torna o anel muito estável.</li>
+        <li><strong>Aminoácidos aromáticos:</strong> fenilalanina, tirosina e triptofano.</li>
+        <li><strong>Ácidos gordos:</strong> têm uma longa cadeia hidrocarbonada, apolar, e um grupo –COOH, polar.</li>
+        <li><strong>Saturação:</strong> os ácidos gordos saturados só têm ligações simples C–C. Os insaturados, como o ácido oleico, têm ligações duplas C=C, que nos naturais dobram em geral a cadeia e dificultam o empacotamento. As membranas e as gorduras ficam mais fluidas.</li>
+        <li><strong>Anéis fundidos:</strong> o colesterol e as hormonas esteroides têm quatro anéis fundidos.</li>
+      </ul>`,
+    pitfall: 'Os quatro anéis do colesterol não são quatro anéis de benzeno: ter anéis não torna um composto aromático.',
+    nursing: 'O azeite, rico em ácido oleico, é líquido à temperatura ambiente; a manteiga, rica em ácidos gordos saturados, é sólida. O exemplo ajuda no ensino alimentar.'
+  },
+  {
+    id: 'bq1-alcoois',
+    topicId: 11,
+    icon: '🍶',
+    title: 'Grupos funcionais com oxigénio: álcoois, fenóis e éteres',
+    formulas: [
+      { expr: 'R–OH', note: 'álcool, sufixo -ol' },
+      { expr: 'C<sub>6</sub>H<sub>5</sub>–OH', note: 'fenol' },
+      { expr: 'R–O–R\'', note: 'éter' }
+    ],
+    example: 'CH<sub>3</sub>–CH<sub>2</sub>–OH tem 2 carbonos e um –OH: é o etanol.',
+    body: `
+      <ul>
+        <li><strong>Grupo funcional:</strong> átomo ou conjunto de átomos que determina as propriedades químicas de um composto. <strong>R</strong> representa o resto da cadeia carbonada.</li>
+        <li><strong>Álcoois:</strong> –OH ligado a um carbono saturado. O etanol é usado como antissético a 70 % e é metabolizado sobretudo no fígado; o metanol é tóxico; o glicerol tem três –OH.</li>
+        <li><strong>Solubilidade:</strong> o –OH é polar. Os compostos pequenos com vários –OH, como o glicerol e a glicose, são muito solúveis em água.</li>
+        <li><strong>Fenóis:</strong> –OH ligado diretamente a um anel aromático. Existe na tirosina e no paracetamol.</li>
+        <li><strong>Éteres:</strong> um oxigénio entre dois grupos de carbono. São exemplos o éter dietílico, antigo anestésico, e o sevoflurano, anestésico inalatório atual.</li>
+      </ul>`,
+    pitfall: 'Ter um anel e um –OH não chega para ser fenol: o –OH tem de estar ligado ao próprio anel aromático. Se houver um carbono saturado pelo meio, é um álcool.',
+    nursing: 'A solução antissética de etanol deve secar na pele antes da punção, para ter tempo de atuar e evitar ardor.'
+  },
+  {
+    id: 'bq1-carbonilo',
+    topicId: 11,
+    icon: '🧪',
+    title: 'Grupo carbonilo: aldeídos e cetonas',
+    formulas: [
+      { expr: 'R–CHO', note: 'aldeído, sufixo -al' },
+      { expr: 'R–CO–R\'', note: 'cetona, sufixo -ona' }
+    ],
+    example: 'CH<sub>3</sub>–CH<sub>2</sub>–CHO é o propanal (aldeído); CH<sub>3</sub>–CO–CH<sub>3</sub> é a propanona, ou acetona (cetona).',
+    body: `
+      <ul>
+        <li><strong>Carbonilo:</strong> carbono ligado ao oxigénio por uma ligação dupla (C=O). É o grupo característico dos aldeídos e das cetonas; também faz parte do carboxilo e dos ésteres.</li>
+        <li><strong>Aldeídos:</strong> o carbonilo está na extremidade da cadeia, ligado a pelo menos um H. Exemplos: metanal (formaldeído) e etanal (acetaldeído).</li>
+        <li><strong>Cetonas:</strong> o carbonilo está entre dois carbonos. Exemplos: propanona (acetona) e pentan-2-ona.</li>
+        <li><strong>Formol:</strong> solução aquosa de formaldeído, usada para conservar tecidos.</li>
+        <li><strong>Acetaldeído:</strong> produto tóxico do metabolismo do etanol no fígado.</li>
+        <li><strong>Corpos cetónicos:</strong> produzidos no fígado a partir de ácidos gordos quando falta insulina ou glicose disponível. Em excesso causam cetoacidose, e a acetona pode sentir-se no hálito.</li>
+      </ul>`,
+    pitfall: 'Na fórmula condensada, –CHO é um aldeído e não um álcool: o oxigénio está ligado ao carbono por uma ligação dupla, e não a um H.',
+    nursing: 'Num utente com diabetes, hálito a acetona, náuseas e respiração rápida e profunda são sinais de alerta para cetoacidose.'
+  },
+  {
+    id: 'bq1-acidos',
+    topicId: 11,
+    icon: '🧬',
+    title: 'Ácidos carboxílicos, ésteres, aminas e biomoléculas',
+    formulas: [
+      { expr: 'R–COOH ⇌ R–COO<sup>−</sup> + H<sup>+</sup>', note: 'ácido carboxílico' },
+      { expr: 'R–COOH + R\'–OH ⇌ R–COO–R\' + H<sub>2</sub>O', note: 'esterificação' },
+      { expr: 'R–NH<sub>2</sub> + H<sup>+</sup> ⇌ R–NH<sub>3</sub><sup>+</sup>', note: 'amina (básica)' }
+    ],
+    example: 'CH<sub>3</sub>–COO–CH<sub>3</sub>: a parte do C=O tem 2 carbonos (etanoato) e o radical do O tem 1 (metilo): etanoato de metilo.',
+    body: `
+      <ul>
+        <li><strong>Ácidos carboxílicos</strong> (–COOH, sufixo -oico): o grupo carboxilo junta um carbonilo e um hidroxilo no mesmo carbono e pode libertar H<sup>+</sup>. Exemplos: ácido acético, ácido láctico e ácidos gordos.</li>
+        <li><strong>Ésteres</strong> (–COO–): formam-se a partir de um ácido carboxílico e de um álcool, com libertação de água. Um triglicérido é glicerol ligado a 3 ácidos gordos por 3 ligações éster. A aspirina tem um éster e um ácido carboxílico.</li>
+        <li><strong>Aminas</strong> (–NH<sub>2</sub>): derivam do amoníaco (NH<sub>3</sub>) e têm carácter básico. Há aminas na dopamina, na adrenalina e na histamina.</li>
+      </ul>
+      <p><strong>Grupos funcionais nas biomoléculas</strong></p>
+      <ul>
+        <li><strong>Glicose:</strong> vários –OH e um aldeído (na forma aberta).</li>
+        <li><strong>Aminoácidos:</strong> uma amina e um carboxilo. São as unidades das proteínas.</li>
+        <li><strong>Ácidos gordos:</strong> um carboxilo e uma cadeia hidrocarbonada.</li>
+        <li><strong>Ácido láctico:</strong> um –OH e um carboxilo.</li>
+      </ul>`,
+    pitfall: 'Um éster (–COO–) tem um C=O junto ao oxigénio; um éter (–O–) não tem. Os nomes são parecidos, os grupos são diferentes.',
+    nursing: 'Um lactato elevado pode indicar que os tecidos estão a receber pouco oxigénio, como no choque; se o ácido láctico se acumular, o pH do sangue desce.'
   }
 ];
 
@@ -334,6 +553,20 @@ const T3_CONCEPT_RANGES = {
   't3-poiseuille': [[151, 200]]
 };
 
+// Bioquímica, Tópico 1 (topicId 11): IDs 11001 a 11200 (posição = id - 11000).
+const BQ1_CONCEPT_RANGES = {
+  'bq1-celula': [[1, 18]],
+  'bq1-metabolismo': [[19, 34]],
+  'bq1-insulina': [[35, 56]],
+  'bq1-bioelementos': [[57, 76]],
+  'bq1-carbono': [[77, 98]],
+  'bq1-hidrocarbonetos': [[99, 122]],
+  'bq1-aromaticos': [[123, 140]],
+  'bq1-alcoois': [[141, 160]],
+  'bq1-carbonilo': [[161, 178]],
+  'bq1-acidos': [[179, 200]]
+};
+
 function getConceptId(questionId) {
   const topic = Math.floor(questionId / 1000);
   if (topic === 1) {
@@ -353,6 +586,13 @@ function getConceptId(questionId) {
   if (topic === 3) {
     const pos = questionId - 3000;
     for (const [cid, ranges] of Object.entries(T3_CONCEPT_RANGES)) {
+      if (ranges.some(([a, b]) => pos >= a && pos <= b)) return cid;
+    }
+    return null;
+  }
+  if (topic === 11) {
+    const pos = questionId - 11000;
+    for (const [cid, ranges] of Object.entries(BQ1_CONCEPT_RANGES)) {
       if (ranges.some(([a, b]) => pos >= a && pos <= b)) return cid;
     }
     return null;
@@ -433,5 +673,52 @@ const GLOSSARY = [
   { t: 'Caudal (D)', a: ['débito', 'D = V/t'], d: 'Volume de líquido que passa numa secção do condutor por unidade de tempo: D = V / t (1 cm³ = 1 mL).', c: 't3-poiseuille' },
   { t: 'Lei de Poiseuille', a: ['Poiseuille', 'R⁴'], d: 'D = π · ΔP · R⁴ / (8 · η · L), em regime laminar: o caudal é proporcional à 4.ª potência do raio.', c: 't3-poiseuille' },
   { t: 'Resistência hidráulica (R<sub>h</sub>)', a: ['resistência hidráulica', 'R<sub>h</sub>', 'Rh'], d: 'R<sub>h</sub> = 8 · η · L / (π · R⁴), com ΔP = R<sub>h</sub> · D. Em poiseuille/cm³ (ΔP em N/m², D em cm³/s).', c: 't3-poiseuille' },
-  { t: 'Gauge (G)', a: ['cateter', 'calibre do cateter'], d: 'Escala do calibre dos cateteres: quanto menor o número, maior o diâmetro (14G tem maior raio do que 22G).', c: 't3-poiseuille' }
+  { t: 'Gauge (G)', a: ['cateter', 'calibre do cateter'], d: 'Escala do calibre dos cateteres: quanto menor o número, maior o diâmetro (14G tem maior raio do que 22G).', c: 't3-poiseuille' },
+  // Bioquímica
+  { t: 'Célula', d: 'Unidade básica da vida.', c: 'bq1-celula' },
+  { t: 'Procarionte', a: ['célula procariótica', 'bactéria'], d: 'Célula sem núcleo nem organelos membranares; o ADN, geralmente circular, está livre no citoplasma. Ex.: bactérias.', c: 'bq1-celula' },
+  { t: 'Eucarionte', a: ['célula eucariótica'], d: 'Célula com ADN linear dentro de um núcleo e com organelos membranares. Ex.: células humanas, fungos e plantas.', c: 'bq1-celula' },
+  { t: 'Organelo membranar', a: ['mitocôndria', 'organelo'], d: 'Compartimento da célula eucariótica delimitado por membrana, como a mitocôndria.', c: 'bq1-celula' },
+  { t: 'Bioquímica', d: 'Estudo das reações químicas que ocorrem nos organismos vivos.', c: 'bq1-metabolismo' },
+  { t: 'Metabolismo', d: 'Conjunto das reações químicas de degradação (catabolismo) e de síntese (anabolismo) da célula.', c: 'bq1-metabolismo' },
+  { t: 'Catabolismo', a: ['degradação'], d: 'Degradação de moléculas para obter energia.', c: 'bq1-metabolismo' },
+  { t: 'Anabolismo', a: ['biossíntese'], d: 'Síntese dos compostos de que a célula necessita, com consumo de energia.', c: 'bq1-metabolismo' },
+  { t: 'Bioenergética', d: 'Ramo da bioquímica que estuda o fluxo de energia nas células vivas.', c: 'bq1-metabolismo' },
+  { t: 'ATP', a: ['energia celular'], d: 'Molécula que a célula usa como fonte imediata de energia.', c: 'bq1-metabolismo' },
+  { t: 'Insulina', d: 'Hormona de 51 aminoácidos (cadeia A com 21 e cadeia B com 30) que baixa a glicemia.', c: 'bq1-insulina' },
+  { t: 'GLUT4', a: ['transportador de glicose'], d: 'Transportador que, por ação da insulina, passa das vesículas para a membrana e deixa entrar a glicose na célula.', c: 'bq1-insulina' },
+  { t: 'Glicemia', a: ['hiperglicemia', 'hipoglicemia'], d: 'Concentração de glicose no sangue. Hiperglicemia: valor alto; hipoglicemia: valor baixo.', c: 'bq1-insulina' },
+  { t: 'Glicogénio', d: 'Forma de reserva da glicose nas células animais, sobretudo no fígado e no músculo.', c: 'bq1-insulina' },
+  { t: 'Hemoglobina S', a: ['anemia falciforme', 'HbS'], d: 'Hemoglobina com um aminoácido trocado, que deforma os eritrócitos em foice (anemia falciforme).', c: 'bq1-insulina' },
+  { t: 'Aterosclerose', a: ['LDL', 'colesterol LDL'], d: 'Doença das artérias associada ao excesso de colesterol LDL.', c: 'bq1-insulina' },
+  { t: 'Cariótipo', a: ['trissomia 21'], d: 'Conjunto dos cromossomas de uma célula. Na trissomia 21 mostra um cromossoma 21 a mais.', c: 'bq1-insulina' },
+  { t: 'Bioelementos primários', a: ['bioelementos', 'CHONPS'], d: 'C, H, O, N, P e S: no conjunto, mais de 95 % da massa dos seres vivos.', c: 'bq1-bioelementos' },
+  { t: 'Bioelementos secundários', a: ['eletrólitos'], d: 'Na, K, Ca, Cl e Mg: entre 0,1 e 4 % da massa.', c: 'bq1-bioelementos' },
+  { t: 'Oligoelementos', a: ['elementos vestigiais', 'ferro', 'iodo'], d: 'Fe, I, Zn, Cu e F: menos de 0,1 % da massa, mas essenciais.', c: 'bq1-bioelementos' },
+  { t: 'Composto orgânico', a: ['química orgânica'], d: 'Composto com esqueleto de carbono. O CO<sub>2</sub>, os carbonatos e os cianetos são exceções inorgânicas.', c: 'bq1-carbono' },
+  { t: 'Ligação covalente', a: ['eletrões de valência'], d: 'Ligação por partilha de eletrões entre átomos. O carbono forma quatro.', c: 'bq1-carbono' },
+  { t: 'Halogéneos', a: ['flúor', 'cloro', 'bromo', 'iodo'], d: 'Flúor, cloro, bromo e iodo: elementos que podem ligar-se ao carbono.', c: 'bq1-carbono' },
+  { t: 'Fórmula molecular', a: ['fórmula condensada', 'fórmula de esqueleto'], d: 'Indica o número de átomos de cada elemento. A condensada mostra os grupos pela ordem; a de esqueleto mostra só as ligações entre carbonos.', c: 'bq1-carbono' },
+  { t: 'Hidrocarboneto', d: 'Composto só com carbono e hidrogénio; apolar e insolúvel em água.', c: 'bq1-hidrocarbonetos' },
+  { t: 'Alcano', a: ['C<sub>n</sub>H<sub>2n+2</sub>', 'saturado'], d: 'Hidrocarboneto só com ligações simples (saturado). Sufixo -ano.', c: 'bq1-hidrocarbonetos' },
+  { t: 'Alceno', a: ['ligação dupla', 'insaturado'], d: 'Hidrocarboneto com ligação dupla C=C (insaturado). Sufixo -eno.', c: 'bq1-hidrocarbonetos' },
+  { t: 'Alcino', a: ['ligação tripla'], d: 'Hidrocarboneto com ligação tripla C≡C (insaturado). Sufixo -ino.', c: 'bq1-hidrocarbonetos' },
+  { t: 'Cicloalcano', d: 'Hidrocarboneto em anel, só com ligações simples.', c: 'bq1-hidrocarbonetos' },
+  { t: 'Benzeno', a: ['aromático', 'anel aromático'], d: 'Anel plano C<sub>6</sub>H<sub>6</sub> com eletrões deslocalizados e seis ligações C–C iguais.', c: 'bq1-aromaticos' },
+  { t: 'Fenilo', d: 'Grupo C<sub>6</sub>H<sub>5</sub>–: benzeno com menos um hidrogénio. Não confundir com fenol.', c: 'bq1-aromaticos' },
+  { t: 'Aminoácidos aromáticos', a: ['fenilalanina', 'tirosina', 'triptofano'], d: 'Fenilalanina, tirosina e triptofano.', c: 'bq1-aromaticos' },
+  { t: 'Ácido gordo', a: ['ácido oleico', 'ácido gordo insaturado'], d: 'Cadeia hidrocarbonada com um grupo –COOH. É saturado se só tiver ligações simples C–C e insaturado se tiver ligações duplas C=C.', c: 'bq1-aromaticos' },
+  { t: 'Grupo funcional', a: ['R'], d: 'Átomo ou conjunto de átomos que determina as propriedades químicas de um composto.', c: 'bq1-alcoois' },
+  { t: 'Álcool', a: ['hidroxilo', 'etanol', 'metanol', 'glicerol'], d: 'Composto com –OH ligado a um carbono saturado. Sufixo -ol.', c: 'bq1-alcoois' },
+  { t: 'Fenol', a: ['paracetamol'], d: 'Composto com –OH ligado diretamente a um anel aromático.', c: 'bq1-alcoois' },
+  { t: 'Éter', a: ['sevoflurano', 'éter dietílico'], d: 'Composto com um oxigénio entre dois grupos de carbono (R–O–R\').', c: 'bq1-alcoois' },
+  { t: 'Carbonilo', a: ['C=O'], d: 'Grupo C=O, presente nos aldeídos e nas cetonas.', c: 'bq1-carbonilo' },
+  { t: 'Aldeído', a: ['formaldeído', 'acetaldeído', 'formol'], d: 'Composto com carbonilo na extremidade da cadeia (–CHO). Sufixo -al.', c: 'bq1-carbonilo' },
+  { t: 'Cetona', a: ['acetona', 'propanona'], d: 'Composto com carbonilo entre dois carbonos. Sufixo -ona.', c: 'bq1-carbonilo' },
+  { t: 'Corpos cetónicos', a: ['cetoacidose'], d: 'Compostos produzidos no fígado a partir de ácidos gordos. Em excesso causam cetoacidose.', c: 'bq1-carbonilo' },
+  { t: 'Ácido carboxílico', a: ['carboxilo', 'COOH', 'ácido láctico', 'ácido acético'], d: 'Composto com o grupo –COOH, que pode libertar H<sup>+</sup>. Sufixo -oico.', c: 'bq1-acidos' },
+  { t: 'Éster', a: ['esterificação', 'aspirina'], d: 'Composto R–COO–R\', formado a partir de um ácido carboxílico e de um álcool, com libertação de água.', c: 'bq1-acidos' },
+  { t: 'Triglicérido', a: ['triglicéridos', 'gordura'], d: 'Glicerol ligado a três ácidos gordos por ligações éster.', c: 'bq1-acidos' },
+  { t: 'Amina', a: ['NH<sub>2</sub>', 'dopamina', 'adrenalina', 'histamina'], d: 'Composto derivado do amoníaco, de carácter básico (R–NH<sub>2</sub>).', c: 'bq1-acidos' },
+  { t: 'Aminoácido', a: ['proteína'], d: 'Unidade das proteínas, com um grupo amina e um grupo carboxilo.', c: 'bq1-acidos' }
 ];

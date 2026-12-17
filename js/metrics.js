@@ -325,7 +325,7 @@ const Metrics = (() => {
     $('metrics-topics').innerHTML = topics.length
       ? topics.map(([t, p], i) => `
         <div class="metrics-bar-row">
-          <span class="metrics-bar-label">Tópico ${esc(t)}</span>
+          <span class="metrics-bar-label">${esc(topicLabel(t, true))}</span>
           <div class="metrics-bar-track"><div class="metrics-bar-fill" style="width:${Math.round(p)}%"></div></div>
           <span class="metrics-bar-value">${Math.round(p)} % · ${topicCounts[i][1]} resp.</span>
         </div>`).join('')

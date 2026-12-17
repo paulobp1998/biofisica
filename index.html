@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BioFísica Interativa | Enfermagem (1.º Ano)</title>
+  <title>Biofísica e Bioquímica Interativas | Enfermagem (1.º Ano)</title>
   <meta name="theme-color" content="#0369a1">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://paulobp1998.github.io/biofisica/">
-  <meta property="og:title" content="BioFísica Interativa | Enfermagem (1.º Ano)">
-  <meta property="og:description" content="Plataforma interativa e 100% gratuita para estudantes do 1.º ano de Licenciatura em Enfermagem praticarem os conteúdos de Biofísica com questões de escolha múltipla e aplicações clínicas.">
+  <meta property="og:title" content="Biofísica e Bioquímica Interativas | Enfermagem (1.º Ano)">
+  <meta property="og:description" content="Plataforma interativa e 100% gratuita para estudantes do 1.º ano de Licenciatura em Enfermagem praticarem os conteúdos de Biofísica e Bioquímica com questões de escolha múltipla e aplicações clínicas.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://paulobp1998.github.io/biofisica/">
   <meta property="og:locale" content="pt_PT">
-  <meta name="description" content="Plataforma interativa e 100% gratuita para estudantes do 1.º ano de Licenciatura em Enfermagem praticarem os conteúdos de Biofísica com questões de escolha múltipla e aplicações clínicas.">
-  <script>(function(){try{var t=localStorage.getItem('biofisica_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);var s=parseFloat(localStorage.getItem('biofisica_font_scale'));if(s)document.documentElement.style.setProperty('--font-scale',s)}catch(e){}})()</script>
-  <link rel="stylesheet" href="css/style.css?v=4.9">
+  <meta name="description" content="Plataforma interativa e 100% gratuita para estudantes do 1.º ano de Licenciatura em Enfermagem praticarem os conteúdos de Biofísica e Bioquímica com questões de escolha múltipla e aplicações clínicas.">
+  <script>(function(){try{var t=localStorage.getItem('biofisica_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);document.documentElement.setAttribute('data-subject',localStorage.getItem('biofisica_subject')==='bioquimica'?'bioquimica':'biofisica');var s=parseFloat(localStorage.getItem('biofisica_font_scale'));if(s)document.documentElement.style.setProperty('--font-scale',s)}catch(e){}})()</script>
+  <link rel="stylesheet" href="css/style.css?v=5.0">
   <link rel="stylesheet" href="css/formulario.css?v=1.2">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩺</text></svg>">
 </head>
@@ -26,7 +26,7 @@
       <a href="#" class="nav-brand" id="nav-brand">
         <span class="brand-icon">🩺</span>
         <div class="brand-text">
-          <span>BioFísica</span>
+          <span>Biofísica e Bioquímica</span>
           <span class="brand-subtitle">Enfermagem • 1.º Ano</span>
         </div>
       </a>
@@ -96,8 +96,12 @@
       </div>
 
       <div class="hero-section">
-        <span class="hero-tag" id="hero-tag">✨ 100% Gratuito • 600 Questões de Biofísica Ativas (Tópicos 1 a 3) • Ensino Superior</span>
-        <h1 class="hero-title">Prática Interativa de Biofísica Médica</h1>
+        <div class="subject-switch" role="group" aria-label="Unidade curricular">
+          <button type="button" class="subject-btn" data-subject="biofisica" aria-pressed="true">⚛️ Biofísica</button>
+          <button type="button" class="subject-btn" data-subject="bioquimica" aria-pressed="false">🧬 Bioquímica</button>
+        </div>
+        <span class="hero-tag" id="hero-tag">✨ 100% Gratuito • 1000 Questões de Biofísica Ativas (Tópicos 1 a 5) • Ensino Superior</span>
+        <h1 class="hero-title" id="hero-title">Prática Interativa de Biofísica Médica</h1>
         <p class="hero-desc" id="hero-desc">
           Consolida os conteúdos das tuas aulas com <strong>600 questões de Biofísica</strong> rigorosas do <strong>Tópico 1 (Força, Estado de Equilíbrio e Alavancas)</strong>, do <strong>Tópico 2 (Elasticidade e Sistema Osteomedular)</strong> e do <strong>Tópico 3 (Hidrodinâmica)</strong>, com justificações científicas completas, análise detalhada de distratores e notas de aplicação prática.
         </p>
@@ -115,7 +119,7 @@
             📊 As Minhas Estatísticas & Conquistas
           </button>
           <button class="btn btn-primary" id="btn-open-arena" style="background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%); border-color: #6366f1;">
-            ⚔️ Arena BioFísica (Batalha em Grupo ao Vivo)
+            ⚔️ Arena ao Vivo (Batalha em Grupo)
           </button>
         </div>
 
@@ -205,7 +209,7 @@
                 📋 Copiar ID
               </button>
             </div>
-            <span class="question-difficulty-tag">Biofísica Médica</span>
+            <span class="question-difficulty-tag"><span class="subject-name">Biofísica</span></span>
           </div>
           <h3 class="question-text" id="question-text">Enunciado da pergunta científica aqui...</h3>
           <div id="question-figure"></div>
@@ -293,10 +297,14 @@
     <!-- ================================================================= -->
     <section id="view-study" class="hidden">
       <div class="study-container">
+        <div class="subject-switch subject-switch-compact" role="group" aria-label="Unidade curricular">
+          <button type="button" class="subject-btn" data-subject="biofisica" aria-pressed="true">⚛️ Biofísica</button>
+          <button type="button" class="subject-btn" data-subject="bioquimica" aria-pressed="false">🧬 Bioquímica</button>
+        </div>
         <div class="view-header">
           <div>
-            <h2>📖 Síntese Rápida de Biofísica</h2>
-            <p style="color: var(--text-secondary);">Conceitos nucleares, leis físicas e notas clínicas de enfermagem organizadas por tópico.</p>
+            <h2>📖 Síntese Rápida de <span class="subject-name">Biofísica</span></h2>
+            <p style="color: var(--text-secondary);">Conceitos nucleares e notas clínicas de enfermagem organizadas por tópico.</p>
           </div>
           <button class="btn btn-outline btn-sm" id="btn-home-from-study">
             🏠 Voltar ao Início
@@ -346,6 +354,10 @@
     <!-- ================================================================= -->
     <section id="view-stats" class="hidden">
       <div class="stats-container">
+        <div class="subject-switch subject-switch-compact" role="group" aria-label="Unidade curricular">
+          <button type="button" class="subject-btn" data-subject="biofisica" aria-pressed="true">⚛️ Biofísica</button>
+          <button type="button" class="subject-btn" data-subject="bioquimica" aria-pressed="false">🧬 Bioquímica</button>
+        </div>
         <div class="view-header">
           <div>
             <h2>📊 O Teu Histórico de Desempenho</h2>
@@ -390,7 +402,7 @@
         <!-- HEADER DA ARENA -->
         <div class="arena-header">
           <div class="arena-brand-badge">
-            <span>⚔️</span> Arena BioFísica Médica
+            <span>⚔️</span> Arena de Biofísica e Bioquímica
           </div>
           <div class="arena-header-actions">
             <button class="btn btn-outline btn-sm" id="btn-arena-sound-toggle" title="Ativar/Desativar Efeitos Sonoros">
@@ -855,7 +867,7 @@
             <div class="arena-podium-header">
               <span class="hero-tag">🎉 Batalha Concluída!</span>
               <h2 style="font-size: 2.2rem; font-weight: 800; margin-top: 0.5rem;">
-                Pódio dos Campeões de Biofísica
+                Pódio dos Campeões
               </h2>
             </div>
 
@@ -1140,7 +1152,7 @@
               2.º Lugar no Pódio! 🥈
             </div>
             <p style="color: var(--text-secondary); font-size: 0.95rem;">
-              Parabéns a toda a equipa pela discussão clínica e dedicação à Biofísica!
+              Parabéns a toda a equipa pela discussão clínica e dedicação!
             </p>
             <button class="btn btn-outline" id="btn-client-exit-to-home" style="width: 100%; margin-top: 1.5rem;">
               🏠 Voltar ao Início
@@ -1214,7 +1226,7 @@
               </div>
               <h1 class="teacher-main-title">Auditoria & Gestão do Banco de Questões</h1>
               <p class="teacher-main-desc">
-                Inspeção integral das <strong>1000 perguntas</strong> de Biofísica Médica (Tópicos 1 a 5; os Tópicos 4 e 5 estão bloqueados aos alunos). Permite rever enunciados, verificar distratores, selecionar questões para exclusão definitiva do repositório, descarregar ficheiros limpos e exportar relatórios de auditoria.
+                Inspeção integral das <strong>1200 perguntas</strong> (Biofísica, Tópicos 1 a 5; Bioquímica, Tópico 1). Permite rever enunciados, verificar distratores, selecionar questões para exclusão definitiva do repositório, descarregar ficheiros limpos e exportar relatórios de auditoria.
               </p>
             </div>
             <div class="teacher-header-actions">
@@ -1289,8 +1301,8 @@
             <div class="teacher-filter-group" style="flex: 1; min-width: 180px;">
               <label class="teacher-filter-label" for="teacher-sort-select">Ordenação:</label>
               <select id="teacher-sort-select" class="form-control">
-                <option value="id-asc" selected>ID Crescente (#1001 ➔ #2404)</option>
-                <option value="id-desc">ID Decrescente (#2404 ➔ #1001)</option>
+                <option value="id-asc" selected>ID Crescente</option>
+                <option value="id-desc">ID Decrescente</option>
               </select>
             </div>
           </div>
@@ -1529,7 +1541,7 @@
       <div class="modal-card modal-search-card" role="dialog" aria-modal="true" aria-labelledby="modal-search-title">
         <div class="modal-header">
           <div>
-            <h3 id="modal-search-title">🔍 Pesquisa Rápida & Glossário de Biofísica</h3>
+            <h3 id="modal-search-title">🔍 Pesquisa Rápida & Glossário de <span class="subject-name">Biofísica</span></h3>
             <p class="modal-subtitle" id="search-modal-subtitle">Procura termos no glossário (definições curtas) e nas perguntas ativas, com justificações e notas clínicas:</p>
           </div>
           <button class="modal-close" id="btn-close-search-modal" aria-label="Fechar">✕</button>
@@ -1653,10 +1665,10 @@
 
   <!-- Rodapé -->
   <footer class="footer">
-    <p><strong>BioFísica Médica para o 1.º Ano de Enfermagem</strong><span id="footer-info"> • 600 Questões de Biofísica Ativas (Tópicos 1 a 3) • Os restantes tópicos estão temporariamente bloqueados aos alunos</span></p>
+    <p><strong>Biofísica e Bioquímica para o 1.º Ano de Enfermagem</strong><span id="footer-info"> • 1000 Questões de Biofísica Ativas (Tópicos 1 a 5)</span></p>
     <p style="margin-top: 0.35rem; font-size: 0.8rem;">Plataforma Educativa 100% Gratuita e Acessível • Sem custos de alojamento nem subscrição • Desenvolvido para apoio ao estudo universitário</p>
     <p style="margin-top: 0.45rem; font-size: 0.82rem;">
-      <a href="#" id="link-footer-teacher" style="text-decoration: underline; font-weight: 700;">🔒 Área Reservada ao Docente (Gestão e Auditoria das 600 Questões)</a>
+      <a href="#" id="link-footer-teacher" style="text-decoration: underline; font-weight: 700;">🔒 Área Reservada ao Docente (Gestão e Auditoria das 1200 Questões)</a>
     </p>
   </footer>
 
@@ -1666,24 +1678,25 @@
   <script src="js/data/topic3.js?v=3.9"></script>
   <script src="js/data/topic4.js?v=4.0"></script>
   <script src="js/data/topic5.js?v=4.0"></script>
+  <script src="js/data/bq-topic1.js?v=1.0"></script>
   <script src="js/data/class-quizzes.js?v=1.0"></script>
-  <script src="js/questions-data.js?v=4.5"></script>
-  <script src="js/study-content.js?v=2.2"></script>
+  <script src="js/questions-data.js?v=4.6"></script>
+  <script src="js/study-content.js?v=2.3"></script>
   <script src="js/study-figures.js?v=1.4"></script>
   <script src="js/bases-content.js?v=1.3"></script>
   <script src="js/question-figures.js?v=1.3"></script>
-  <script src="js/quiz-engine.js?v=4.2"></script>
+  <script src="js/quiz-engine.js?v=4.3"></script>
 
   <!-- Arena BioFísica (Multiplayer em Tempo Real na Aula - 100% Gratuito) -->
   <script src="js/lib/paho-mqtt.min.js"></script>
   <script src="js/lib/qrcode-generator.js"></script>
   <script src="js/arena-network.js?v=3.6"></script>
-  <script src="js/arena-engine.js?v=4.0"></script>
-  <script src="js/arena-ui.js?v=4.5"></script>
-  <script src="js/teacher-manager.js?v=3.8"></script>
+  <script src="js/arena-engine.js?v=4.1"></script>
+  <script src="js/arena-ui.js?v=4.6"></script>
+  <script src="js/teacher-manager.js?v=3.9"></script>
   <script src="js/quiz-sync.js?v=1.2"></script>
-  <script src="js/metrics.js?v=1.3"></script>
-  <script src="js/app.js?v=5.2"></script>
+  <script src="js/metrics.js?v=1.4"></script>
+  <script src="js/app.js?v=5.3"></script>
   <script src="js/formulario.js?v=1.2"></script>
 </body>
 </html>
