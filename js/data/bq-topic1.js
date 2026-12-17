@@ -2711,21 +2711,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11140,
     "topicId": 11,
-    "question": "A fenilalanina, a tirosina e o triptofano têm em comum:",
+    "question": "O hexano (C<sub>6</sub>H<sub>14</sub>) e o benzeno (C<sub>6</sub>H<sub>6</sub>) têm seis carbonos. Porque tem o benzeno menos hidrogénios?",
     "options": [
-      "um anel aromático na cadeia lateral.",
-      "uma ligação tripla na cadeia lateral.",
-      "um halogéneo ligado ao anel aromático.",
-      "um grupo éster no lugar do grupo amina."
+      "Tem um anel e é insaturado.",
+      "Tem carbonos com três ligações.",
+      "Tem oxigénio em vez de hidrogénio.",
+      "Tem uma cadeia aberta e saturada."
     ],
     "correctIndex": 0,
-    "explanation": "São os aminoácidos aromáticos das proteínas. Como os outros aminoácidos, têm –NH<sub>2</sub> e –COOH; o que os distingue é o anel.",
+    "explanation": "Fechar a cadeia em anel e formar ligações duplas ocupa ligações dos carbonos que, no hexano, estão feitas com hidrogénios. Por isso o benzeno tem 6 hidrogénios e o hexano 14.",
     "distractorAnalysis": [
-      "Está incorreta: a ligação tripla é característica dos alcinos e não destes aminoácidos.",
-      "Está incorreta: estes aminoácidos não têm halogéneos.",
-      "Está incorreta: como todos os aminoácidos, têm um grupo amina e um grupo carboxilo."
+      "Está incorreta: no benzeno cada carbono faz quatro ligações, como em todos os compostos orgânicos.",
+      "Está incorreta: a fórmula C<sub>6</sub>H<sub>6</sub> mostra que só tem carbono e hidrogénio.",
+      "Está incorreta: essa é a estrutura do hexano, que por isso tem mais hidrogénios."
     ],
-    "nursingApplication": "O teste do pezinho, feito nos primeiros dias de vida, rastreia a fenilcetonúria, em que a fenilalanina se acumula no organismo."
+    "nursingApplication": "O benzeno existe no fumo do tabaco e é cancerígeno, um argumento a usar no ensino para a cessação tabágica."
   },
   {
     "id": 11141,
@@ -2958,21 +2958,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11153,
     "topicId": 11,
-    "question": "O paracetamol tem um grupo –OH ligado diretamente a um anel aromático. Que grupo funcional é este?",
+    "question": "Qual é o nome do composto CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH?",
     "options": [
-      "Álcool",
-      "Éter",
-      "Ácido carboxílico",
-      "Fenol"
+      "Propan-2-ol",
+      "Propanal",
+      "Etanol",
+      "Propan-1-ol"
     ],
     "correctIndex": 3,
-    "explanation": "Um grupo hidroxilo ligado diretamente a um anel aromático é um fenol. O paracetamol e o aminoácido tirosina têm este grupo.",
+    "explanation": "A cadeia tem três carbonos (propan-) e um –OH (terminação -ol). O –OH está ligado ao carbono da ponta, que recebe o número 1.",
     "distractorAnalysis": [
-      "Está incorreta: num álcool o –OH está ligado a um carbono saturado, e não a um anel aromático.",
-      "Está incorreta: num éter o oxigénio está entre dois carbonos, sem hidrogénio ligado.",
-      "Está incorreta: o ácido carboxílico tem o –OH no mesmo carbono de um C=O."
+      "Está incorreta: no propan-2-ol o –OH está no carbono do meio, e não na ponta da cadeia.",
+      "Está incorreta: a terminação -al é dos aldeídos, que têm o grupo –CHO.",
+      "Está incorreta: o etanol tem dois carbonos, e este composto tem três."
     ],
-    "nursingApplication": "Em adultos, respeitar a dose diária máxima de paracetamol é essencial, porque o excesso pode lesar o fígado."
+    "nursingApplication": "Saber ler a terminação -ol ajuda a reconhecer álcoois na lista de ingredientes de soluções desinfetantes."
   },
   {
     "id": 11154,
@@ -3072,40 +3072,46 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11159,
     "topicId": 11,
-    "question": "Entre o propan-1-ol (CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH) e o propano (CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>3</sub>), qual é mais solúvel em água?",
+    "question": "O que distingue o propan-1-ol do propan-2-ol?",
     "options": [
-      "O propano, porque tem uma molécula mais pequena.",
-      "O propan-1-ol, porque tem um grupo –OH.",
-      "O propano, porque só tem carbono e hidrogénio.",
-      "São iguais, porque têm o mesmo número de carbonos."
+      "O número de carbonos da cadeia.",
+      "A posição do grupo –OH na cadeia.",
+      "O número de grupos –OH na molécula.",
+      "A família a que cada um pertence."
     ],
     "correctIndex": 1,
-    "explanation": "O –OH é polar e forma ligações de hidrogénio com a água. Um hidrocarboneto como o propano não tem essa capacidade.",
+    "explanation": "O número antes de «-ol» indica o carbono a que o –OH está ligado: na ponta da cadeia no propan-1-ol e no carbono do meio no propan-2-ol.",
     "distractorAnalysis": [
-      "Está incorreta: o propano é apolar e pouco solúvel, embora a molécula seja menor.",
-      "Está incorreta: é essa a razão de ser apolar e pouco solúvel em água.",
-      "Está incorreta: o número de carbonos é igual, mas o grupo –OH altera a polaridade."
+      "Está incorreta: o prefixo «propan-» indica três carbonos nos dois casos.",
+      "Está incorreta: ambos têm um só –OH; os números 1 e 2 indicam a sua posição.",
+      "Está incorreta: ambos terminam em -ol, logo são álcoois."
     ],
-    "nursingApplication": "O propan-2-ol (álcool isopropílico), também solúvel em água, é usado em toalhetes antisséticos."
+    "nursingApplication": "O propan-2-ol, também chamado álcool isopropílico, é usado em toalhetes e soluções antisséticas para a pele."
   },
   {
     "id": 11160,
     "topicId": 11,
-    "question": "O glicerol liga-se a ácidos gordos para formar que moléculas?",
+    "question": "O glicerol tem três grupos –OH e cada ácido gordo liga-se a um deles. Se só se ligarem dois ácidos gordos, quantos –OH ficam livres?",
     "options": [
-      "Proteínas",
-      "Glicogénio",
-      "Ácidos nucleicos",
-      "Triglicéridos"
+      "Dois",
+      "Três",
+      "Nenhum",
+      "Um"
     ],
     "correctIndex": 3,
-    "explanation": "Cada um dos três grupos –OH do glicerol pode ligar-se a um ácido gordo, formando três ligações éster: é o triglicérido.",
-    "distractorAnalysis": [
-      "Está incorreta: as proteínas formam-se a partir de aminoácidos.",
-      "Está incorreta: o glicogénio forma-se a partir de glicose.",
-      "Está incorreta: os ácidos nucleicos formam-se a partir de nucleótidos."
+    "explanation": "Cada ácido gordo ocupa um –OH do glicerol. Com dois ácidos gordos ligados, sobra um –OH; com três, forma-se um triglicérido.",
+    "solution": [
+      "Dados: grupos –OH = 3; ácidos gordos ligados = 2",
+      "Fórmula: –OH livres = total − ocupados",
+      "Substituição: 3 − 2",
+      "Resultado: um –OH livre"
     ],
-    "nursingApplication": "Os triglicéridos do sangue podem subir com o excesso de álcool e de açúcares, um tema útil no ensino alimentar."
+    "distractorAnalysis": [
+      "Está incorreta: dois é o número de –OH ocupados, e não o dos que ficam livres.",
+      "Está incorreta: só ficariam três livres se nenhum ácido gordo se ligasse.",
+      "Está incorreta: só não restaria nenhum com três ácidos gordos, como num triglicérido."
+    ],
+    "nursingApplication": "Fezes volumosas e gordurosas podem indicar que a gordura dos alimentos não está a ser bem digerida e devem ser registadas."
   },
   {
     "id": 11161,
@@ -3378,10 +3384,10 @@ const BQ_TOPIC_1_QUESTIONS = [
     "topicId": 11,
     "question": "Que grupo funcional dá o nome aos corpos cetónicos?",
     "options": [
-      "O grupo C=O entre dois carbonos, das cetonas.",
-      "O grupo –NH<sub>2</sub>, das aminas.",
-      "O grupo –OH ligado a um anel, dos fenóis.",
-      "O grupo C=O na ponta da cadeia, dos aldeídos."
+      "O grupo C=O entre dois carbonos.",
+      "O grupo –NH<sub>2</sub>.",
+      "O grupo –OH ligado a um anel aromático.",
+      "O grupo C=O na ponta da cadeia."
     ],
     "correctIndex": 0,
     "explanation": "O nome vem da acetona e do acetoacetato, que têm um C=O de cetona. O β-hidroxibutirato faz parte do grupo, embora em rigor não seja uma cetona.",
@@ -3857,20 +3863,20 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11200,
     "topicId": 11,
-    "question": "Um utente tem pH do sangue baixo e ácido láctico elevado. Que grupo funcional do ácido láctico explica a descida do pH?",
+    "question": "O ácido acético (CH<sub>3</sub>–COOH) reage com o etanol (CH<sub>3</sub>–CH<sub>2</sub>–OH). Além de água, que composto se forma?",
     "options": [
-      "O hidroxilo, que liberta OH<sup>−</sup>.",
-      "O carbonilo, que capta H<sup>+</sup>.",
-      "A amina, que liberta H<sup>+</sup>.",
-      "O carboxilo, que liberta H<sup>+</sup>."
+      "CH<sub>3</sub>–CO–CH<sub>2</sub>–CH<sub>3</sub>",
+      "CH<sub>3</sub>–CH<sub>2</sub>–O–CH<sub>2</sub>–CH<sub>3</sub>",
+      "CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–COOH",
+      "CH<sub>3</sub>–COO–CH<sub>2</sub>–CH<sub>3</sub>"
     ],
     "correctIndex": 3,
-    "explanation": "O grupo –COOH perde um H<sup>+</sup> e passa a –COO<sup>−</sup>. O aumento de H<sup>+</sup> no sangue faz descer o pH: acidose láctica.",
+    "explanation": "O –COOH do ácido reage com o –OH do álcool. Liberta-se água e forma-se a ligação éster (–COO–), que une as duas cadeias.",
     "distractorAnalysis": [
-      "Está incorreta: o –OH ligado a um carbono saturado não liberta OH<sup>−</sup> em água; além disso, este faria subir o pH.",
-      "Está incorreta: captar H<sup>+</sup> faria subir o pH, e não descer.",
-      "Está incorreta: o ácido láctico não tem azoto, logo não tem grupo amina."
+      "Está incorreta: é uma cetona; falta o oxigénio que, no éster, liga o C=O ao resto da cadeia.",
+      "Está incorreta: é um éter; não tem o C=O que vem do ácido.",
+      "Está incorreta: é um ácido; na reação, o –COOH liga-se ao álcool e deixa de estar livre."
     ],
-    "nursingApplication": "Uma respiração rápida e profunda pode ser a resposta do organismo à acidose, ao eliminar mais CO<sub>2</sub>."
+    "nursingApplication": "A aspirina também é um éster: guardar os comprimidos ao abrigo da humidade evita que esta ligação se quebre."
   }
 ];

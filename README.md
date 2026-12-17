@@ -1,6 +1,6 @@
-# 🩺 BioFísica Interativa para Enfermagem (1.º Ano)
+# 🩺 Biofísica e Bioquímica Interativas para Enfermagem (1.º Ano)
 
-Plataforma educativa interativa e **gratuita**, criada para os estudantes do 1.º ano da Licenciatura em Enfermagem praticarem os conteúdos da Unidade Curricular de **Biofísica Médica**.
+Plataforma educativa interativa e **gratuita**, criada para os estudantes do 1.º ano da Licenciatura em Enfermagem praticarem os conteúdos de **Biofísica Médica** e de **Bioquímica**. No início da página, um seletor permite escolher a unidade curricular; exames, resumos, pesquisa, estatísticas e fichas mostram apenas a unidade escolhida.
 
 Acesso online: **https://paulobp1998.github.io/biofisica/**
 
@@ -10,25 +10,35 @@ Acesso online: **https://paulobp1998.github.io/biofisica/**
 
 Estado atual do banco de perguntas:
 
+### ⚛️ Biofísica
+
 | Tópico | Conteúdo | Estado |
 |---|---|---|
 | 1 | Força, estado de equilíbrio, equilíbrio de forças e alavancas | 200 perguntas ativas |
 | 2 | Elasticidade dos corpos, resistência dos materiais e sistema osteomedular | 200 perguntas ativas |
 | 3 | Hidrodinâmica | 200 perguntas ativas |
-| 4 | Hidrostática | 200 perguntas (bloqueado pelo docente) |
-| 5 | Física atómica e nuclear | 200 perguntas (bloqueado pelo docente) |
+| 4 | Hidrostática | 200 perguntas ativas |
+| 5 | Física atómica e nuclear | 200 perguntas ativas |
 
-Total atual: **1000 perguntas**, das quais **600 ativas** para os alunos (Tópicos 1 a 3); as 400 dos Tópicos 4 e 5 ficam visíveis apenas no painel do docente até serem desbloqueadas. Os tópicos ativos definem-se em `UNLOCKED_TOPIC_IDS` (`js/questions-data.js`), de escolha múltipla com 4 opções e explicação científica e de aplicação em enfermagem.
+### 🧬 Bioquímica
 
-**Tópico 1:** grandezas vetoriais, leis de Newton, força normal e atrito, condições de equilíbrio (∑F = 0 e ∑M = 0), centro de gravidade e base de sustentação, alavancas biomecânicas (1.ª, 2.ª e 3.ª classe) e momentos de força.
+| Tópico | Conteúdo | Estado |
+|---|---|---|
+| 1 | Introdução à bioquímica e compostos orgânicos | 200 perguntas ativas |
 
-**Tópico 2:** reologia (sólidos de Hooke e de Euclides, corpos plásticos e viscoelásticos), as cinco deformações (compressão, tração, flexão, cisalhamento e torção), lei de Hooke, módulo de Young, composição do osso (hidroxiapatite e colagénio) e anisotropia mecânica do sistema osteomedular.
+Total atual: **1200 perguntas ativas** (1000 de Biofísica e 200 de Bioquímica), de escolha múltipla com 4 opções e explicação científica e de aplicação em enfermagem. Os tópicos ativos definem-se em `UNLOCKED_TOPIC_IDS` (`js/questions-data.js`).
 
-**Tópico 3:** viscosidade e viscosidade do sangue (hematócrito, anemia e desidratação), regimes laminar e turbulento, experiência e número de Reynolds, regimes no sistema circulatório, caudal e caudal crítico, lei de Poiseuille, resistência hidráulica, cateteres (gauge) e sons de Korotkoff.
+**Biofísica, Tópico 1:** grandezas vetoriais, leis de Newton, força normal e atrito, condições de equilíbrio (∑F = 0 e ∑M = 0), centro de gravidade e base de sustentação, alavancas biomecânicas (1.ª, 2.ª e 3.ª classe) e momentos de força.
 
-**Tópico 4 (bloqueado):** equilíbrio hidrostático, pressão (P = F/S) e unidades, experiência de Torricelli, lei fundamental da hidrostática, sistema circulatório e bolsa de soro, vasos comunicantes, manómetro de mercúrio, lei de Pascal e prensa hidráulica, princípio de Torricelli, trabalho e pressão (trabalho sistólico), pressão atmosférica, ouvido médio, mergulho e embolias.
+**Biofísica, Tópico 2:** reologia (sólidos de Hooke e de Euclides, corpos plásticos e viscoelásticos), as cinco deformações (compressão, tração, flexão, cisalhamento e torção), lei de Hooke, módulo de Young, composição do osso (hidroxiapatite e colagénio) e anisotropia mecânica do sistema osteomedular.
 
-**Tópico 5 (bloqueado):** modelos atómicos e postulados de Bohr, constituição do átomo, número atómico e número de massa, forças nucleares, isótopos, isóbaros e isótonos, radioatividade (emissões α, β e γ), ondas eletromagnéticas, raios X, efeitos biológicos das radiações ionizantes e técnicas de imagem (TAC, cintigrafia, PET e ressonância magnética).
+**Biofísica, Tópico 3:** viscosidade e viscosidade do sangue (hematócrito, anemia e desidratação), regimes laminar e turbulento, experiência e número de Reynolds, regimes no sistema circulatório, caudal e caudal crítico, lei de Poiseuille, resistência hidráulica, cateteres (gauge) e sons de Korotkoff.
+
+**Biofísica, Tópico 4:** equilíbrio hidrostático, pressão (P = F/S) e unidades, experiência de Torricelli, lei fundamental da hidrostática, sistema circulatório e bolsa de soro, vasos comunicantes, manómetro de mercúrio, lei de Pascal e prensa hidráulica, princípio de Torricelli, trabalho e pressão (trabalho sistólico), pressão atmosférica, ouvido médio, mergulho e embolias.
+
+**Biofísica, Tópico 5:** modelos atómicos e postulados de Bohr, constituição do átomo, número atómico e número de massa, forças nucleares, isótopos, isóbaros e isótonos, radioatividade (emissões α, β e γ), ondas eletromagnéticas, raios X, efeitos biológicos das radiações ionizantes e técnicas de imagem (TAC, cintigrafia, PET e ressonância magnética).
+
+**Bioquímica, Tópico 1:** células procarióticas e eucarióticas, metabolismo (anabolismo e catabolismo), insulina e glicose, bioelementos, ligações do carbono, hidrocarbonetos, compostos aromáticos, álcoois, fenóis e éteres, aldeídos e cetonas, ácidos carboxílicos, ésteres e aminas.
 
 ---
 
@@ -42,7 +52,7 @@ Total atual: **1000 perguntas**, das quais **600 ativas** para os alunos (Tópic
 - **Revisão dos resultados "primeiro os erros":** a revisão abre pelos erros e pelas respostas certas sem certeza; as respostas certas ficam recolhidas.
 - **Esquemas nas perguntas:** nas perguntas em que o desenho ajuda a resolver (alavancas, momentos, plano inclinado, barras em tração ou compressão, vigas, tubos e cateteres), um esquema SVG mostra só os dados do enunciado (`js/question-figures.js`).
 - **Esquemas dos conceitos:** 9 diagramas (vetor força, plano inclinado, alavancas, deformações, curva tensão–deformação…) em SVG no próprio código, sem imagens externas nem serviços (`js/study-figures.js`).
-- **Teoria em conceitos** (Tópicos 1 a 3): fórmulas, erro comum e aplicação em enfermagem. A partir de qualquer pergunta há o botão "Rever esta parte da teoria", e cada conceito tem "Praticar este conceito". Conteúdo em `js/study-content.js`.
+- **Teoria em conceitos** (Biofísica, Tópicos 1 a 3, e Bioquímica, Tópico 1): fórmulas, erro comum e aplicação em enfermagem. A partir de qualquer pergunta há o botão "Rever esta parte da teoria", e cada conceito tem "Praticar este conceito". Conteúdo em `js/study-content.js`.
 - **Resolução passo a passo** nas perguntas de cálculo: dados, conversões, fórmula, substituição e resultado, no feedback, na revisão e na ficha imprimível.
 - **🚩 Reportar problema:** depois de responder, o aluno pode avisar o docente de um possível erro na pergunta (anónimo, com motivo e comentário opcional). Os reportes aparecem no painel de métricas.
 - **Resultados e estatísticas com orientação:** ponto fraco da sessão, desempenho por conceito e evolução das notas.
@@ -98,7 +108,8 @@ O site é estático (HTML, CSS e JavaScript). Não tem servidor próprio nem cha
 ```
 index.html              Interface principal
 css/style.css           Estilos (inclui modo escuro e impressão)
-js/data/topic*.js       Banco de perguntas por tópico
+js/data/topic*.js       Banco de perguntas de Biofísica, por tópico
+js/data/bq-topic*.js    Banco de perguntas de Bioquímica, por tópico
 js/questions-data.js    Ligação dos tópicos ao motor de quiz
 js/quiz-engine.js       Lógica do quiz (treino e simulação)
 js/app.js               Navegação, perguntas marcadas, medalhas e pesquisa
