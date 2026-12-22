@@ -25,8 +25,9 @@ Estado atual do banco de perguntas:
 | Tópico | Conteúdo | Estado |
 |---|---|---|
 | 1 | Introdução à bioquímica e compostos orgânicos | 200 perguntas ativas |
+| 2 | Carbono, interações não covalentes e água | 200 perguntas ativas |
 
-Total atual: **1200 perguntas ativas** (1000 de Biofísica e 200 de Bioquímica), de escolha múltipla com 4 opções e explicação científica e de aplicação em enfermagem. Os tópicos ativos definem-se em `UNLOCKED_TOPIC_IDS` (`js/questions-data.js`).
+Total atual: **1400 perguntas ativas** (1000 de Biofísica e 400 de Bioquímica), de escolha múltipla com 4 opções e explicação científica e de aplicação em enfermagem. Os tópicos ativos definem-se em `UNLOCKED_TOPIC_IDS` (`js/questions-data.js`).
 
 **Biofísica, Tópico 1:** grandezas vetoriais, leis de Newton, força normal e atrito, condições de equilíbrio (∑F = 0 e ∑M = 0), centro de gravidade e base de sustentação, alavancas biomecânicas (1.ª, 2.ª e 3.ª classe) e momentos de força.
 
@@ -40,6 +41,8 @@ Total atual: **1200 perguntas ativas** (1000 de Biofísica e 200 de Bioquímica)
 
 **Bioquímica, Tópico 1:** células procarióticas e eucarióticas, metabolismo (anabolismo e catabolismo), insulina e glicose, bioelementos, ligações do carbono, hidrocarbonetos, compostos aromáticos, álcoois, fenóis e éteres, aldeídos e cetonas, ácidos carboxílicos, ésteres e aminas.
 
+**Bioquímica, Tópico 2:** ligações do carbono e hibridação, nomenclatura IUPAC, isomeria estrutural e estereoisomeria, quiralidade e enantiómeros, estrutura e propriedades da água, água como solvente, osmose e tonicidade, interações não covalentes, ionização da água e pH, ácidos, bases e soluções tampão, e organização molecular da vida.
+
 ---
 
 ## 💡 Funcionalidades
@@ -52,7 +55,7 @@ Total atual: **1200 perguntas ativas** (1000 de Biofísica e 200 de Bioquímica)
 - **Revisão dos resultados "primeiro os erros":** a revisão abre pelos erros e pelas respostas certas sem certeza; as respostas certas ficam recolhidas.
 - **Esquemas nas perguntas:** nas perguntas em que o desenho ajuda a resolver (alavancas, momentos, plano inclinado, barras em tração ou compressão, vigas, tubos e cateteres), um esquema SVG mostra só os dados do enunciado (`js/question-figures.js`).
 - **Esquemas dos conceitos:** 9 diagramas (vetor força, plano inclinado, alavancas, deformações, curva tensão–deformação…) em SVG no próprio código, sem imagens externas nem serviços (`js/study-figures.js`).
-- **Teoria em conceitos** (Biofísica, Tópicos 1 a 3, e Bioquímica, Tópico 1): fórmulas, erro comum e aplicação em enfermagem. A partir de qualquer pergunta há o botão "Rever esta parte da teoria", e cada conceito tem "Praticar este conceito". Conteúdo em `js/study-content.js`.
+- **Teoria em conceitos** (Biofísica, Tópicos 1 a 3, e Bioquímica, Tópicos 1 e 2): fórmulas, erro comum e aplicação em enfermagem. A partir de qualquer pergunta há o botão "Rever esta parte da teoria", e cada conceito tem "Praticar este conceito". Conteúdo em `js/study-content.js`.
 - **Resolução passo a passo** nas perguntas de cálculo: dados, conversões, fórmula, substituição e resultado, no feedback, na revisão e na ficha imprimível.
 - **🚩 Reportar problema:** depois de responder, o aluno pode avisar o docente de um possível erro na pergunta (anónimo, com motivo e comentário opcional). Os reportes aparecem no painel de métricas.
 - **Resultados e estatísticas com orientação:** ponto fraco da sessão, desempenho por conceito e evolução das notas.

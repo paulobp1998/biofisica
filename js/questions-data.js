@@ -56,6 +56,14 @@ const TOPICS_DATA = [
     shortTitle: "Introdução e Compostos Orgânicos",
     icon: "🧬",
     description: "Célula e organelos, ramos da Bioquímica e metabolismo, insulina e regulação da glicemia, bioelementos, química do carbono, hidrocarbonetos, compostos aromáticos e grupos funcionais (álcoois, éteres, aldeídos, cetonas, ácidos carboxílicos, ésteres, aminas e amidas)."
+  },
+  {
+    id: 12,
+    subject: "bioquimica",
+    title: "Carbono, Interações Não Covalentes e Água",
+    shortTitle: "Carbono, Interações e Água",
+    icon: "💧",
+    description: "Hibridação do carbono, nomenclatura IUPAC, isomeria e quiralidade, propriedades da água, soluções e osmose, interações não covalentes, ácidos, bases e pH, tampões e gasometria, e organização dos sistemas biológicos."
   }
 ];
 
@@ -64,8 +72,8 @@ const TOPICS_DATA = [
 // CONTROLO DE ACESSO DO DOCENTE POR TÓPICO
 // =========================================================================
 // Define quais os tópicos atualmente acessíveis aos estudantes.
-// Biofísica: tópicos 1 a 5. Bioquímica: tópico 1 (ID 11). 200 questões cada.
-const UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11];
+// Biofísica: tópicos 1 a 5. Bioquímica: tópicos 1 e 2 (IDs 11 e 12). 200 questões cada.
+const UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11, 12];
 
 // Banco integral de questões por tópico (totalmente preservado para desbloqueio futuro)
 const ALL_TOPIC_COLLECTIONS = {
@@ -74,7 +82,8 @@ const ALL_TOPIC_COLLECTIONS = {
   3: TOPIC_3_QUESTIONS,
   4: TOPIC_4_QUESTIONS,
   5: TOPIC_5_QUESTIONS,
-  11: BQ_TOPIC_1_QUESTIONS
+  11: BQ_TOPIC_1_QUESTIONS,
+  12: BQ_TOPIC_2_QUESTIONS
 };
 
 // =========================================================================
@@ -94,8 +103,8 @@ const SUBJECTS = {
     name: 'Bioquímica',
     heroTitle: 'Prática Interativa de Bioquímica',
     examTitle: 'Bioquímica',
-    searchSuggestions: ['célula', 'metabolismo', 'insulina', 'oligoelementos', 'hidrocarboneto', 'grupo funcional'],
-    searchTip: 'insulina, oligoelemento, carbono, hidrocarboneto, álcool, cetona, éster'
+    searchSuggestions: ['célula', 'metabolismo', 'insulina', 'oligoelementos', 'isomeria', 'osmose', 'pH', 'tampão'],
+    searchTip: 'insulina, oligoelemento, carbono, hidrocarboneto, isomeria, quiralidade, osmose, pH, tampão'
   }
 };
 
@@ -311,6 +320,12 @@ const TOPIC_SUMMARIES = [
   {
     topicId: 11,
     title: "Tópico 1: Introdução à Bioquímica e Compostos Orgânicos",
+    // Conteúdo estruturado em blocos: ver STUDY_BLOCKS em js/study-content.js
+    summary: ''
+  },
+  {
+    topicId: 12,
+    title: "Tópico 2: Carbono, Interações Não Covalentes e Água",
     // Conteúdo estruturado em blocos: ver STUDY_BLOCKS em js/study-content.js
     summary: ''
   }
