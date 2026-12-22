@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 """
 Comprehensive verification test suite for the Biofísica Enfermagem Web App.
-Verifies Biofísica Topics 1 to 5 and Bioquímica Topic 1 (topicId 11): 200 qs each, 1200 in the bank.
-UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11]: all six topics are active for students (1200 questions).
+Verifies Biofísica Topics 1 to 5 and Bioquímica Topics 1 and 2 (topicIds 11 and 12): 200 qs each, 1400 in the bank.
+UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11, 12]: all seven topics are active for students (1400 questions).
 """
 
 import json
 import re
 
-TOPIC_IDS = [1, 2, 3, 4, 5, 11]
+TOPIC_IDS = [1, 2, 3, 4, 5, 11, 12]
 
 def test_app():
     print("=" * 80)
@@ -27,6 +27,7 @@ def test_app():
         'js/data/topic4.js',
         'js/data/topic5.js',
         'js/data/bq-topic1.js',
+        'js/data/bq-topic2.js',
         'js/questions-data.js',
         'js/quiz-engine.js',
         'js/lib/paho-mqtt.min.js',
@@ -62,8 +63,8 @@ def test_app():
     print(f"✓ Topic counts: {topic_counts}")
     for t in TOPIC_IDS:
         assert topic_counts[t] == 200, f"Topic {t} has {topic_counts[t]} questions (expected 200)"
-    assert len(all_questions) == 1200, f"Total questions is {len(all_questions)} (expected 1200)"
-    print("✓ Question count verified: 200 in each topic (Total: 1200 questions).")
+    assert len(all_questions) == 1400, f"Total questions is {len(all_questions)} (expected 1400)"
+    print("✓ Question count verified: 200 in each topic (Total: 1400 questions).")
 
     # 4. Check IDs are contiguous and distinct
     ids = [q["id"] for q in all_questions]
@@ -84,7 +85,9 @@ def test_app():
     assert t5_ids == list(range(5001, 5201)), "Topic 5 IDs must be 5001-5200"
     for t in TOPIC_IDS:
         assert all(q["id"] // 1000 == q["topicId"] for q in all_questions), "Question ID does not match its topicId"
-    print("✓ All 1000 IDs are unique (1001-1200, 2201-2404 without the 4 removed IDs, 3001-3208 without the 8 removed IDs, 4001-4200, 5001-5200).")
+    for t in (11, 12):
+        assert sorted(q["id"] for q in all_questions if q["topicId"] == t) == list(range(t * 1000 + 1, t * 1000 + 201)), f"Topic {t} IDs must be {t}001-{t}200"
+    print("✓ All 1400 IDs are unique (1001-1200, 2201-2404 without the 4 removed IDs, 3001-3208 without the 8 removed IDs, 4001-4200, 5001-5200, 11001-11200, 12001-12200).")
 
     # 5. Check search index simulation
     keywords = ["Inércia", "Momento", "Hooke", "Young", "Cisalhamento", "Compressão", "Alavanca", "Newton", "Atrito"]
@@ -92,13 +95,13 @@ def test_app():
         matches = [q for q in all_questions if kw.lower() in q["question"].lower() or kw.lower() in q["explanation"].lower() or any(kw.lower() in opt.lower() for opt in q["options"])]
         print(f"  • Search '{kw}': {len(matches)} matching questions found.")
         assert len(matches) > 0, f"Expected matches for keyword '{kw}'"
-    print("✓ Search capability simulation successful across 1200 questions.")
+    print("✓ Search capability simulation successful across 1400 questions.")
 
     # 6. Check Unlocked Questions in questions-data.js
     with open("js/questions-data.js", "r", encoding="utf-8") as f:
         q_data_js = f.read()
-    assert "UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11]" in q_data_js, "UNLOCKED_TOPIC_IDS not set to [1, 2, 3, 4, 5, 11]"
-    print("✓ UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11] verified in questions-data.js.")
+    assert "UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11, 12]" in q_data_js, "UNLOCKED_TOPIC_IDS not set to [1, 2, 3, 4, 5, 11, 12]"
+    print("✓ UNLOCKED_TOPIC_IDS = [1, 2, 3, 4, 5, 11, 12] verified in questions-data.js.")
 
     # 7. Check Distractor Analysis and Options
     for q in all_questions:
@@ -108,7 +111,7 @@ def test_app():
         assert q["correctIndex"] in (0, 1, 2, 3), f"Q#{q['id']} correctIndex out of range"
         for d in q["distractorAnalysis"]:
             assert d.startswith("Está incorreta: "), f"Q#{q['id']} invalid distractor format"
-    print("✓ All 1200 questions satisfy: 4 unique options, 3 distractors starting with 'Está incorreta: ', correctIndex in 0-3.")
+    print("✓ All 1400 questions satisfy: 4 unique options, 3 distractors starting with 'Está incorreta: ', correctIndex in 0-3.")
 
     # 8. Check Official AI Disclaimer Announcement in index.html
     expected_ai_notice = (

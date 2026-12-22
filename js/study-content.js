@@ -521,6 +521,268 @@ const STUDY_BLOCKS = [
       </ul>`,
     pitfall: 'Um éster (–COO–) tem um C=O junto ao oxigénio; um éter (–O–) não tem. Os nomes são parecidos, os grupos são diferentes.',
     nursing: 'Um lactato elevado pode indicar que os tecidos estão a receber pouco oxigénio, como no choque; se o ácido láctico se acumular, o pH do sangue desce.'
+  },
+
+  // --- Bioquímica, Tópico 2: carbono, interações não covalentes, água e pH
+  {
+    id: 'bq2-carbono',
+    topicId: 12,
+    icon: '💎',
+    title: 'Carbono: hibridação e geometria',
+    formulas: [
+      { expr: 'sp<sup>3</sup> → ≈ 109,5°', note: '4 ligações simples, tetraédrico (metano)' },
+      { expr: 'sp<sup>2</sup> → ≈ 120°', note: '1 ligação dupla, trigonal plano (eteno, C=O)' },
+      { expr: 'sp → 180°', note: '1 tripla ou 2 duplas, linear (etino, CO<sub>2</sub>)' }
+    ],
+    example: 'No propeno, CH<sub>3</sub>–CH=CH<sub>2</sub>, o carbono do CH<sub>3</sub> é sp<sup>3</sup> (só ligações simples) e os dois carbonos da ligação dupla são sp<sup>2</sup>.',
+    body: `
+      <ul>
+        <li><strong>Quatro ligações:</strong> o carbono tem 4 eletrões de valência (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>2</sup>) e forma 4 ligações covalentes, com C, H, O, N, S ou P.</li>
+        <li><strong>Hibridação:</strong> mistura de orbitais do mesmo átomo que explica a geometria. Conta-se quantos átomos estão ligados ao carbono: quatro → sp<sup>3</sup>, três → sp<sup>2</sup>, dois → sp.</li>
+        <li><strong>Forma das moléculas:</strong> o metano é tetraédrico, o eteno é plano e o CO<sub>2</sub> é linear.</li>
+        <li><strong>Rotação:</strong> em torno de uma ligação simples há rotação; a ligação dupla é rígida. Esta rigidez permite a isomeria cis–trans.</li>
+        <li><strong>Ligação peptídica:</strong> é plana e rígida, porque os eletrões estão deslocalizados entre o C=O e o N. Limita as formas que uma proteína pode tomar.</li>
+        <li><strong>Estabilidade:</strong> a ligação C–C é forte (cerca de 350 kJ/mol), o que permite cadeias longas e estáveis.</li>
+      </ul>`,
+    pitfall: 'O CO<sub>2</sub> tem só ligações duplas, mas o carbono é sp e não sp<sup>2</sup>: está ligado a apenas dois átomos, por isso a molécula é linear.',
+    nursing: 'O cianeto (C≡N<sup>−</sup>), libertado na combustão de alguns plásticos, bloqueia a respiração celular. Suspeita-se dele em vítimas de incêndio em espaços fechados.'
+  },
+  {
+    id: 'bq2-nomenclatura',
+    topicId: 12,
+    icon: '🏷️',
+    title: 'Grupos funcionais e nomenclatura IUPAC',
+    formulas: [
+      { expr: 'ácido > éster > amida > aldeído > cetona > álcool > amina', note: 'prioridade do grupo principal' },
+      { expr: 'localizadores + substituintes + cadeia + insaturação + sufixo', note: 'estrutura do nome' }
+    ],
+    example: 'CH<sub>3</sub>–CH<sub>2</sub>–CH(OH)–COOH: o –COOH é o grupo principal e é o carbono 1; o –OH passa a prefixo (hidroxi) no carbono 2. Nome: ácido 2-hidroxibutanoico.',
+    body: `
+      <ul>
+        <li><strong>1. Grupo principal:</strong> é o de maior prioridade e dá o sufixo do nome. Os outros grupos passam a prefixos: hidroxi (–OH), oxo (C=O), amino (–NH<sub>2</sub>).</li>
+        <li><strong>2. Cadeia principal:</strong> a mais longa que contém o grupo principal.</li>
+        <li><strong>3. Numeração:</strong> o número mais baixo vai primeiro para o grupo principal, depois para as ligações duplas e triplas e, por fim, para os substituintes. Compara-se até à primeira diferença: 3,3,5 vence 3,5,5.</li>
+        <li><strong>4. Substituintes:</strong> por ordem alfabética. Os prefixos di- e tri- não contam: etil vem antes de dimetil.</li>
+        <li><strong>Aldeídos e ácidos:</strong> o carbono do –CHO ou do –COOH é o carbono 1 e, por isso, não se escreve o número.</li>
+        <li><strong>N:</strong> indica que o substituinte está ligado ao azoto, e não ao carbono. Ex.: N,N-dimetil.</li>
+        <li><strong>Amida (–CO–NH–):</strong> é o grupo da ligação peptídica e existe também no paracetamol.</li>
+      </ul>`,
+    pitfall: 'Carbonilo (C=O) e carboxilo (–COOH) não são o mesmo: o carboxilo junta um C=O e um –OH no mesmo carbono e comporta-se como ácido.',
+    nursing: 'Os toalhetes de álcool a 70 % contêm muitas vezes propan-2-ol, também chamado álcool isopropílico. O nome sistemático ajuda a reconhecê-lo no rótulo.'
+  },
+  {
+    id: 'bq2-isomeria',
+    topicId: 12,
+    icon: '🔀',
+    title: 'Isomeria plana, conformações e cis–trans',
+    formulas: [
+      { expr: 'mesma fórmula molecular, estrutura diferente', note: 'isómeros' },
+      { expr: 'plana: função, posição, cadeia, compensação, tautomeria', note: 'muda a ordem das ligações' },
+      { expr: 'estereoisomeria: conformacional, cis–trans, ótica', note: 'muda só o arranjo no espaço' }
+    ],
+    example: 'C<sub>2</sub>H<sub>6</sub>O pode ser etanol (CH<sub>3</sub>–CH<sub>2</sub>–OH, álcool) ou metoximetano (CH<sub>3</sub>–O–CH<sub>3</sub>, éter): isómeros de função.',
+    body: `
+      <ul>
+        <li><strong>Função:</strong> grupos funcionais diferentes (propanal e propanona, C<sub>3</sub>H<sub>6</sub>O).</li>
+        <li><strong>Posição:</strong> o mesmo grupo ou ligação dupla noutro carbono (propan-1-ol e propan-2-ol; but-1-eno e but-2-eno).</li>
+        <li><strong>Cadeia:</strong> esqueleto diferente (butano e metilpropano; propeno e ciclopropano).</li>
+        <li><strong>Compensação (metameria):</strong> o heteroátomo divide a cadeia de modo diferente (metoxipropano e etoxietano, C<sub>4</sub>H<sub>10</sub>O).</li>
+        <li><strong>Tautomeria:</strong> equilíbrio entre duas formas que diferem na posição de um H e da ligação dupla. A forma ceto predomina sobre a enol. Na glicólise, o enolpiruvato passa a piruvato.</li>
+        <li><strong>Conformações:</strong> resultam da rotação em torno de ligações simples, sem quebrar ligações. No etano, a conformação alternada é mais estável do que a eclipsada.</li>
+        <li><strong>cis–trans:</strong> existe quando a rotação está impedida (C=C ou anel) e cada carbono da dupla tem dois grupos diferentes. Cis: grupos iguais do mesmo lado; trans: em lados opostos.</li>
+      </ul>`,
+    pitfall: 'O but-1-eno não tem isómeros cis–trans: um dos carbonos da ligação dupla tem dois H iguais.',
+    nursing: 'As gorduras trans aumentam o colesterol LDL e diminuem o HDL. Ler «parcialmente hidrogenado» num rótulo ajuda a identificá-las na educação para a saúde.'
+  },
+  {
+    id: 'bq2-quiralidade',
+    topicId: 12,
+    icon: '🖐️',
+    title: 'Quiralidade e enantiómeros',
+    formulas: [
+      { expr: 'C* = carbono sp<sup>3</sup> com 4 grupos diferentes', note: 'carbono quiral (assimétrico)' },
+      { expr: 'até 2<sup>n</sup> estereoisómeros', note: 'n = número de carbonos quirais' },
+      { expr: '(+) / (−) · D / L · R / S', note: 'três classificações independentes' }
+    ],
+    example: 'A glicose em cadeia aberta tem 4 carbonos quirais: 2<sup>4</sup> = 16 estereoisómeros (8 pares de enantiómeros). A D-glicose é um deles.',
+    body: `
+      <ul>
+        <li><strong>Enantiómeros:</strong> imagens no espelho que não se sobrepõem, como as duas mãos. Têm as mesmas propriedades físicas em meio não quiral, mas rodam a luz polarizada em sentidos opostos, com o mesmo ângulo.</li>
+        <li><strong>Mistura racémica:</strong> partes iguais dos dois enantiómeros. Não roda a luz polarizada.</li>
+        <li><strong>(+) e (−):</strong> resultado experimental: (+) dextrogiro, (−) levogiro.</li>
+        <li><strong>D e L:</strong> na projeção de Fischer, com o carbono mais oxidado em cima. Nos açúcares, vê-se o –OH do carbono quiral mais afastado do C=O; nos aminoácidos, o –NH<sub>2</sub> do carbono α. À direita é D, à esquerda é L.</li>
+        <li><strong>R e S:</strong> ordenam-se os 4 grupos por prioridade (número atómico). Com o de menor prioridade para trás, a sequência no sentido dos ponteiros do relógio é R; no contrário é S.</li>
+        <li><strong>Na célula:</strong> as proteínas são feitas de L-aminoácidos e predominam os D-açúcares. A glicina é o único aminoácido das proteínas sem carbono quiral.</li>
+        <li><strong>Recetores e enzimas são quirais:</strong> por isso, dois enantiómeros de um fármaco podem ter efeitos diferentes. Exemplos de enantiómeros puros: levodopa, escitalopram e esomeprazol.</li>
+      </ul>`,
+    pitfall: 'D não quer dizer dextrogiro, e R não quer dizer (+). O (R)-butan-2-ol, por exemplo, é levogiro (−).',
+    nursing: 'A talidomida causou malformações graves em mais de 10 000 crianças. Hoje usa-se, por exemplo, no mieloma múltiplo, com um programa rigoroso de prevenção da gravidez. Os dois enantiómeros convertem-se um no outro no organismo, por isso dar só um deles não evitaria o risco.'
+  },
+  {
+    id: 'bq2-agua',
+    topicId: 12,
+    icon: '💧',
+    title: 'Água: estrutura, pontes de hidrogénio e propriedades',
+    formulas: [
+      { expr: 'H–O–H ≈ 104,5°', note: 'molécula angular e polar' },
+      { expr: 'O–H ··· O', note: 'ponte de hidrogénio, ≈ 20 kJ/mol na água (a ligação O–H tem ≈ 460 kJ/mol)' },
+      { expr: 'evaporar 1 g de suor ≈ 2,4 kJ', note: 'calor retirado à pele' }
+    ],
+    example: 'Evaporar 100 g de suor retira cerca de 100 × 2,4 = 240 kJ de calor ao corpo.',
+    body: `
+      <ul>
+        <li><strong>Polaridade:</strong> o oxigénio é mais eletronegativo e tem 2 pares de eletrões não partilhados. Fica com carga parcial negativa e os hidrogénios com carga parcial positiva. Como a molécula é angular, é polar.</li>
+        <li><strong>Ponte de hidrogénio:</strong> atração entre um H ligado a O, N ou F e um par de eletrões não partilhado de outro átomo eletronegativo. Cada molécula de água pode formar até 4.</li>
+        <li><strong>Ponto de ebulição alto:</strong> 100 °C. O H<sub>2</sub>S, que forma pontes de hidrogénio muito fracas, é um gás à temperatura ambiente.</li>
+        <li><strong>Calor específico alto:</strong> a água absorve muito calor com pouca variação de temperatura. Estabiliza a temperatura do corpo.</li>
+        <li><strong>Calor de vaporização alto:</strong> a evaporação do suor arrefece a pele.</li>
+        <li><strong>Coesão e tensão superficial:</strong> as moléculas da superfície atraem-se. Nos alvéolos, o surfactante diminui a tensão superficial e evita o colapso.</li>
+        <li><strong>Gelo menos denso:</strong> cada molécula fica presa por 4 pontes de hidrogénio, numa rede aberta. Por isso o gelo flutua.</li>
+        <li><strong>Nas biomoléculas:</strong> A=T com 2 pontes de hidrogénio e G≡C com 3; na hélice α, o C=O liga-se ao N–H quatro resíduos à frente.</li>
+      </ul>`,
+    pitfall: 'A ponte de hidrogénio não é a ligação O–H dentro da molécula: é uma atração, muito mais fraca, entre moléculas ou entre partes de uma molécula grande. Quando a água ferve, as moléculas separam-se umas das outras, mas as ligações O–H não se quebram.',
+    nursing: 'No bebé prematuro falta surfactante e os alvéolos tendem a colapsar em cada expiração (síndrome de dificuldade respiratória). O tratamento pode incluir surfactante administrado por via traqueal.'
+  },
+  {
+    id: 'bq2-solvente',
+    topicId: 12,
+    icon: '🧼',
+    title: 'Água como solvente e reagente',
+    formulas: [
+      { expr: 'NaCl → Na<sup>+</sup> + Cl<sup>−</sup>', note: 'dissociação: os iões já existiam no cristal' },
+      { expr: 'HCl + H<sub>2</sub>O → H<sub>3</sub>O<sup>+</sup> + Cl<sup>−</sup>', note: 'ionização: os iões formam-se na reação' },
+      { expr: 'A–B + H<sub>2</sub>O → A–H + B–OH', note: 'hidrólise (o inverso é a condensação)' }
+    ],
+    example: 'Lactose + H<sub>2</sub>O → galactose + glicose, com a enzima lactase.',
+    body: `
+      <ul>
+        <li><strong>Hidratação dos iões:</strong> o oxigénio da água (δ−) rodeia os catiões, como Na<sup>+</sup>; os hidrogénios (δ+) rodeiam os aniões, como Cl<sup>−</sup>.</li>
+        <li><strong>Hidrofílico:</strong> polar ou com carga; dissolve-se na água. <strong>Hidrofóbico:</strong> apolar; não se dissolve.</li>
+        <li><strong>Anfipático:</strong> tem uma parte polar e outra apolar. É o caso dos fosfolípidos, dos sais biliares e dos detergentes.</li>
+        <li><strong>Fosfolípidos:</strong> formam bicamadas, com as cabeças polares viradas para a água e as caudas para dentro.</li>
+        <li><strong>Micelas:</strong> os sais biliares rodeiam as gorduras e emulsionam-nas, o que facilita a ação das lipases.</li>
+        <li><strong>Colesterol:</strong> a única parte polar é um grupo –OH. Quase insolúvel em água, circula no sangue em lipoproteínas (LDL, HDL).</li>
+        <li><strong>Hidrólise:</strong> a água quebra uma ligação, como na digestão (amílase, proteases, lipases). <strong>Condensação:</strong> une duas moléculas e liberta água, como na ligação peptídica.</li>
+      </ul>`,
+    pitfall: 'Dissolver não é reagir: quando a glicose ou o NaCl se dissolvem em água, nenhuma ligação covalente se quebra. Na hidrólise, sim.',
+    nursing: 'O propofol é pouco solúvel em água e administra-se em emulsão lipídica, que tem aspeto leitoso e favorece o crescimento de microrganismos. Exige técnica asséptica rigorosa e respeito pelo prazo após a abertura.'
+  },
+  {
+    id: 'bq2-osmose',
+    topicId: 12,
+    icon: '🩸',
+    title: 'Água no organismo, osmose e soros',
+    formulas: [
+      { expr: 'água corporal ≈ 60 % do peso', note: 'adulto (recém-nascido ≈ 75 %)' },
+      { expr: '≈ 2/3 intracelular · ≈ 1/3 extracelular', note: 'do extracelular, ≈ 1/4 é plasma e ≈ 3/4 é intersticial' },
+      { expr: 'osmolalidade ≈ 2 × [Na<sup>+</sup>] + [glicose] + [ureia]', note: 'plasma, tudo em mmol/L' }
+    ],
+    example: 'Num adulto de 70 kg: água total ≈ 0,60 × 70 = 42 L; intracelular ≈ 28 L; extracelular ≈ 14 L.',
+    body: `
+      <ul>
+        <li><strong>Osmose:</strong> passagem de água através de uma membrana semipermeável, para o lado com maior concentração de solutos.</li>
+        <li><strong>Solução isotónica:</strong> a célula mantém o volume. Ex.: NaCl 0,9 %.</li>
+        <li><strong>Solução hipotónica:</strong> entra água na célula, que incha. Os eritrócitos podem rebentar (hemólise).</li>
+        <li><strong>Solução hipertónica:</strong> sai água da célula, que encolhe. Ex.: NaCl 3 %, usado em situações vigiadas, como a hiponatremia grave com sintomas.</li>
+        <li><strong>Glicose 5 %:</strong> no saco tem osmolaridade próxima da do plasma. No organismo, a glicose entra nas células e é metabolizada: fica a água, e o efeito final é hipotónico.</li>
+        <li><strong>Quem tem mais água:</strong> o recém-nascido tem mais do que o adulto; os idosos e as pessoas com mais gordura corporal têm menos.</li>
+        <li><strong>Desequilíbrios:</strong> o edema é excesso de líquido no espaço intersticial. Uma perda rápida de 1 kg de peso corresponde a cerca de 1 L de água.</li>
+      </ul>`,
+    pitfall: 'A água vai para o lado com mais soluto, e não para o lado com mais água. «Hipotónica» descreve a solução: na solução hipotónica, a célula incha.',
+    nursing: 'Nunca se administra água destilada por via intravenosa: os eritrócitos rebentam, libertam potássio e hemoglobina e podem causar lesão renal.'
+  },
+  {
+    id: 'bq2-interacoes',
+    topicId: 12,
+    icon: '🧲',
+    title: 'Interações não covalentes',
+    formulas: [
+      { expr: 'covalente C–C ≈ 350 kJ/mol', note: 'mantém a sequência das macromoléculas' },
+      { expr: 'ponte de hidrogénio ≈ 10–30 kJ/mol', note: 'direcional' },
+      { expr: 'van der Waals ≈ 0,4–4 kJ/mol por contacto', note: 'muito fraca, mas em grande número' }
+    ],
+    example: 'O ADN tem os nucleótidos de cada cadeia unidos por ligações covalentes; as duas cadeias unem-se por pontes de hidrogénio e pelo empilhamento das bases. Por isso separam-se com calor sem que a sequência se perca.',
+    body: `
+      <ul>
+        <li><strong>Pontes de hidrogénio:</strong> entre um H ligado a O, N ou F e um par de eletrões não partilhado.</li>
+        <li><strong>Interações iónicas (pontes salinas):</strong> entre cargas opostas, como Asp ou Glu (−) e Lis ou Arg (+). A água enfraquece-as e dependem do pH.</li>
+        <li><strong>Van der Waals:</strong> atrações de curto alcance entre dipolos permanentes, induzidos ou instantâneos (forças de London). Existem em todas as moléculas e crescem com o tamanho.</li>
+        <li><strong>Interações hidrofóbicas:</strong> as partes apolares juntam-se na água, o que liberta moléculas de água que estavam ordenadas à sua volta. Formam o interior das proteínas e das membranas.</li>
+        <li><strong>Fracas, reversíveis e numerosas:</strong> cada uma é fraca, mas muitas em conjunto dão estabilidade e permitem ligar e desligar, como entre uma enzima e o substrato.</li>
+        <li><strong>Desnaturação:</strong> o calor ou o pH extremo quebram estas interações. A proteína perde a forma e a função, mas mantém a sequência de aminoácidos.</li>
+      </ul>`,
+    pitfall: 'O efeito hidrofóbico não resulta de uma atração especial entre gorduras. O principal motor é a água, que fica menos ordenada quando as partes apolares se juntam.',
+    nursing: 'O calor húmido da autoclave desnatura de forma irreversível as proteínas dos microrganismos. É a base da esterilização do material que o suporta.'
+  },
+  {
+    id: 'bq2-ph',
+    topicId: 12,
+    icon: '🧪',
+    title: 'Ácidos, bases e pH',
+    formulas: [
+      { expr: 'pH = −log [H<sub>3</sub>O<sup>+</sup>]', note: 'concentração em mol/dm<sup>3</sup>' },
+      { expr: 'K<sub>w</sub> = [H<sub>3</sub>O<sup>+</sup>] × [OH<sup>−</sup>] = 1,0 × 10<sup>−14</sup>', note: 'a 25 °C' },
+      { expr: 'pH + pOH = 14', note: 'só a 25 °C' },
+      { expr: 'K<sub>a</sub> maior → pK<sub>a</sub> menor → ácido mais forte', note: 'força de um ácido' }
+    ],
+    example: '[H<sub>3</sub>O<sup>+</sup>] = 10<sup>−3</sup> mol/dm<sup>3</sup> → pH = 3; pOH = 14 − 3 = 11; [OH<sup>−</sup>] = 10<sup>−11</sup> mol/dm<sup>3</sup>. A solução é ácida.',
+    body: `
+      <ul>
+        <li><strong>Brønsted–Lowry:</strong> o ácido cede H<sup>+</sup> e a base recebe H<sup>+</sup>. Um par que difere em um H<sup>+</sup> é um par conjugado: H<sub>2</sub>CO<sub>3</sub>/HCO<sub>3</sub><sup>−</sup>, NH<sub>4</sub><sup>+</sup>/NH<sub>3</sub>.</li>
+        <li><strong>Água anfotérica:</strong> pode ceder ou receber H<sup>+</sup>, conforme a substância com que reage.</li>
+        <li><strong>Fortes:</strong> ionizam-se ou dissociam-se quase totalmente (HCl, NaOH, KOH). <strong>Fracos:</strong> só em parte (ácido láctico, acético e carbónico; NH<sub>3</sub>).</li>
+        <li><strong>Escala logarítmica:</strong> cada unidade de pH corresponde a um fator de 10. pH 2 é 100 vezes mais ácido do que pH 4.</li>
+        <li><strong>Neutro</strong> quer dizer [H<sub>3</sub>O<sup>+</sup>] = [OH<sup>−</sup>]: pH 7 a 25 °C e cerca de 6,8 a 37 °C.</li>
+        <li><strong>Valores de referência:</strong> suco gástrico 1,5–3,5; pele cerca de 5; urina 4,5–8; sangue arterial 7,35–7,45; suco pancreático cerca de 8.</li>
+      </ul>`,
+    pitfall: 'O pH desce quando a acidez sobe. E «forte» não é o mesmo que «concentrado»: a força mede quanto o ácido se ioniza, não a quantidade dissolvida.',
+    nursing: 'O pH do sangue passar de 7,4 para 7,1 parece pouco, mas a concentração de H<sub>3</sub>O<sup>+</sup> duplica. É um sinal de gravidade numa gasometria.'
+  },
+  {
+    id: 'bq2-tampoes',
+    topicId: 12,
+    icon: '⚖️',
+    title: 'Tampões, sangue e gasometria',
+    formulas: [
+      { expr: 'CO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> ⇌ H<sup>+</sup> + HCO<sub>3</sub><sup>−</sup>', note: 'tampão bicarbonato (anidrase carbónica)' },
+      { expr: 'HCO<sub>3</sub><sup>−</sup> : CO<sub>2</sub> dissolvido ≈ 20 : 1', note: 'a pH 7,4' },
+      { expr: 'pH 7,35–7,45 · PaCO<sub>2</sub> 35–45 mmHg · HCO<sub>3</sub><sup>−</sup> 22–26 mmol/L', note: 'valores normais no sangue arterial' }
+    ],
+    example: 'pH 7,25, PaCO<sub>2</sub> 28 e HCO<sub>3</sub><sup>−</sup> 12. O pH está baixo: acidemia. O HCO<sub>3</sub><sup>−</sup> baixo explica-o: acidose metabólica. A PaCO<sub>2</sub> baixa é a compensação respiratória.',
+    body: `
+      <ul>
+        <li><strong>Tampão:</strong> ácido fraco e a sua base conjugada. A base consome o H<sup>+</sup> adicionado e o ácido neutraliza o OH<sup>−</sup>. Atenua a variação de pH, mas não a impede.</li>
+        <li><strong>Tampões do organismo:</strong> bicarbonato (o principal no plasma), proteínas, como a hemoglobina, e fosfato (nas células e na urina).</li>
+        <li><strong>Pulmões:</strong> regulam o CO<sub>2</sub> em minutos. <strong>Rins:</strong> regulam o HCO<sub>3</sub><sup>−</sup> e o H<sup>+</sup> em horas a dias.</li>
+        <li><strong>Acidose respiratória:</strong> hipoventilação, ↑ PaCO<sub>2</sub> (DPOC, opioides). <strong>Alcalose respiratória:</strong> hiperventilação, ↓ PaCO<sub>2</sub> (ansiedade, dor, altitude).</li>
+        <li><strong>Acidose metabólica:</strong> ↓ HCO<sub>3</sub><sup>−</sup> (cetoacidose, diarreia). <strong>Alcalose metabólica:</strong> ↑ HCO<sub>3</sub><sup>−</sup> (vómitos).</li>
+        <li><strong>Ler a gasometria:</strong> 1.º o pH; 2.º qual dos dois, PaCO<sub>2</sub> ou HCO<sub>3</sub><sup>−</sup>, explica esse pH; 3.º se o outro está a compensar.</li>
+        <li><strong>Regra prática:</strong> na alteração respiratória, o pH e a PaCO<sub>2</sub> variam em sentidos opostos; na metabólica, o pH e o HCO<sub>3</sub><sup>−</sup> variam no mesmo sentido.</li>
+      </ul>`,
+    pitfall: 'PaCO<sub>2</sub> baixa não quer dizer sempre alcalose respiratória: se o pH está baixo, a hiperventilação é a resposta a uma acidose metabólica.',
+    nursing: 'A respiração rápida e profunda (Kussmaul) na cetoacidose diabética elimina CO<sub>2</sub> e ajuda a subir o pH. Não deve ser confundida com ansiedade.'
+  },
+  {
+    id: 'bq2-organizacao',
+    topicId: 12,
+    icon: '🏗️',
+    title: 'Organização dos sistemas biológicos',
+    formulas: [
+      { expr: 'precursores → monómeros → macromoléculas → supramoléculas → organelos → célula', note: 'do mais simples ao mais complexo' },
+      { expr: 'monómero + monómero → polímero + H<sub>2</sub>O', note: 'condensação' }
+    ],
+    example: 'Aminoácidos → proteínas (+ ARN) → ribossoma → célula.',
+    body: `
+      <ul>
+        <li><strong>Precursores inorgânicos:</strong> H<sub>2</sub>O, CO<sub>2</sub> e NH<sub>3</sub>.</li>
+        <li><strong>Metabolitos e monómeros:</strong> piruvato, lactato, aminoácidos, nucleótidos e monossacarídeos. O ATP é um nucleótido com função energética.</li>
+        <li><strong>Macromoléculas:</strong> proteínas (aminoácidos), polissacarídeos (monossacarídeos) e ácidos nucleicos (nucleótidos). Só os ácidos nucleicos armazenam a informação genética.</li>
+        <li><strong>Lípidos:</strong> podem formar grandes estruturas, mas não são polímeros, porque não resultam da repetição de um monómero.</li>
+        <li><strong>Complexos supramoleculares:</strong> membranas, cromossomas e ribossomas (ARN e proteínas). Unem-se sobretudo por interações não covalentes.</li>
+        <li><strong>Organelos:</strong> estruturas com funções definidas, como o núcleo e a mitocôndria. Além do núcleo, nas células animais só as mitocôndrias têm ADN próprio.</li>
+      </ul>`,
+    pitfall: 'O ribossoma não tem membrana: é um complexo de ARN e proteínas, e existe também nas bactérias.',
+    nursing: 'O glicogénio do fígado mantém a glicemia durante cerca de 12 a 24 horas de jejum. O tempo de jejum antes de exames ou cirurgias deve ser o recomendado, sem o prolongar.'
   }
 ];
 
@@ -567,6 +829,21 @@ const BQ1_CONCEPT_RANGES = {
   'bq1-acidos': [[179, 200]]
 };
 
+// Bioquímica, Tópico 2 (topicId 12): IDs 12001 a 12200 (posição = id - 12000).
+const BQ2_CONCEPT_RANGES = {
+  'bq2-carbono': [[1, 16]],
+  'bq2-nomenclatura': [[17, 34]],
+  'bq2-isomeria': [[35, 56]],
+  'bq2-quiralidade': [[57, 78]],
+  'bq2-agua': [[79, 98]],
+  'bq2-solvente': [[99, 113]],
+  'bq2-osmose': [[114, 134]],
+  'bq2-interacoes': [[135, 150]],
+  'bq2-ph': [[151, 172]],
+  'bq2-tampoes': [[173, 190]],
+  'bq2-organizacao': [[191, 200]]
+};
+
 function getConceptId(questionId) {
   const topic = Math.floor(questionId / 1000);
   if (topic === 1) {
@@ -593,6 +870,13 @@ function getConceptId(questionId) {
   if (topic === 11) {
     const pos = questionId - 11000;
     for (const [cid, ranges] of Object.entries(BQ1_CONCEPT_RANGES)) {
+      if (ranges.some(([a, b]) => pos >= a && pos <= b)) return cid;
+    }
+    return null;
+  }
+  if (topic === 12) {
+    const pos = questionId - 12000;
+    for (const [cid, ranges] of Object.entries(BQ2_CONCEPT_RANGES)) {
       if (ranges.some(([a, b]) => pos >= a && pos <= b)) return cid;
     }
     return null;
@@ -720,5 +1004,45 @@ const GLOSSARY = [
   { t: 'Éster', a: ['esterificação', 'aspirina'], d: 'Composto R–COO–R\', formado a partir de um ácido carboxílico e de um álcool, com libertação de água.', c: 'bq1-acidos' },
   { t: 'Triglicérido', a: ['triglicéridos', 'gordura'], d: 'Glicerol ligado a três ácidos gordos por ligações éster.', c: 'bq1-acidos' },
   { t: 'Amina', a: ['NH<sub>2</sub>', 'dopamina', 'adrenalina', 'histamina'], d: 'Composto derivado do amoníaco, de carácter básico (R–NH<sub>2</sub>).', c: 'bq1-acidos' },
-  { t: 'Aminoácido', a: ['proteína'], d: 'Unidade das proteínas, com um grupo amina e um grupo carboxilo.', c: 'bq1-acidos' }
+  { t: 'Aminoácido', a: ['proteína'], d: 'Unidade das proteínas, com um grupo amina e um grupo carboxilo.', c: 'bq1-acidos' },
+  { t: 'Hibridação', a: ['sp^3', 'sp^2', 'sp', 'orbitais híbridas'], d: 'Combinação de orbitais atómicas do carbono que determina a geometria: sp<sup>3</sup> tetraédrica (109,5°), sp<sup>2</sup> trigonal plana (120°) e sp linear (180°).', c: 'bq2-carbono' },
+  { t: 'Ligação peptídica', a: ['péptido'], d: 'Ligação amida (–CO–NH–) entre dois aminoácidos. É plana e rígida, porque a ligação C–N tem carácter parcial de dupla.', c: 'bq2-carbono' },
+  { t: 'Grupo principal', a: ['nomenclatura', 'IUPAC', 'sufixo'], d: 'Grupo funcional de maior prioridade na molécula; dá o sufixo ao nome e recebe o menor número possível.', c: 'bq2-nomenclatura' },
+  { t: 'Amida', a: ['CONH', 'paracetamol'], d: 'Composto com o grupo –CO–N. Existe nas proteínas (ligação peptídica) e no paracetamol.', c: 'bq2-nomenclatura' },
+  { t: 'Isómeros', a: ['isomeria'], d: 'Compostos diferentes com a mesma fórmula molecular.', c: 'bq2-isomeria' },
+  { t: 'Isomeria plana', a: ['isomeria estrutural', 'isomeria constitucional', 'isomeria de função', 'isomeria de posição', 'isomeria de cadeia', 'isomeria de compensação', 'metameria'], d: 'Isomeria em que os átomos estão ligados por ordem diferente: de função, de posição, de cadeia, de compensação ou tautomeria.', c: 'bq2-isomeria' },
+  { t: 'Tautomeria', a: ['tautómeros', 'ceto-enólica', 'enol'], d: 'Isomeria em que duas formas (por exemplo, ceto e enol) coexistem em equilíbrio, com mudança de posição de um H e da ligação dupla.', c: 'bq2-isomeria' },
+  { t: 'Conformação', a: ['isomeria conformacional', 'eclipsada', 'alternada', 'Newman'], d: 'Disposição espacial que resulta da rotação em torno de ligações simples, sem quebrar ligações.', c: 'bq2-isomeria' },
+  { t: 'Isomeria cis–trans', a: ['isomeria geométrica', 'gordura trans', 'retinal'], d: 'Estereoisomeria devida à falta de rotação da ligação dupla (ou de um anel): grupos do mesmo lado (cis) ou de lados opostos (trans).', c: 'bq2-isomeria' },
+  { t: 'Carbono quiral', a: ['quiralidade', 'carbono assimétrico', 'C*'], d: 'Carbono sp<sup>3</sup> ligado a quatro grupos diferentes.', c: 'bq2-quiralidade' },
+  { t: 'Enantiómeros', a: ['isomeria ótica', 'talidomida', 'levodopa'], d: 'Estereoisómeros que são imagens no espelho não sobreponíveis. Desviam a luz polarizada com o mesmo ângulo, em sentidos opostos.', c: 'bq2-quiralidade' },
+  { t: 'Mistura racémica', a: ['racemato'], d: 'Mistura com quantidades iguais dos dois enantiómeros; não desvia o plano da luz polarizada.', c: 'bq2-quiralidade' },
+  { t: 'Projeção de Fischer', a: ['D e L', 'D-glicose', 'L-aminoácidos'], d: 'Representação plana de um carbono quiral: linhas horizontais para a frente, verticais para trás. Usa-se para atribuir D e L.', c: 'bq2-quiralidade' },
+  { t: 'Configuração R/S', a: ['R e S', 'Cahn-Ingold-Prelog'], d: 'Descrição do arranjo de cada carbono quiral por prioridades: R no sentido dos ponteiros do relógio e S no sentido contrário, com o grupo menos prioritário afastado do observador.', c: 'bq2-quiralidade' },
+  { t: 'Ponte de hidrogénio', a: ['ligação de hidrogénio', 'pontes de hidrogénio'], d: 'Interação não covalente entre um H ligado a O, N ou F e um par de eletrões não partilhado de outro átomo eletronegativo.', c: 'bq2-agua' },
+  { t: 'Calor específico', a: ['capacidade térmica'], d: 'Energia necessária para aumentar em 1 °C a temperatura de 1 g de uma substância. É elevado na água.', c: 'bq2-agua' },
+  { t: 'Tensão superficial', a: ['coesão', 'surfactante'], d: 'Resistência da superfície de um líquido a ser estendida, devida à coesão entre as moléculas. Nos alvéolos, é reduzida pelo surfactante.', c: 'bq2-agua' },
+  { t: 'Dissociação', a: ['hidratação', 'camada de solvatação'], d: 'Separação dos iões de um composto iónico, como o NaCl, quando se dissolve em água.', c: 'bq2-solvente' },
+  { t: 'Ionização', a: ['ionizar'], d: 'Formação de iões a partir de moléculas neutras, como quando o HCl ou o ácido acético reagem com a água.', c: 'bq2-solvente' },
+  { t: 'Anfipático', a: ['anfipática', 'fosfolípido', 'detergente'], d: 'Que tem uma parte hidrofílica e outra hidrofóbica, como os fosfolípidos e os sais biliares.', c: 'bq2-solvente' },
+  { t: 'Micela', a: ['micelas', 'sais biliares'], d: 'Agregado esférico de moléculas anfipáticas, com as partes hidrofóbicas no interior e as hidrofílicas viradas para a água.', c: 'bq2-solvente' },
+  { t: 'Hidrólise', a: ['lactase', 'lactose'], d: 'Quebra de uma ligação com consumo de uma molécula de água. É a reação da digestão.', c: 'bq2-solvente' },
+  { t: 'Condensação', a: ['desidratação'], d: 'União de duas moléculas com libertação de uma molécula de água, como na formação de péptidos.', c: 'bq2-solvente' },
+  { t: 'Osmose', a: ['pressão osmótica'], d: 'Passagem de água, através de uma membrana semipermeável, para o lado com maior concentração de solutos que não a atravessam.', c: 'bq2-osmose' },
+  { t: 'Solução isotónica', a: ['tonicidade', 'hipotónica', 'hipertónica', 'soro fisiológico', 'NaCl 0,9 %'], d: 'Solução que não altera o volume das células. Na hipotónica, a célula incha; na hipertónica, perde água e encolhe.', c: 'bq2-osmose' },
+  { t: 'Osmolalidade', a: ['mOsm', 'osmolaridade'], d: 'Quantidade de partículas de soluto por quilograma de água. No plasma, é cerca de 275 a 295 mOsm/kg.', c: 'bq2-osmose' },
+  { t: 'Edema', a: ['líquido intersticial'], d: 'Acumulação excessiva de líquido no espaço intersticial.', c: 'bq2-osmose' },
+  { t: 'Interação iónica', a: ['ponte salina'], d: 'Atração entre grupos com cargas opostas, como –COO<sup>−</sup> e –NH<sub>3</sub><sup>+</sup> em cadeias laterais de proteínas.', c: 'bq2-interacoes' },
+  { t: 'Forças de van der Waals', a: ['dipolo', 'dispersão de London'], d: 'Interações fracas e de curto alcance entre dipolos permanentes, induzidos ou instantâneos.', c: 'bq2-interacoes' },
+  { t: 'Interações hidrofóbicas', a: ['efeito hidrofóbico'], d: 'Agregação de grupos apolares em água, favorecida sobretudo pelo aumento de entropia da água libertada.', c: 'bq2-interacoes' },
+  { t: 'Desnaturação', a: ['desnaturar'], d: 'Perda da forma tridimensional de uma proteína, com perda de função, sem quebra das ligações peptídicas.', c: 'bq2-interacoes' },
+  { t: 'Ácido e base (Brønsted–Lowry)', a: ['Brønsted', 'base conjugada', 'ácido conjugado'], d: 'Um ácido cede H<sup>+</sup>; uma base aceita H<sup>+</sup>. Um par conjugado difere apenas num H<sup>+</sup>.', c: 'bq2-ph' },
+  { t: 'pH', a: ['acidez', 'escala de pH'], d: 'Medida da concentração de H<sub>3</sub>O<sup>+</sup>: pH = −log [H<sub>3</sub>O<sup>+</sup>]. Uma unidade corresponde a um fator de 10.', c: 'bq2-ph' },
+  { t: 'Ka e pKa', a: ['constante de acidez', 'ácido forte', 'ácido fraco'], d: 'Medidas da força de um ácido. Quanto maior o K<sub>a</sub> e menor o pK<sub>a</sub>, mais forte é o ácido.', c: 'bq2-ph' },
+  { t: 'Produto iónico da água', a: ['Kw', 'pOH'], d: 'K<sub>w</sub> = [H<sub>3</sub>O<sup>+</sup>] × [OH<sup>−</sup>] = 1,0 × 10<sup>−14</sup> a 25 °C.', c: 'bq2-ph' },
+  { t: 'Tampão', a: ['bicarbonato', 'HCO3'], d: 'Mistura de um ácido fraco e da sua base conjugada, que atenua as variações de pH.', c: 'bq2-tampoes' },
+  { t: 'Acidose e alcalose', a: ['acidemia', 'alcalemia', 'Kussmaul'], d: 'Processos que tendem a baixar (acidose) ou a subir (alcalose) o pH do sangue. Podem ser de origem respiratória ou metabólica.', c: 'bq2-tampoes' },
+  { t: 'Gasometria arterial', a: ['PaCO2', 'gasimetria'], d: 'Análise do sangue arterial que mede o pH, a PaCO<sub>2</sub> e a PaO<sub>2</sub> e indica o HCO<sub>3</sub><sup>−</sup>.', c: 'bq2-tampoes' },
+  { t: 'Monómero e polímero', a: ['macromolécula', 'polissacarídeo', 'ácido nucleico'], d: 'O monómero é a unidade que se repete; o polímero é a cadeia formada por muitos monómeros.', c: 'bq2-organizacao' },
+  { t: 'Complexo supramolecular', a: ['ribossoma', 'membrana', 'cromossoma'], d: 'Conjunto organizado de macromoléculas (e lípidos), unido sobretudo por interações não covalentes.', c: 'bq2-organizacao' }
 ];

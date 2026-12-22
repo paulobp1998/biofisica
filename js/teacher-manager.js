@@ -1,6 +1,6 @@
 /**
  * Painel do Docente: Gestão e Auditoria do Banco de Questões de Biofísica e Bioquímica
- * Permite ao docente rever as perguntas do repositório (Biofísica, Tópicos 1 a 5; Bioquímica, Tópico 1; 200 questões por tópico)
+ * Permite ao docente rever as perguntas do repositório (Biofísica, Tópicos 1 a 5; Bioquímica, Tópicos 1 e 2; 200 questões por tópico)
  * e selecionar questões para eliminação, com proteção obrigatória por PIN Mestre.
  */
 
