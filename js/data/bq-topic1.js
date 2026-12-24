@@ -883,21 +883,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11046,
     "topicId": 11,
-    "question": "Que relação existe entre o colesterol LDL e a aterosclerose?",
+    "question": "Que alteração do sangue está associada à aterosclerose?",
     "options": [
-      "O LDL elevado favorece a formação de placas nas artérias.",
-      "O LDL elevado dissolve as placas já formadas nas artérias.",
-      "O LDL baixo favorece a acumulação de placas nas artérias.",
-      "O LDL só altera as veias, sem efeito nas artérias."
+      "O excesso de colesterol LDL",
+      "A falta de hemoglobina",
+      "Um aminoácido trocado na hemoglobina",
+      "O excesso de corpos cetónicos"
     ],
     "correctIndex": 0,
-    "explanation": "As partículas LDL transportam colesterol no sangue. Em excesso, acumulam-se na parede das artérias e contribuem para as placas de ateroma, que estreitam o vaso.",
+    "explanation": "A aterosclerose é uma doença com base molecular: está associada ao excesso de colesterol LDL. Por isso, controlar o LDL faz parte da prevenção cardiovascular.",
     "distractorAnalysis": [
-      "Está incorreta: o LDL elevado contribui para as placas; não as dissolve.",
-      "Está incorreta: é o LDL elevado que aumenta o risco, e um dos objetivos do tratamento é baixá-lo.",
-      "Está incorreta: a aterosclerose é uma doença das artérias, e o LDL participa no seu desenvolvimento."
+      "Está incorreta: a diminuição da hemoglobina caracteriza a anemia.",
+      "Está incorreta: essa alteração caracteriza a anemia falciforme.",
+      "Está incorreta: o excesso de corpos cetónicos ocorre na cetoacidose diabética."
     ],
-    "nursingApplication": "No ensino para a prevenção cardiovascular, aborda-se a alimentação, o exercício, a cessação tabágica e a adesão à terapêutica prescrita."
+    "nursingApplication": "Na consulta de enfermagem, o ensino sobre alimentação e exercício ajuda o utente com LDL elevado a reduzir o risco cardiovascular."
   },
   {
     "id": 11047,
@@ -921,21 +921,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11048,
     "topicId": 11,
-    "question": "Porque provoca a anemia cansaço com pequenos esforços?",
+    "question": "Qual é a diferença entre a anemia e a anemia falciforme, quanto à hemoglobina?",
     "options": [
-      "Entra demasiada glicose nas células do músculo.",
-      "Há demasiado oxigénio ligado à hemoglobina.",
-      "Chega menos oxigénio às células para obter energia.",
-      "Os eritrócitos gastam a energia dos músculos."
+      "Na anemia há excesso; na falciforme, há falta.",
+      "Na anemia está alterada; na falciforme, não existe.",
+      "Na anemia há pouca; na falciforme, está alterada.",
+      "Não há diferença: nas duas falta um aminoácido."
     ],
     "correctIndex": 2,
-    "explanation": "A hemoglobina transporta oxigénio. Se diminui, os tecidos recebem menos oxigénio, e as células obtêm menos energia dos nutrientes, sobretudo durante o esforço.",
+    "explanation": "Na anemia, a quantidade de hemoglobina está diminuída. Na anemia falciforme, a hemoglobina (HbS) tem um aminoácido trocado, o que altera a molécula. Na falciforme, a quantidade também pode estar baixa, mas a causa é a molécula alterada.",
     "distractorAnalysis": [
-      "Está incorreta: a anemia afeta o transporte de oxigénio, e não a entrada de glicose nas células.",
-      "Está incorreta: na anemia há menos hemoglobina e, por isso, menos oxigénio transportado.",
-      "Está incorreta: os eritrócitos transportam oxigénio; não retiram energia aos músculos."
+      "Está incorreta: na anemia a hemoglobina está diminuída, e não em excesso.",
+      "Está incorreta: na anemia falciforme a hemoglobina existe, mas tem um aminoácido trocado.",
+      "Está incorreta: na anemia o problema é a quantidade; na falciforme há um aminoácido trocado, e não em falta."
     ],
-    "nursingApplication": "Num utente com anemia, planear períodos de repouso entre os cuidados ajuda a reduzir a fadiga."
+    "nursingApplication": "Perante um utente com fadiga e palidez, o hemograma permite confirmar se a hemoglobina está diminuída."
   },
   {
     "id": 11049,
@@ -959,21 +959,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11050,
     "topicId": 11,
-    "question": "Na anemia falciforme, como se explicam as crises de dor?",
+    "question": "Que forma têm os eritrócitos na anemia falciforme e que sintoma pode surgir?",
     "options": [
-      "Os eritrócitos em foice transportam glicose a mais.",
-      "Os eritrócitos em foice obstruem pequenos vasos.",
-      "Os eritrócitos em foice dilatam as artérias.",
-      "Os eritrócitos em foice produzem placas de LDL."
+      "Forma de disco, com hiperglicemia",
+      "Forma de foice, com crises dolorosas",
+      "Forma de esfera, com hálito a acetona",
+      "Forma de foice, com excesso de LDL"
     ],
     "correctIndex": 1,
-    "explanation": "Os eritrócitos em foice são rígidos e podem bloquear vasos pequenos. O tecido recebe menos oxigénio, e surge dor, por vezes intensa.",
+    "explanation": "A troca de um aminoácido na hemoglobina (HbS) leva os eritrócitos a ficarem em forma de foice. Os utentes podem ter crises dolorosas.",
     "distractorAnalysis": [
-      "Está incorreta: a alteração está na hemoglobina e na forma da célula, e não no transporte de glicose.",
-      "Está incorreta: as células deformadas bloqueiam os vasos mais pequenos, o que reduz o fluxo de sangue.",
-      "Está incorreta: as placas com colesterol pertencem à aterosclerose, um processo diferente."
+      "Está incorreta: a forma característica é a de foice, e a hiperglicemia é própria da diabetes.",
+      "Está incorreta: a forma não é esférica, e o hálito a acetona surge na cetoacidose diabética.",
+      "Está incorreta: a forma está certa, mas o excesso de LDL está associado à aterosclerose."
     ],
-    "nursingApplication": "Na crise dolorosa, a avaliação frequente da dor e a administração atempada da analgesia prescrita são prioridades."
+    "nursingApplication": "Numa crise dolorosa de anemia falciforme, a avaliação regular da dor é uma prioridade dos cuidados de enfermagem."
   },
   {
     "id": 11051,
@@ -1138,7 +1138,7 @@ const BQ_TOPIC_1_QUESTIONS = [
       "É um bioelemento secundário, como o cálcio."
     ],
     "correctIndex": 1,
-    "explanation": "Elementos com menos de 0,1 % são oligoelementos. O ferro é um deles, e é indispensável para o transporte de oxigénio pela hemoglobina.",
+    "explanation": "Elementos com menos de 0,1 % são oligoelementos. O ferro é um deles e é indispensável, porque faz parte da hemoglobina.",
     "distractorAnalysis": [
       "Está incorreta: a quantidade pequena não significa pouca importância: sem ferro não se forma hemoglobina funcional.",
       "Está incorreta: fazer parte da hemoglobina não o torna primário; a classificação depende da quantidade.",
@@ -1229,14 +1229,14 @@ const BQ_TOPIC_1_QUESTIONS = [
     "options": [
       "Iodo",
       "Cálcio",
-      "Cloro",
+      "Zinco",
       "Ferro"
     ],
     "correctIndex": 1,
     "explanation": "O cálcio dá rigidez ao osso, onde se encontra a maior parte do cálcio do corpo, e participa na contração muscular.",
     "distractorAnalysis": [
       "Está incorreta: o iodo é um oligoelemento que faz parte das hormonas da tiroide.",
-      "Está incorreta: o cloro é secundário, mas não é o elemento associado à rigidez do osso.",
+      "Está incorreta: o zinco é um oligoelemento presente em enzimas.",
       "Está incorreta: o ferro é um oligoelemento ligado ao transporte de oxigénio pela hemoglobina."
     ],
     "nursingApplication": "Cãibras e formigueiro à volta da boca, após uma cirurgia à tiroide, podem indicar cálcio baixo e devem ser comunicados."
@@ -1263,21 +1263,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11066,
     "topicId": 11,
-    "question": "Em que molécula é essencial o ferro para o transporte de oxigénio?",
+    "question": "Em que molécula do sangue se encontra o ferro?",
     "options": [
-      "Insulina",
-      "Hemoglobina",
-      "Colesterol",
-      "Glicogénio"
+      "Na insulina",
+      "Na hemoglobina",
+      "No colesterol",
+      "Na glicose"
     ],
     "correctIndex": 1,
-    "explanation": "O oxigénio liga-se ao ferro da hemoglobina, nos eritrócitos. Com falta de ferro produz-se menos hemoglobina, o que pode causar anemia.",
+    "explanation": "O ferro é um oligoelemento que faz parte da hemoglobina, a proteína dos eritrócitos.",
     "distractorAnalysis": [
-      "Está incorreta: a insulina regula a glicemia e não transporta oxigénio.",
-      "Está incorreta: o colesterol é um lípido das membranas, precursor de hormonas, sem ferro.",
-      "Está incorreta: o glicogénio é uma reserva de glicose, sem ferro."
+      "Está incorreta: a insulina é uma hormona formada por aminoácidos e não contém ferro.",
+      "Está incorreta: o colesterol é um lípido formado por carbono, hidrogénio e oxigénio.",
+      "Está incorreta: a glicose é formada apenas por carbono, hidrogénio e oxigénio."
     ],
-    "nursingApplication": "A vitamina C favorece a absorção do ferro dos vegetais, por isso pode sugerir-se fruta cítrica na mesma refeição."
+    "nursingApplication": "Num utente com hemoglobina baixa, o médico pode pedir também o doseamento do ferro no sangue."
   },
   {
     "id": 11067,
@@ -1383,40 +1383,40 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11072,
     "topicId": 11,
-    "question": "O ionograma mede iões no sangue. Que elementos avalia?",
+    "question": "O que têm em comum o sódio, o potássio e o cloro no organismo?",
     "options": [
-      "Carbono, azoto e enxofre",
-      "Ferro, cobre e zinco",
-      "Sódio, potássio e cloro",
-      "Carbono, hidrogénio e oxigénio"
+      "São oligoelementos, presentes em proteínas.",
+      "São bioelementos primários, que formam cadeias.",
+      "São bioelementos secundários, na forma de iões.",
+      "São moléculas orgânicas, que fornecem energia."
     ],
     "correctIndex": 2,
-    "explanation": "Sódio, potássio e cloro são bioelementos secundários que circulam sob a forma de iões. O ionograma mede a sua concentração.",
+    "explanation": "O sódio, o potássio e o cloro são bioelementos secundários (0,1 a 4 %). Atuam sob a forma de iões, por exemplo no impulso nervoso.",
     "distractorAnalysis": [
-      "Está incorreta: são bioelementos primários, que formam as biomoléculas.",
-      "Está incorreta: são oligoelementos, que não fazem parte do ionograma.",
-      "Está incorreta: são bioelementos primários, que formam as biomoléculas."
+      "Está incorreta: os oligoelementos estão abaixo de 0,1 %, como o ferro e o iodo.",
+      "Está incorreta: os primários são C, H, O, N, P e S, que formam o esqueleto das biomoléculas.",
+      "Está incorreta: são elementos químicos na forma de iões, e não moléculas orgânicas."
     ],
-    "nursingApplication": "Em idosos com diarreia, vigiar sinais de desidratação e confusão é essencial, porque as alterações do sódio podem afetar o estado de consciência."
+    "nursingApplication": "Num utente com vómitos e diarreia, vigiam-se os valores de sódio, potássio e cloro no sangue."
   },
   {
     "id": 11073,
     "topicId": 11,
-    "question": "Que afirmação sobre os oligoelementos é correta?",
+    "question": "Qual das afirmações sobre os oligoelementos é correta?",
     "options": [
-      "A sua falta é compensada pelo carbono.",
-      "O seu excesso não causa problemas.",
       "São mais abundantes do que o cálcio.",
-      "A sua falta pode causar doença."
+      "Formam o esqueleto das biomoléculas.",
+      "Representam 0,1 a 4 % do organismo.",
+      "Existem em pequena quantidade, mas são indispensáveis."
     ],
     "correctIndex": 3,
-    "explanation": "São necessários em quantidades muito pequenas, mas indispensáveis. A falta de ferro pode causar anemia, e a de iodo, alterações da tiroide.",
+    "explanation": "Os oligoelementos representam menos de 0,1 % do organismo. Mesmo assim, têm funções próprias: o ferro na hemoglobina, o iodo nas hormonas da tiroide e o zinco em enzimas.",
     "distractorAnalysis": [
-      "Está incorreta: cada oligoelemento tem funções específicas; o carbono não substitui, por exemplo, o ferro ou o iodo.",
-      "Está incorreta: em excesso também podem ser tóxicos, como acontece com o ferro ou o cobre.",
-      "Está incorreta: representam menos de 0,1 %, enquanto o cálcio é um bioelemento secundário, mais abundante."
+      "Está incorreta: o cálcio é um bioelemento secundário, mais abundante do que os oligoelementos.",
+      "Está incorreta: o esqueleto das biomoléculas é formado pelos bioelementos primários, como o carbono.",
+      "Está incorreta: esse intervalo corresponde aos bioelementos secundários."
     ],
-    "nursingApplication": "Os suplementos de ferro guardam-se fora do alcance das crianças, porque a ingestão acidental pode causar intoxicação grave."
+    "nursingApplication": "Na nutrição por via endovenosa, incluem-se oligoelementos, como o zinco, apesar de serem precisos em doses muito pequenas."
   },
   {
     "id": 11074,
@@ -2091,59 +2091,59 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11108,
     "topicId": 11,
-    "question": "Numerando a cadeia a partir da extremidade mais próxima da ligação dupla, qual é o nome do composto CH<sub>3</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub>?",
+    "question": "A que família pertence o composto CH<sub>3</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub>?",
     "options": [
-      "Pent-2-eno",
-      "Pent-3-eno",
-      "Pent-2-ino",
-      "But-2-eno"
+      "Alcenos",
+      "Alcanos",
+      "Alcinos",
+      "Aromáticos"
     ],
     "correctIndex": 0,
-    "explanation": "São cinco carbonos (pent-) e uma ligação dupla (-eno) que começa no carbono 2, contando da extremidade mais próxima.",
+    "explanation": "O composto tem apenas carbono e hidrogénio e uma ligação dupla C=C. Os hidrocarbonetos com ligação dupla são alcenos.",
     "distractorAnalysis": [
-      "Está incorreta: a cadeia numera-se a partir da extremidade mais próxima da dupla, que assim começa no carbono 2.",
-      "Está incorreta: a terminação -ino é para ligações triplas, e aqui há uma dupla (=).",
-      "Está incorreta: a cadeia tem cinco carbonos, e o prefixo but- indica quatro."
+      "Está incorreta: os alcanos têm apenas ligações simples entre carbonos.",
+      "Está incorreta: os alcinos têm uma ligação tripla, e aqui há uma dupla.",
+      "Está incorreta: os aromáticos têm um anel, como o do benzeno, e este composto tem cadeia aberta."
     ],
-    "nursingApplication": "A posição das ligações duplas também dá nome aos ácidos gordos, como o ómega-3, presente no peixe gordo."
+    "nursingApplication": "Os óleos de peixe, por vezes tomados em cápsulas, têm ácidos gordos ómega-3, com várias ligações C=C na cadeia."
   },
   {
     "id": 11109,
     "topicId": 11,
-    "question": "Numerando a cadeia a partir da extremidade mais próxima da ligação tripla, qual é o nome do composto CH<sub>3</sub>–C≡C–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>?",
+    "question": "Qual é a fórmula molecular do composto CH<sub>3</sub>–C≡C–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>?",
     "options": [
-      "Hex-2-ino",
-      "Hex-4-ino",
-      "Hex-2-eno",
-      "Pent-2-ino"
+      "C<sub>6</sub>H<sub>10</sub>",
+      "C<sub>6</sub>H<sub>12</sub>",
+      "C<sub>6</sub>H<sub>14</sub>",
+      "C<sub>5</sub>H<sub>8</sub>"
     ],
     "correctIndex": 0,
-    "explanation": "São seis carbonos (hex-) e uma ligação tripla (-ino) entre os carbonos 2 e 3, contando da extremidade mais próxima.",
+    "explanation": "O composto tem 6 carbonos e 3 + 2 + 2 + 3 = 10 hidrogénios. Confirma a fórmula geral dos alcinos, C<sub>n</sub>H<sub>2n–2</sub>, com n = 6.",
     "distractorAnalysis": [
-      "Está incorreta: a numeração começa na extremidade mais próxima da ligação tripla, que fica no carbono 2.",
-      "Está incorreta: a terminação -eno indica uma ligação dupla, e o sinal ≡ representa uma tripla.",
-      "Está incorreta: a cadeia tem seis carbonos, e o prefixo pent- indica cinco."
+      "Está incorreta: C<sub>6</sub>H<sub>12</sub> segue a fórmula dos alcenos, com uma ligação dupla.",
+      "Está incorreta: C<sub>6</sub>H<sub>14</sub> segue a fórmula dos alcanos, só com ligações simples.",
+      "Está incorreta: esta fórmula tem cinco carbonos, e a cadeia tem seis."
     ],
-    "nursingApplication": "Saber ler um nome químico passo a passo ajuda a distinguir substâncias com nomes parecidos e a evitar trocas."
+    "nursingApplication": "A terbinafina, usada no tratamento de micoses das unhas, tem na sua molécula uma ligação tripla C≡C, como este composto."
   },
   {
     "id": 11110,
     "topicId": 11,
-    "question": "Escolhendo a cadeia mais longa e numerando-a a partir da extremidade mais próxima do ramo metilo (–CH<sub>3</sub>), qual é o nome do composto CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–CH<sub>3</sub>?",
+    "question": "O que têm em comum o hexano e o composto CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–CH<sub>3</sub>?",
     "options": [
-      "4-metilpentano",
-      "Hexano",
-      "2-metilpentano",
-      "2-metilbutano"
+      "O mesmo nome",
+      "A mesma cadeia linear",
+      "A mesma fórmula molecular",
+      "A mesma ligação dupla"
     ],
     "correctIndex": 2,
-    "explanation": "A cadeia mais longa tem cinco carbonos (pentano) e um ramo metilo (CH<sub>3</sub>) no carbono 2, contado da extremidade mais próxima.",
+    "explanation": "Os dois têm 6 carbonos e 14 hidrogénios: C<sub>6</sub>H<sub>14</sub>. A diferença está na cadeia: linear no hexano e ramificada no outro composto.",
     "distractorAnalysis": [
-      "Está incorreta: a numeração faz-se a partir da extremidade mais próxima do ramo, que fica no carbono 2.",
-      "Está incorreta: o composto tem seis carbonos, mas não estão todos na mesma cadeia linear: há um ramo.",
-      "Está incorreta: a cadeia mais longa tem cinco carbonos, e não quatro."
+      "Está incorreta: a cadeia é diferente, por isso os nomes também são diferentes.",
+      "Está incorreta: o segundo composto tem um grupo –CH<sub>3</sub> ligado à cadeia, por isso é ramificado.",
+      "Está incorreta: são os dois alcanos, só com ligações simples."
     ],
-    "nursingApplication": "O grupo metilo aparece no nome de muitos fármacos, como a metilprednisolona, um corticoide."
+    "nursingApplication": "Dois compostos com a mesma fórmula molecular podem ser substâncias diferentes, por isso o nome completo do fármaco deve ser confirmado."
   },
   {
     "id": 11111,
@@ -2249,21 +2249,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11116,
     "topicId": 11,
-    "question": "Porque se usa a vaselina para proteger a pele íntegra da humidade?",
+    "question": "Qual é o nome do composto CH<sub>3</sub>–C≡CH?",
     "options": [
-      "É apolar e repele a água, formando uma barreira.",
-      "É polar e atrai a água, hidratando por absorção.",
-      "É apolar e dissolve a água, retirando-a da pele.",
-      "É polar e reage com a água, formando um sabão."
+      "Propino",
+      "Propeno",
+      "Propano",
+      "Etino"
     ],
     "correctIndex": 0,
-    "explanation": "Os hidrocarbonetos da vaselina não se misturam com a água. Sobre a pele criam uma película que limita o contacto com a humidade.",
+    "explanation": "A cadeia tem três carbonos (prop-) e uma ligação tripla (terminação -ino). O composto é o propino.",
     "distractorAnalysis": [
-      "Está incorreta: a vaselina é uma mistura de hidrocarbonetos, logo apolar; não atrai a água.",
-      "Está incorreta: sendo apolar, não dissolve a água.",
-      "Está incorreta: a vaselina é apolar e pouco reativa; não forma sabão com a água."
+      "Está incorreta: a terminação -eno indica uma ligação dupla, e aqui a ligação é tripla.",
+      "Está incorreta: a terminação -ano indica apenas ligações simples.",
+      "Está incorreta: o prefixo et- indica dois carbonos, e este composto tem três."
     ],
-    "nursingApplication": "Nos utentes com incontinência, os produtos barreira ajudam a proteger a pele, associados à higiene e à mudança atempada da fralda."
+    "nursingApplication": "Ler o prefixo e a terminação de um nome químico ajuda a interpretar a ficha de segurança de um produto usado no serviço."
   },
   {
     "id": 11117,
@@ -2553,40 +2553,40 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11132,
     "topicId": 11,
-    "question": "O que acontece à fluidez de uma gordura quando aumenta o número de ácidos gordos insaturados?",
+    "question": "Como varia a fluidez de uma gordura quando aumenta a proporção de ácidos gordos insaturados?",
     "options": [
-      "Diminui, porque as cadeias ficam mais direitas.",
-      "Diminui, porque há mais hidrogénios por cadeia.",
-      "Aumenta, porque as cadeias se empacotam pior.",
-      "Não se altera, porque só depende do glicerol."
+      "Diminui, porque têm ligações duplas.",
+      "Mantém-se, porque são todos apolares.",
+      "Aumenta, porque têm ligações duplas.",
+      "Diminui, porque têm mais hidrogénio."
     ],
     "correctIndex": 2,
-    "explanation": "As ligações duplas criam dobras, as cadeias ficam mais afastadas e a gordura é mais fluida. Por isso os óleos ricos em insaturados são líquidos à temperatura ambiente.",
+    "explanation": "Os ácidos gordos insaturados têm ligações duplas C=C e são mais fluidos do que os saturados. Quanto maior a sua proporção, mais fluida é a gordura.",
     "distractorAnalysis": [
-      "Está incorreta: as ligações duplas habituais (cis) criam dobras na cadeia, e não a tornam mais direita.",
-      "Está incorreta: os insaturados têm menos hidrogénios, e a fluidez aumenta.",
-      "Está incorreta: o glicerol é igual nos triglicéridos; a diferença está nas cadeias."
+      "Está incorreta: as ligações duplas tornam os ácidos gordos mais fluidos, e não menos.",
+      "Está incorreta: são apolares, mas a fluidez depende também das ligações duplas.",
+      "Está incorreta: os insaturados têm menos hidrogénio do que os saturados e são mais fluidos."
     ],
-    "nursingApplication": "As membranas das células também dependem da fluidez dada pelos ácidos gordos insaturados, que a alimentação fornece."
+    "nursingApplication": "No ensino alimentar, pode explicar-se que o azeite, rico em ácidos gordos insaturados, é líquido à temperatura ambiente."
   },
   {
     "id": 11133,
     "topicId": 11,
-    "question": "À temperatura ambiente, o azeite é líquido e a manteiga é sólida. Que diferença química explica este facto?",
+    "question": "Qual destes compostos tem um anel aromático?",
     "options": [
-      "O azeite tem mais ácidos gordos insaturados.",
-      "O azeite tem mais água, que o torna líquido.",
-      "A manteiga tem mais ligações duplas.",
-      "A manteiga não tem carbono na sua estrutura."
+      "C<sub>6</sub>H<sub>5</sub>–CH<sub>3</sub>",
+      "CH<sub>3</sub>–(CH<sub>2</sub>)<sub>4</sub>–CH<sub>3</sub>",
+      "CH<sub>2</sub>=CH–CH<sub>2</sub>–CH<sub>3</sub>",
+      "Ciclo-hexano (C<sub>6</sub>H<sub>12</sub>)"
     ],
     "correctIndex": 0,
-    "explanation": "O azeite é rico em ácido oleico, com uma ligação dupla que dobra a cadeia. As cadeias saturadas da manteiga são direitas, juntam-se melhor e formam um sólido.",
+    "explanation": "O grupo C<sub>6</sub>H<sub>5</sub>– (fenilo) é um anel de benzeno ligado a outra parte da molécula. Por isso, o composto é aromático.",
     "distractorAnalysis": [
-      "Está incorreta: o azeite quase não tem água; a manteiga é que contém alguma.",
-      "Está incorreta: a manteiga é mais rica em ácidos gordos saturados, sem ligações duplas.",
-      "Está incorreta: ambos são formados por lípidos, com muitos átomos de carbono."
+      "Está incorreta: é o hexano, um alcano de cadeia aberta.",
+      "Está incorreta: tem uma ligação dupla, mas a cadeia é aberta: é um alceno.",
+      "Está incorreta: tem um anel, mas só com ligações simples: é um cicloalcano."
     ],
-    "nursingApplication": "Ao explicar a diferença entre gorduras, o exemplo do azeite e da manteiga é fácil de compreender pelo utente."
+    "nursingApplication": "O anel aromático também existe em aminoácidos da alimentação, como a fenilalanina e a tirosina."
   },
   {
     "id": 11134,
@@ -2629,19 +2629,19 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11136,
     "topicId": 11,
-    "question": "As hormonas esteroides, como o cortisol, têm anéis fundidos. Com que molécula partilham esta estrutura?",
+    "question": "O que distingue a estrutura do colesterol da estrutura do benzeno?",
     "options": [
-      "Com a glicose",
-      "Com a insulina",
-      "Com o benzeno",
-      "Com o colesterol"
+      "O colesterol tem um só anel; o benzeno tem vários anéis.",
+      "O colesterol tem cadeia aberta; o benzeno tem um anel.",
+      "O colesterol não tem carbono; o benzeno tem seis átomos.",
+      "O colesterol tem anéis fundidos; o benzeno tem um só anel."
     ],
     "correctIndex": 3,
-    "explanation": "O organismo usa o colesterol para produzir hormonas esteroides, que conservam os anéis fundidos. O colesterol não é, portanto, só um fator de risco.",
+    "explanation": "O benzeno é um único anel de seis carbonos. O colesterol tem vários anéis fundidos, isto é, unidos por lados comuns, tal como as hormonas esteroides.",
     "distractorAnalysis": [
-      "Está incorreta: a glicose é um glícido e não tem os anéis fundidos dos esteroides.",
-      "Está incorreta: a insulina é uma proteína, formada por aminoácidos, sem os anéis fundidos dos esteroides.",
-      "Está incorreta: o benzeno tem um só anel, e não vários anéis fundidos."
+      "Está incorreta: é o contrário: o benzeno tem um só anel e o colesterol tem vários.",
+      "Está incorreta: o colesterol também tem anéis; não é uma molécula de cadeia aberta.",
+      "Está incorreta: o colesterol é um composto orgânico, e o seu esqueleto é de carbono."
     ],
     "nursingApplication": "Explicar ao utente que o colesterol também é necessário ajuda a compreender que o objetivo é controlar o seu valor, e não eliminá-lo."
   },
@@ -2825,21 +2825,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11146,
     "topicId": 11,
-    "question": "Porque é o etanol miscível com a água, ao contrário do etano?",
+    "question": "O etanol mistura-se com a água e o etano não. Que parte da molécula do etanol explica esta diferença?",
     "options": [
-      "O etanol tem mais carbonos, o que favorece a mistura.",
-      "O etanol tem um grupo –OH, que interage com a água.",
-      "O etanol não tem carbono, o que favorece a mistura.",
-      "O etanol tem uma ligação dupla, que atrai a água."
+      "A cadeia de carbonos",
+      "O grupo –OH",
+      "As ligações C–H",
+      "A ligação C–C"
     ],
     "correctIndex": 1,
-    "explanation": "O grupo –OH é polar e forma ligações de hidrogénio com a água. O etano só tem C e H, é apolar e não se dissolve bem.",
+    "explanation": "O etano e o etanol têm os dois uma cadeia de dois carbonos. A diferença é o grupo –OH do etanol, que é polar e interage com a água.",
     "distractorAnalysis": [
-      "Está incorreta: ambos têm dois carbonos; e mais carbonos tornariam a molécula menos solúvel.",
-      "Está incorreta: o etanol tem dois carbonos; é o grupo –OH que faz a diferença.",
-      "Está incorreta: o etanol só tem ligações simples."
+      "Está incorreta: o etano também tem dois carbonos e não se mistura com a água.",
+      "Está incorreta: as ligações C–H existem nos dois compostos e são apolares.",
+      "Está incorreta: a ligação C–C existe nos dois compostos e não atrai a água."
     ],
-    "nursingApplication": "Por se misturar com a água, o etanol ingerido distribui-se rapidamente pelos líquidos do corpo."
+    "nursingApplication": "Por se misturar com a água, o etanol pode ser usado em soluções a 70 % para desinfetar as mãos."
   },
   {
     "id": 11147,
@@ -2960,15 +2960,15 @@ const BQ_TOPIC_1_QUESTIONS = [
     "topicId": 11,
     "question": "Qual é o nome do composto CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH?",
     "options": [
-      "Propan-2-ol",
+      "Propanona",
       "Propanal",
       "Etanol",
       "Propan-1-ol"
     ],
     "correctIndex": 3,
-    "explanation": "A cadeia tem três carbonos (propan-) e um –OH (terminação -ol). O –OH está ligado ao carbono da ponta, que recebe o número 1.",
+    "explanation": "A cadeia tem três carbonos (propan-) e um –OH (terminação -ol). O –OH está no carbono da ponta, que recebe o número 1.",
     "distractorAnalysis": [
-      "Está incorreta: no propan-2-ol o –OH está no carbono do meio, e não na ponta da cadeia.",
+      "Está incorreta: a terminação -ona é das cetonas, que têm o grupo C=O entre dois carbonos.",
       "Está incorreta: a terminação -al é dos aldeídos, que têm o grupo –CHO.",
       "Está incorreta: o etanol tem dois carbonos, e este composto tem três."
     ],
@@ -3072,21 +3072,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11159,
     "topicId": 11,
-    "question": "O que distingue o propan-1-ol do propan-2-ol?",
+    "question": "O paracetamol tem um –OH ligado diretamente ao anel aromático. A que família pertence este grupo?",
     "options": [
-      "O número de carbonos da cadeia.",
-      "A posição do grupo –OH na cadeia.",
-      "O número de grupos –OH na molécula.",
-      "A família a que cada um pertence."
+      "Álcoois",
+      "Fenóis",
+      "Éteres",
+      "Ácidos carboxílicos"
     ],
     "correctIndex": 1,
-    "explanation": "O número antes de «-ol» indica o carbono a que o –OH está ligado: na ponta da cadeia no propan-1-ol e no carbono do meio no propan-2-ol.",
+    "explanation": "Quando o –OH está ligado diretamente ao anel aromático, o composto é um fenol. O paracetamol, analgésico e antipirético, é um exemplo.",
     "distractorAnalysis": [
-      "Está incorreta: o prefixo «propan-» indica três carbonos nos dois casos.",
-      "Está incorreta: ambos têm um só –OH; os números 1 e 2 indicam a sua posição.",
-      "Está incorreta: ambos terminam em -ol, logo são álcoois."
+      "Está incorreta: nos álcoois, o –OH está ligado a um carbono que não pertence ao anel aromático.",
+      "Está incorreta: nos éteres, o oxigénio liga dois grupos de carbonos (R–O–R').",
+      "Está incorreta: os ácidos carboxílicos têm o grupo –COOH, com C=O e –OH no mesmo carbono."
     ],
-    "nursingApplication": "O propan-2-ol, também chamado álcool isopropílico, é usado em toalhetes e soluções antisséticas para a pele."
+    "nursingApplication": "O paracetamol é usado para aliviar a dor e baixar a febre, e é preciso respeitar a dose máxima diária."
   },
   {
     "id": 11160,
@@ -3344,19 +3344,19 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11173,
     "topicId": 11,
-    "question": "Em que situação aumenta a produção de corpos cetónicos pelo fígado?",
+    "question": "Num utente com cetoacidose diabética, que órgão produz os corpos cetónicos?",
     "options": [
-      "Quando há excesso de insulina no sangue.",
-      "Quando há falta de insulina.",
-      "Logo após uma refeição rica em açúcar.",
-      "Quando há excesso de água no organismo."
+      "O pâncreas",
+      "O fígado",
+      "O rim",
+      "O pulmão"
     ],
     "correctIndex": 1,
-    "explanation": "No jejum prolongado ou na falta de insulina, o organismo usa mais ácidos gordos. O fígado transforma parte deles em corpos cetónicos, que servem de energia.",
+    "explanation": "Na cetoacidose diabética, o fígado produz corpos cetónicos em excesso. Um deles, a acetona, sente-se no hálito.",
     "distractorAnalysis": [
-      "Está incorreta: a insulina trava a produção de corpos cetónicos.",
-      "Está incorreta: nessa altura há glicose e insulina, e a produção de corpos cetónicos é baixa.",
-      "Está incorreta: a quantidade de água não é o estímulo para a sua produção."
+      "Está incorreta: o pâncreas produz a insulina, e não os corpos cetónicos.",
+      "Está incorreta: o rim pode eliminar corpos cetónicos na urina, mas não é a sua principal origem.",
+      "Está incorreta: a acetona sai no ar expirado, mas não é produzida no pulmão."
     ],
     "nursingApplication": "Num utente com diabetes tipo 1, hiperglicemia, náuseas e dor abdominal, deve avaliar-se a presença de corpos cetónicos."
   },
@@ -3572,21 +3572,21 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11185,
     "topicId": 11,
-    "question": "Com pouco oxigénio, as células degradam a glicose até ácido láctico. Em que situação se espera que ele se acumule?",
+    "question": "Porque é que a acumulação de ácido láctico acidifica o sangue?",
     "options": [
-      "Quando há excesso de oxigénio nos tecidos.",
-      "No choque, em que chega pouco sangue aos tecidos.",
-      "Quando se bebe leite em excesso.",
-      "Quando a glicemia desce muito."
+      "O grupo –OH liberta iões OH<sup>−</sup>.",
+      "O grupo –COOH liberta H<sup>+</sup>.",
+      "O grupo –CH<sub>3</sub> capta H<sup>+</sup>.",
+      "O grupo C=O liberta CO<sub>2</sub>."
     ],
     "correctIndex": 1,
-    "explanation": "Com pouco oxigénio, as células obtêm energia da glicose formando ácido láctico. Em grande quantidade, acidifica o sangue: acidose láctica.",
+    "explanation": "O ácido láctico é um ácido carboxílico. O grupo –COOH liberta H<sup>+</sup>, e o excesso de H<sup>+</sup> acidifica o sangue: é a acidose láctica.",
     "distractorAnalysis": [
-      "Está incorreta: com oxigénio suficiente, as células degradam a glicose por completo e formam menos ácido láctico.",
-      "Está incorreta: o leite contém lactose, um açúcar, que não causa acidose láctica.",
-      "Está incorreta: a hipoglicemia reduz a glicose disponível, que é a origem do ácido láctico."
+      "Está incorreta: a libertação de OH<sup>−</sup> tornaria o meio básico, e o –OH dos álcoois não o faz.",
+      "Está incorreta: o –CH<sub>3</sub> é apolar e não capta H<sup>+</sup>; além disso, captar H<sup>+</sup> não acidificaria o sangue.",
+      "Está incorreta: a acidez vem do H<sup>+</sup> libertado pelo –COOH, e não da perda de CO<sub>2</sub>."
     ],
-    "nursingApplication": "No choque, o lactato do sangue elevado é um sinal de que os tecidos não recebem oxigénio suficiente."
+    "nursingApplication": "Num utente em choque, o valor de lactato no sangue ajuda a avaliar a gravidade e a resposta ao tratamento."
   },
   {
     "id": 11186,
@@ -3844,7 +3844,7 @@ const BQ_TOPIC_1_QUESTIONS = [
   {
     "id": 11199,
     "topicId": 11,
-    "question": "A fórmula CH<sub>3</sub>–(CH<sub>2</sub>)14–COOH representa um ácido gordo com 16 carbonos. Como se classifica?",
+    "question": "A fórmula CH<sub>3</sub>–(CH<sub>2</sub>)<sub>14</sub>–COOH representa um ácido gordo com 16 carbonos. Como se classifica?",
     "options": [
       "Insaturado, porque o grupo –COOH tem uma ligação dupla.",
       "Insaturado, porque a cadeia tem mais de dez carbonos.",

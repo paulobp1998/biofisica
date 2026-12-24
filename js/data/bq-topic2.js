@@ -162,78 +162,78 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12009,
     "topicId": 12,
-    "question": "Porque é que os dois carbonos de uma ligação C=C não rodam livremente um em relação ao outro?",
+    "question": "Porque é que o but-2-eno tem formas cis e trans e o butano não?",
     "options": [
-      "A rotação quebraria uma das duas ligações entre eles.",
-      "A ligação dupla é mais comprida do que a ligação simples.",
-      "Os hidrogénios de cada lado repelem-se e bloqueiam-na.",
-      "Os carbonos da ligação dupla têm uma carga elétrica oposta."
+      "A ligação dupla do but-2-eno não roda.",
+      "O but-2-eno tem mais átomos de carbono.",
+      "O but-2-eno tem um carbono quiral.",
+      "O butano tem uma cadeia ramificada."
     ],
     "correctIndex": 0,
-    "explanation": "A segunda ligação exige que as orbitais p dos dois carbonos fiquem paralelas. Rodar desfaria essa sobreposição, o que custa muita energia. Por isso, a ligação dupla é rígida.",
+    "explanation": "À volta de uma ligação simples, os átomos rodam livremente. A ligação dupla não roda, por isso os grupos ficam fixos do mesmo lado (cis) ou em lados opostos (trans).",
     "distractorAnalysis": [
-      "Está incorreta: é o contrário: a ligação dupla é mais curta e mais forte do que a simples.",
-      "Está incorreta: essa repulsão é pequena e também existe nas ligações simples, que rodam.",
-      "Está incorreta: são átomos do mesmo elemento e não têm cargas opostas."
+      "Está incorreta: os dois compostos têm quatro carbonos.",
+      "Está incorreta: um carbono quiral tem de ser sp³ e ter quatro grupos diferentes, o que não acontece no but-2-eno.",
+      "Está incorreta: o butano tem cadeia linear; além disso, a ramificação não explica as formas cis e trans."
     ],
-    "nursingApplication": "Esta rigidez mantém a dobra dos ácidos gordos cis, que ajuda a manter fluida a membrana das células."
+    "nursingApplication": "Nos rótulos alimentares, a expressão «gorduras trans» refere-se à posição dos grupos à volta da ligação dupla."
   },
   {
     "id": 12010,
     "topicId": 12,
-    "question": "O silício também forma quatro ligações. Porque é que as cadeias longas dos seres vivos são de carbono, e não de silício?",
+    "question": "Qual é a ordem crescente dos ângulos de ligação à volta do carbono no etano, no eteno e no etino?",
     "options": [
-      "O silício só forma ligações iónicas com outros átomos.",
-      "O silício quase não existe na crosta terrestre.",
-      "O carbono tem mais eletrões de valência do que o silício.",
-      "A ligação C–C é bastante mais forte do que a Si–Si."
+      "Etino, eteno, etano",
+      "Eteno, etano, etino",
+      "Etano, etino, eteno",
+      "Etano, eteno, etino"
     ],
     "correctIndex": 3,
-    "explanation": "A ligação C–C (cerca de 350 kJ/mol) é forte e dá cadeias longas e estáveis. A ligação Si–Si é mais fraca, e o silício tende a ligar-se ao oxigénio, formando sólidos como a areia.",
+    "explanation": "No etano, o carbono é sp³ (109,5°). No eteno é sp² (120°) e no etino é sp (180°).",
     "distractorAnalysis": [
-      "Está incorreta: o silício forma ligações covalentes, como na sílica (SiO<sub>2</sub>).",
-      "Está incorreta: é o segundo elemento mais abundante da crosta, a seguir ao oxigénio.",
-      "Está incorreta: os dois têm quatro eletrões de valência; pertencem ao mesmo grupo da Tabela Periódica."
+      "Está incorreta: é a ordem decrescente: o etino tem o ângulo maior, de 180°.",
+      "Está incorreta: o etano tem o ângulo menor (109,5°), e não o eteno (120°).",
+      "Está incorreta: o ângulo do etino (180°) é maior do que o do eteno (120°)."
     ],
-    "nursingApplication": "Os silicones usados em sondas e cateteres têm um esqueleto de silício e oxigénio alternados (Si–O–Si), e não cadeias de Si–Si."
+    "nursingApplication": "A forma tridimensional de um fármaco depende destes ângulos e determina se ele encaixa no recetor."
   },
   {
     "id": 12011,
     "topicId": 12,
-    "question": "Porque é que a ligação peptídica (–CO–NH–) é plana e rígida?",
+    "question": "No ácido acético (CH<sub>3</sub>–COOH), qual é a geometria à volta do carbono do grupo –COOH?",
     "options": [
-      "O azoto forma uma ponte de hidrogénio com o oxigénio.",
-      "A ligação C–N tem carácter parcial de ligação dupla.",
-      "O carbono e o azoto têm ambos hibridação sp<sup>3</sup>.",
-      "O carbono e o azoto formam entre si uma ligação tripla."
+      "Tetraédrica, porque é sp³",
+      "Trigonal plana, porque é sp²",
+      "Linear, porque é sp",
+      "Tetraédrica, porque é sp²"
     ],
     "correctIndex": 1,
-    "explanation": "Os eletrões do azoto partilham-se com o grupo C=O. A ligação C–N fica entre simples e dupla e quase não roda, o que mantém os átomos do grupo no mesmo plano.",
+    "explanation": "O carbono do –COOH tem uma ligação dupla (C=O) e duas ligações simples. É sp², com geometria trigonal plana e ângulos de cerca de 120°.",
     "distractorAnalysis": [
-      "Está incorreta: na ligação peptídica, o C e o N estão ligados de forma covalente; a rigidez não vem de pontes de hidrogénio.",
-      "Está incorreta: com hibridação sp<sup>3</sup> haveria rotação e a ligação não seria plana.",
-      "Está incorreta: escreve-se como ligação simples e tem apenas carácter parcial de dupla."
+      "Está incorreta: um carbono sp³ tem quatro ligações simples, como o do grupo –CH<sub>3</sub>.",
+      "Está incorreta: um carbono sp tem uma ligação tripla ou duas duplas.",
+      "Está incorreta: a hibridação está certa, mas um carbono sp² é trigonal plano."
     ],
-    "nursingApplication": "Esta rigidez limita as formas que uma proteína pode tomar; a forma correta é essencial para a função da insulina ou da hemoglobina."
+    "nursingApplication": "O grupo –COOH existe em muitos fármacos, como a aspirina, e a sua forma influencia a ligação ao local de ação."
   },
   {
     "id": 12012,
     "topicId": 12,
-    "question": "Num incêndio em espaço fechado, uma vítima inala fumo com cianeto (C≡N<sup>−</sup>), libertado por plásticos em combustão. Qual é o principal efeito do cianeto nas células?",
+    "question": "Porque é que só um carbono sp³ pode ser um centro quiral?",
     "options": [
-      "Destrói a membrana dos glóbulos vermelhos.",
-      "Impede a entrada do ar nos alvéolos.",
-      "Bloqueia o uso do oxigénio nas mitocôndrias.",
-      "Retira as moléculas de água do interior das células."
+      "Só ele forma ligações duplas.",
+      "Só ele tem uma forma plana.",
+      "Só ele se liga a quatro grupos.",
+      "Só ele se liga ao oxigénio."
     ],
     "correctIndex": 2,
-    "explanation": "O cianeto liga-se ao citocromo c oxidase, a última enzima da cadeia respiratória mitocondrial. A célula tem oxigénio, mas não consegue usá-lo para produzir ATP.",
+    "explanation": "Um centro quiral precisa de quatro grupos diferentes. Só o carbono sp³, com quatro ligações simples, se liga a quatro grupos.",
     "distractorAnalysis": [
-      "Está incorreta: o cianeto não causa hemólise; atua dentro das células, na cadeia respiratória.",
-      "Está incorreta: o fumo pode irritar as vias aéreas, mas a ação tóxica do cianeto é na célula.",
-      "Está incorreta: esse seria o efeito de uma solução hipertónica, por osmose."
+      "Está incorreta: o carbono sp³ tem apenas ligações simples; as duplas são próprias do sp².",
+      "Está incorreta: a forma plana é do carbono sp²; o sp³ é tetraédrico.",
+      "Está incorreta: o carbono sp² também se liga ao oxigénio, por exemplo no grupo C=O."
     ],
-    "nursingApplication": "Numa vítima de incêndio com alteração da consciência e lactato muito elevado, a equipa considera a intoxicação por cianeto, além da causada por monóxido de carbono."
+    "nursingApplication": "Muitos fármacos têm carbonos quirais, e a forma do carbono sp³ ajuda a explicar porque é que só um dos enantiómeros encaixa bem no recetor."
   },
   {
     "id": 12013,
@@ -325,7 +325,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "explanation": "O ácido carboxílico está no topo da ordem de prioridade. Dá o sufixo «-oico», e o –OH passa a prefixo (hidroxi). O nome é ácido 2-hidroxipropanoico, conhecido como ácido láctico.",
     "distractorAnalysis": [
       "Está incorreta: a escolha do grupo principal depende da prioridade do grupo, e não da sua posição.",
-      "Está incorreta: na ordem de prioridade, o álcool vem depois do ácido, do éster, da amida, do aldeído e da cetona.",
+      "Está incorreta: havendo –COOH, o nome é «ácido …-oico» e o –OH passa a prefixo (hidroxi).",
       "Está incorreta: só o grupo principal dá o sufixo; os outros passam a prefixos."
     ],
     "nursingApplication": "O lactato, a base conjugada deste ácido, mede-se no sangue para avaliar se os tecidos estão a receber oxigénio suficiente, por exemplo na sépsis."
@@ -371,7 +371,7 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12020,
     "topicId": 12,
-    "question": "A alanina, CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH, é um aminoácido. Qual é o seu nome sistemático?",
+    "question": "Como substituinte, o grupo –NH<sub>2</sub> chama-se «amino». Qual é o nome sistemático da alanina, CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH?",
     "options": [
       "Ácido 2-aminopropanoico",
       "Ácido 3-aminopropanoico",
@@ -447,59 +447,59 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12024,
     "topicId": 12,
-    "question": "O paracetamol é HO–C<sub>6</sub>H<sub>4</sub>–NH–CO–CH<sub>3</sub>. Que grupos funcionais tem?",
+    "question": "Que grupos funcionais tem o gliceraldeído, HOCH<sub>2</sub>–CH(OH)–CHO?",
     "options": [
-      "Um álcool e uma amina",
-      "Um fenol e uma cetona",
-      "Um ácido carboxílico e uma amina",
-      "Um fenol e uma amida"
+      "Três hidroxilos",
+      "Dois hidroxilos e uma cetona",
+      "Um hidroxilo e um ácido carboxílico",
+      "Dois hidroxilos e um aldeído"
     ],
     "correctIndex": 3,
-    "explanation": "O –OH ligado ao anel aromático é um fenol. O conjunto –NH–CO– é uma amida, o mesmo tipo de grupo que existe na ligação peptídica.",
+    "explanation": "O gliceraldeído tem dois grupos –OH (hidroxilo) e um grupo –CHO (aldeído) na extremidade da cadeia.",
     "distractorAnalysis": [
-      "Está incorreta: o –OH está ligado diretamente ao anel aromático (fenol), e o N está ligado a um C=O (amida).",
-      "Está incorreta: na cetona, o C=O está entre dois carbonos; aqui está ligado a um N, o que forma uma amida.",
-      "Está incorreta: não há nenhum grupo –COOH na molécula."
+      "Está incorreta: há dois grupos –OH; o terceiro oxigénio pertence ao grupo –CHO.",
+      "Está incorreta: o C=O está na extremidade da cadeia, por isso é um aldeído e não uma cetona.",
+      "Está incorreta: há dois hidroxilos, e o grupo –CHO não é um ácido carboxílico (–COOH)."
     ],
-    "nursingApplication": "Em doses excessivas, parte do paracetamol é transformada no fígado num composto tóxico. Por isso, é importante confirmar a dose diária total."
+    "nursingApplication": "A glicose, medida na glicemia capilar, também tem vários hidroxilos e um grupo aldeído na forma aberta."
   },
   {
     "id": 12025,
     "topicId": 12,
-    "question": "No nome N,N-dimetiletanamina, o que indicam as letras N?",
+    "question": "Um composto tem os substituintes cloro, etil e metil. Por que ordem se escrevem no nome?",
     "options": [
-      "Os dois metilos estão ligados ao carbono 1.",
-      "Os dois metilos estão ligados ao azoto.",
-      "A molécula tem dois átomos de azoto.",
-      "A posição dos metilos não é conhecida."
+      "Do maior para o menor",
+      "Por ordem alfabética",
+      "Por ordem de posição na cadeia",
+      "Do mais leve para o mais pesado"
     ],
     "correctIndex": 1,
-    "explanation": "O N funciona como localizador, tal como um número. «N,N-dimetil» quer dizer que os dois grupos –CH<sub>3</sub> estão ligados ao azoto, e não à cadeia de carbonos.",
+    "explanation": "Os substituintes escrevem-se por ordem alfabética: cloro, etil, metil. Cada um leva o número do carbono a que está ligado.",
     "distractorAnalysis": [
-      "Está incorreta: se estivessem num carbono, o nome teria números, e não a letra N.",
-      "Está incorreta: há apenas um azoto; a letra repete-se porque há dois substituintes ligados a ele.",
-      "Está incorreta: a posição é conhecida: a letra N indica precisamente o átomo de azoto."
+      "Está incorreta: o tamanho do substituinte não define a ordem no nome.",
+      "Está incorreta: o número indica a posição, mas não define a ordem de escrita.",
+      "Está incorreta: a massa do substituinte não é usada para ordenar o nome."
     ],
-    "nursingApplication": "Alguns anestésicos locais, como a lidocaína, têm um azoto com dois grupos etilo (N,N-dietil), importante para a passagem pela membrana do nervo."
+    "nursingApplication": "Os nomes químicos seguem regras fixas, o que permite identificar a mesma substância em qualquer país."
   },
   {
     "id": 12026,
     "topicId": 12,
-    "question": "O acetoacetato é um corpo cetónico. O ácido correspondente é CH<sub>3</sub>–CO–CH<sub>2</sub>–COOH. Qual é o seu nome?",
+    "question": "No composto 1-cloro-2-metilbenzeno, onde estão os dois substituintes?",
     "options": [
-      "Ácido 2-oxobutanoico",
-      "Ácido 3-hidroxibutanoico",
-      "1-carboxipropan-2-ona",
-      "Ácido 3-oxobutanoico"
+      "No mesmo carbono do anel",
+      "Em carbonos opostos do anel",
+      "Fora do anel, na mesma cadeia",
+      "Em dois carbonos vizinhos do anel"
     ],
     "correctIndex": 3,
-    "explanation": "O grupo principal é o –COOH. A cetona passa a prefixo (oxo) e está no carbono 3. A cadeia tem quatro carbonos: ácido 3-oxobutanoico.",
+    "explanation": "Os números 1 e 2 indicam dois carbonos seguidos do anel: num está o cloro e no outro o grupo metil.",
     "distractorAnalysis": [
-      "Está incorreta: o carbono 1 é o do –COOH, o 2 é o CH<sub>2</sub> e o C=O está no carbono 3.",
-      "Está incorreta: o carbono 3 tem um C=O (oxo), e não um –OH (hidroxi).",
-      "Está incorreta: o –COOH tem prioridade sobre a cetona e dá o sufixo do nome."
+      "Está incorreta: números diferentes indicam carbonos diferentes.",
+      "Está incorreta: carbonos opostos do anel teriam os números 1 e 4.",
+      "Está incorreta: os dois substituintes estão ligados diretamente ao anel de benzeno."
     ],
-    "nursingApplication": "As tiras de urina para corpos cetónicos detetam sobretudo o acetoacetato, e não o β-hidroxibutirato."
+    "nursingApplication": "A posição dos grupos num anel pode mudar a ação de um fármaco, por isso faz parte do seu nome químico."
   },
   {
     "id": 12027,
@@ -580,21 +580,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12031,
     "topicId": 12,
-    "question": "O nome 3-aminofenol indica que a molécula tem –OH e –NH<sub>2</sub> ligados a um anel de benzeno. Porque é que o nome termina em «fenol» e não em «amina»?",
+    "question": "No nome «ácido 2-hidroxibutanoico», o que indica «2-hidroxi»?",
     "options": [
-      "O –OH tem maior prioridade do que o –NH<sub>2</sub>.",
-      "O –NH<sub>2</sub> está mais afastado do início do anel.",
-      "O –OH é mais pesado do que o grupo –NH<sub>2</sub>.",
-      "O nome segue a ordem alfabética dos grupos."
+      "Um grupo –OH no carbono 2",
+      "Dois grupos –OH na cadeia",
+      "Um grupo –COOH no carbono 2",
+      "Uma ligação dupla no carbono 2"
     ],
     "correctIndex": 0,
-    "explanation": "Na ordem de prioridade, o –OH vem antes da amina. Por isso é o grupo principal, dá o nome de base (fenol) e fica no carbono 1. O –NH<sub>2</sub> passa ao prefixo amino.",
+    "explanation": "«Hidroxi» indica um –OH como substituinte, e o número 2 indica a sua posição. O carbono 1 é o do grupo principal, –COOH.",
     "distractorAnalysis": [
-      "Está incorreta: num anel não há um início próprio; é o grupo principal que recebe o número 1.",
-      "Está incorreta: a prioridade no nome não depende da massa do grupo.",
-      "Está incorreta: a ordem alfabética só se aplica aos prefixos, e não à escolha do sufixo."
+      "Está incorreta: o 2 indica a posição; dois grupos seriam indicados por «di-».",
+      "Está incorreta: o grupo –COOH é o principal e fica no carbono 1.",
+      "Está incorreta: a ligação dupla seria indicada por «-en-», e não por «hidroxi»."
     ],
-    "nursingApplication": "Os fenóis usam-se como antisséticos e conservantes; reconhecer o nome no rótulo ajuda a identificar alergias e irritações da pele."
+    "nursingApplication": "O ácido láctico tem uma estrutura semelhante, com um –OH no carbono ao lado do –COOH, e é medido em utentes em estado crítico."
   },
   {
     "id": 12032,
@@ -649,7 +649,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "distractorAnalysis": [
       "Está incorreta: o carbono do –CHO só tem mais uma ligação disponível; por isso só pode estar numa ponta.",
       "Está incorreta: esse carbono conta-se: o propanal tem três carbonos, incluindo o do –CHO.",
-      "Está incorreta: têm maior prioridade; e a prioridade não explica a falta do número."
+      "Está incorreta: a prioridade não explica a falta do número."
     ],
     "nursingApplication": "O glutaraldeído (pentanodial), usado na desinfeção de endoscópios, tem um –CHO em cada ponta e o nome também não leva números."
   },
@@ -789,40 +789,40 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12042,
     "topicId": 12,
-    "question": "A propanona está em equilíbrio com o prop-1-en-2-ol. Qual é a situação à temperatura ambiente?",
+    "question": "A propanona, CH<sub>3</sub>–CO–CH<sub>3</sub>, está em equilíbrio com o prop-1-en-2-ol, CH<sub>2</sub>=C(OH)–CH<sub>3</sub>. Qual das duas é a forma enol?",
     "options": [
-      "Quase todas as moléculas estão na forma enol.",
-      "Quase todas as moléculas estão na forma ceto.",
-      "As duas formas existem em partes iguais.",
-      "As duas formas não se convertem uma na outra."
+      "A propanona, porque tem um grupo C=O",
+      "O prop-1-en-2-ol, porque tem C=C e –OH",
+      "As duas, porque têm os mesmos átomos",
+      "Nenhuma, porque nenhuma tem um anel"
     ],
     "correctIndex": 1,
-    "explanation": "Nas cetonas simples, a forma ceto é muito mais estável. Na propanona, menos de uma molécula por milhão está na forma enol.",
+    "explanation": "«Enol» junta «-en-» (ligação C=C) e «-ol» (grupo –OH). O prop-1-en-2-ol tem os dois. A propanona, com o grupo C=O, é a forma ceto.",
     "distractorAnalysis": [
-      "Está incorreta: numa cetona simples, a forma ceto é muito mais estável.",
-      "Está incorreta: equilíbrio não significa quantidades iguais; aqui está muito deslocado para um dos lados.",
-      "Está incorreta: os tautómeros convertem-se um no outro; é isso que os caracteriza."
+      "Está incorreta: o grupo C=O identifica a forma ceto, e não a forma enol.",
+      "Está incorreta: têm a mesma fórmula molecular, mas só uma tem C=C e –OH.",
+      "Está incorreta: a forma enol define-se pelos grupos C=C e –OH, e não pela presença de um anel."
     ],
-    "nursingApplication": "A propanona que se sente no hálito em cetoacidose está, por isso, praticamente toda na forma ceto."
+    "nursingApplication": "A propanona, ou acetona, é um dos corpos cetónicos e sente-se no hálito de utentes com cetoacidose diabética."
   },
   {
     "id": 12043,
     "topicId": 12,
-    "question": "No último passo da glicólise, o fosfoenolpiruvato cede o seu fosfato ao ADP e forma-se enolpiruvato. Porque é que esta reação liberta tanta energia?",
+    "question": "Na glicólise, o enolpiruvato converte-se espontaneamente em piruvato. O que explica esta conversão?",
     "options": [
-      "Porque o enolpiruvato se divide em duas moléculas.",
-      "Porque o piruvato recebe o fosfato que saiu do ADP.",
-      "Porque o enolpiruvato passa a piruvato, mais estável.",
-      "Porque o piruvato fica na forma enol, mais estável."
+      "O enolpiruvato tem mais carbonos.",
+      "O piruvato não tem oxigénio.",
+      "A forma ceto é mais estável do que a enol.",
+      "A forma enol é mais estável do que a ceto."
     ],
     "correctIndex": 2,
-    "explanation": "Sem o fosfato, a molécula já pode mudar da forma enol para a forma ceto (piruvato), muito mais estável. Esta tautomeria torna a reação favorável, e a piruvato cinase produz ATP.",
+    "explanation": "O enolpiruvato (forma enol) e o piruvato (forma ceto) são tautómeros. Como a forma ceto é mais estável, a conversão ocorre espontaneamente.",
     "distractorAnalysis": [
-      "Está incorreta: o enolpiruvato tem três carbonos e o piruvato também; a molécula não se divide.",
-      "Está incorreta: é o contrário: o ADP recebe o fosfato e forma ATP.",
-      "Está incorreta: a forma estável é a ceto, e o piruvato tem um grupo C=O."
+      "Está incorreta: os tautómeros têm a mesma fórmula molecular, logo o mesmo número de carbonos.",
+      "Está incorreta: o piruvato tem oxigénio, por exemplo no grupo C=O.",
+      "Está incorreta: se a forma enol fosse a mais estável, a conversão não seria espontânea neste sentido."
     ],
-    "nursingApplication": "Os glóbulos vermelhos não têm mitocôndrias e dependem deste ATP; o défice de piruvato cinase causa anemia hemolítica."
+    "nursingApplication": "A glicólise ocorre em todas as células e permite-lhes obter energia da glicose administrada, por exemplo, num soro glicosado."
   },
   {
     "id": 12044,
@@ -846,21 +846,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12045,
     "topicId": 12,
-    "question": "Porque é que a conformação estrelada (alternada) do etano é mais estável do que a eclipsada?",
+    "question": "Olhando ao longo da ligação C–C do etano, como estão os hidrogénios na conformação eclipsada?",
     "options": [
-      "Os hidrogénios de um carbono ficam alinhados com os do outro.",
-      "A ligação entre os dois carbonos passa a ser uma ligação dupla.",
-      "Formam-se pontes de hidrogénio entre os dois grupos metilo.",
-      "Os hidrogénios de um carbono ficam mais afastados dos do outro."
+      "Nos espaços entre os do outro carbono",
+      "Todos ligados ao mesmo carbono",
+      "Todos do mesmo lado da molécula",
+      "Alinhados com os do outro carbono"
     ],
     "correctIndex": 3,
-    "explanation": "Na conformação estrelada, os eletrões das ligações C–H de um carbono ficam o mais longe possível dos do outro. A repulsão é menor e a energia também.",
+    "explanation": "Na conformação eclipsada, os hidrogénios de um carbono ficam alinhados com os do outro. Na alternada, ficam nos espaços entre eles.",
     "distractorAnalysis": [
-      "Está incorreta: esta é a conformação eclipsada, com maior repulsão.",
-      "Está incorreta: a ligação C–C continua a ser simples nas duas conformações.",
-      "Está incorreta: para haver ponte de hidrogénio, o H tem de estar ligado a O, N ou F; aqui está ligado a C."
+      "Está incorreta: essa é a conformação alternada.",
+      "Está incorreta: cada carbono do etano mantém os seus três hidrogénios; só muda a rotação.",
+      "Está incorreta: os hidrogénios distribuem-se à volta de cada carbono, e não de um só lado."
     ],
-    "nursingApplication": "Pela mesma razão, as caudas saturadas dos ácidos gordos ficam sobretudo estendidas, em ziguezague, e arrumam-se bem lado a lado."
+    "nursingApplication": "As moléculas dos fármacos também rodam à volta das ligações simples e podem adaptar a sua forma ao recetor."
   },
   {
     "id": 12046,
@@ -903,21 +903,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12048,
     "topicId": 12,
-    "question": "Que efeito tem um consumo elevado de gorduras trans no colesterol do sangue?",
+    "question": "Qual é o efeito de um consumo elevado de gorduras trans?",
     "options": [
-      "Diminui o LDL e aumenta o HDL.",
-      "Aumenta o LDL e diminui o HDL.",
-      "Aumenta o LDL e aumenta o HDL.",
-      "Diminui o LDL e diminui o HDL."
+      "Reduz o risco de aterosclerose.",
+      "Aumenta o risco de aterosclerose.",
+      "Torna as membranas mais fluidas.",
+      "Causa intolerância à lactose."
     ],
     "correctIndex": 1,
-    "explanation": "As gorduras trans sobem o colesterol LDL e baixam o HDL. As duas alterações aumentam o risco de doença cardiovascular.",
+    "explanation": "As gorduras trans, presentes em gorduras hidrogenadas, aumentam o risco de aterosclerose. Por isso, o seu consumo deve ser reduzido.",
     "distractorAnalysis": [
-      "Está incorreta: é o efeito contrário, e seria favorável ao coração.",
-      "Está incorreta: as gorduras trans baixam o HDL.",
-      "Está incorreta: as gorduras trans sobem o LDL."
+      "Está incorreta: o efeito é o contrário: as gorduras trans aumentam esse risco.",
+      "Está incorreta: são os ácidos gordos cis, com a cadeia dobrada, que fluidificam as membranas.",
+      "Está incorreta: a intolerância à lactose deve-se à falta de lactase."
     ],
-    "nursingApplication": "No ensino alimentar, pode aconselhar-se a pessoa a evitar produtos cujo rótulo indique «óleos parcialmente hidrogenados»."
+    "nursingApplication": "No ensino ao utente com doença cardiovascular, recomenda-se ler os rótulos e evitar gorduras parcialmente hidrogenadas."
   },
   {
     "id": 12049,
@@ -941,21 +941,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12050,
     "topicId": 12,
-    "question": "Na retina, a luz transforma o 11-cis-retinal em all-trans-retinal. Que consequência tem esta mudança?",
+    "question": "Em que diferem o propan-1-ol e o propan-2-ol?",
     "options": [
-      "A molécula muda de forma e ativa a rodopsina.",
-      "A molécula perde átomos e deixa de ser retinal.",
-      "A molécula passa a vitamina C e nutre a retina.",
-      "A molécula roda uma ligação simples e volta logo atrás."
+      "Na posição do grupo –OH",
+      "No número de carbonos",
+      "No tipo de grupo funcional",
+      "Na fórmula molecular"
     ],
     "correctIndex": 0,
-    "explanation": "O fotão fornece energia para mudar a ligação dupla do carbono 11 de cis para trans. A molécula fica mais reta, muda a forma da rodopsina e inicia o sinal nervoso.",
+    "explanation": "Os dois são álcoois com a fórmula C<sub>3</sub>H<sub>8</sub>O. Só muda o carbono onde está o –OH, por isso são isómeros de posição.",
     "distractorAnalysis": [
-      "Está incorreta: cis e trans são isómeros: não se perde nem se ganha nenhum átomo.",
-      "Está incorreta: o retinal deriva da vitamina A, e não da vitamina C.",
-      "Está incorreta: a mudança dá-se numa ligação dupla, e regenerar a forma cis exige enzimas."
+      "Está incorreta: os dois têm três carbonos (propan-).",
+      "Está incorreta: os dois têm o grupo –OH, por isso são ambos álcoois.",
+      "Está incorreta: os dois têm a mesma fórmula molecular, C<sub>3</sub>H<sub>8</sub>O."
     ],
-    "nursingApplication": "O retinal obtém-se da vitamina A; a sua carência pode começar por se manifestar com dificuldade em ver com pouca luz."
+    "nursingApplication": "O propan-2-ol, também chamado álcool isopropílico, é usado em soluções para desinfetar a pele e superfícies."
   },
   {
     "id": 12051,
@@ -1150,27 +1150,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12061,
     "topicId": 12,
-    "question": "A glicose, na forma aberta, tem quatro carbonos quirais. Quantos estereoisómeros são possíveis, no máximo, com essa estrutura?",
+    "question": "Que quatro grupos estão ligados ao carbono quiral da alanina, CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH?",
     "options": [
-      "8",
-      "16",
-      "4",
-      "32"
+      "–H, –H, –NH<sub>2</sub> e –COOH",
+      "–H, –CH<sub>3</sub>, –NH<sub>2</sub> e –COOH",
+      "–H, –CH<sub>3</sub>, –OH e –COOH",
+      "–CH<sub>3</sub>, –CH<sub>3</sub>, –NH<sub>2</sub> e –COOH"
     ],
     "correctIndex": 1,
-    "explanation": "Cada carbono quiral pode ter duas configurações. Com n carbonos quirais, há até 2<sup>n</sup> estereoisómeros.",
-    "solution": [
-      "Dados: n = 4 carbonos quirais",
-      "Fórmula: número máximo de estereoisómeros = 2<sup>n</sup>",
-      "Substituição: 2<sup>4</sup> = 2 × 2 × 2 × 2",
-      "Resultado: 16"
-    ],
+    "explanation": "O carbono do meio está ligado a –H, –CH<sub>3</sub>, –NH<sub>2</sub> e –COOH. Como os quatro grupos são diferentes, este carbono é quiral.",
     "distractorAnalysis": [
-      "Está incorreta: é o número de pares de enantiómeros, e não o total de estereoisómeros.",
-      "Está incorreta: é o número de carbonos quirais; cada um tem duas configurações possíveis.",
-      "Está incorreta: corresponderia a cinco carbonos quirais (2<sup>5</sup>)."
+      "Está incorreta: com dois –H o carbono não seria quiral; é o caso da glicina.",
+      "Está incorreta: com –OH em vez de –NH<sub>2</sub> seria o ácido láctico.",
+      "Está incorreta: o carbono tem um só –CH<sub>3</sub>; com dois grupos iguais não seria quiral."
     ],
-    "nursingApplication": "Dos 16 açúcares possíveis, o organismo usa sobretudo a D-glicose, a que se mede na glicemia capilar."
+    "nursingApplication": "As proteínas do corpo são formadas por aminoácidos como a alanina, que também se encontra em soluções de nutrição parentérica."
   },
   {
     "id": 12062,
@@ -1251,76 +1245,76 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12066,
     "topicId": 12,
-    "question": "Um estudante afirma: «A molécula é R, logo roda a luz para a direita (+).» O que está errado?",
+    "question": "Um colega afirma: «Esta molécula é D, logo roda a luz polarizada para a direita.» Qual é o erro?",
     "options": [
-      "R indica a rotação para a esquerda e S indica a rotação para a direita.",
-      "R ou S indica a posição dos grupos, e não o sentido da rotação.",
-      "R e S só se podem aplicar a açúcares e a aminoácidos.",
-      "As moléculas R não rodam o plano da luz polarizada."
+      "A letra D indica rotação para a esquerda.",
+      "A letra D indica a posição do –OH, e não a rotação.",
+      "A letra D só se usa em moléculas sem carbono quiral.",
+      "A letra D indica que a mistura é racémica."
     ],
     "correctIndex": 1,
-    "explanation": "R/S obtém-se por regras de prioridade aplicadas à estrutura. O sinal (+) ou (–) mede-se num polarímetro. Não há relação direta: o (R)-butan-2-ol é (–).",
+    "explanation": "As letras D e L indicam a posição do –OH na projeção de Fischer. O sentido da rotação da luz é indicado por (+) ou (–) e mede-se no polarímetro.",
     "distractorAnalysis": [
-      "Está incorreta: nem R nem S indicam a rotação da luz.",
-      "Está incorreta: aplicam-se a qualquer carbono quiral; D/L é que se usa sobretudo em açúcares e aminoácidos.",
-      "Está incorreta: uma molécula R pura, sendo quiral, roda a luz, num sentido ou no outro."
+      "Está incorreta: a letra D não indica rotação; a rotação para a esquerda é indicada por (–).",
+      "Está incorreta: as letras D e L descrevem precisamente moléculas com carbono quiral.",
+      "Está incorreta: uma mistura racémica tem os dois enantiómeros em partes iguais, e D refere-se a um só."
     ],
-    "nursingApplication": "No nome de um fármaco, «(S)» ou «es-» indica a estrutura do enantiómero, e não uma propriedade que se note no doente."
+    "nursingApplication": "Nos rótulos de soluções e suplementos aparecem termos como «D-glicose», em que a letra descreve a estrutura da molécula."
   },
   {
     "id": 12067,
     "topicId": 12,
-    "question": "Para saber se um carbono é R ou S, orienta-se o grupo de menor prioridade para longe do observador. O carbono é R quando os outros três, por ordem decrescente de prioridade, seguem:",
+    "question": "Numa projeção de Fischer, o que representam as linhas horizontais?",
     "options": [
-      "o sentido dos ponteiros do relógio.",
-      "o sentido contrário ao dos ponteiros do relógio.",
-      "a ordem alfabética dos símbolos químicos.",
-      "a direção em que a luz polarizada roda."
+      "Ligações que apontam para o observador",
+      "Ligações que se afastam do observador",
+      "Ligações duplas da cadeia",
+      "Pontes de hidrogénio"
     ],
     "correctIndex": 0,
-    "explanation": "R vem do latim «rectus» (direito) e corresponde ao sentido dos ponteiros do relógio. S vem de «sinister» (esquerdo) e corresponde ao sentido contrário.",
+    "explanation": "Na projeção de Fischer, as linhas horizontais representam ligações que apontam para o observador. A cadeia de carbonos desenha-se na vertical.",
     "distractorAnalysis": [
-      "Está incorreta: esse é o sentido da configuração S.",
-      "Está incorreta: a prioridade depende do número atómico, e não do alfabeto.",
-      "Está incorreta: a rotação da luz mede-se à parte e não entra nesta regra."
+      "Está incorreta: as ligações horizontais vêm na direção do observador, e não na direção contrária.",
+      "Está incorreta: as linhas horizontais são ligações simples aos grupos de cada carbono.",
+      "Está incorreta: são ligações covalentes, e não pontes de hidrogénio."
     ],
-    "nursingApplication": "Esta regra permite escrever sem ambiguidade a estrutura de um fármaco, como o (S)-ibuprofeno."
+    "nursingApplication": "Desenhar moléculas em duas dimensões ajuda a comparar enantiómeros de um fármaco, que podem ter efeitos diferentes."
   },
   {
     "id": 12068,
     "topicId": 12,
-    "question": "Ao aplicar as regras R/S ao carbono 2 do ácido láctico, qual dos quatro grupos tem maior prioridade?",
+    "question": "Como se desenha a cadeia de carbonos de um açúcar numa projeção de Fischer?",
     "options": [
-      "–COOH",
-      "–CH<sub>3</sub>",
-      "–OH",
-      "–H"
+      "Na horizontal, com o C=O à direita",
+      "Na horizontal, com o C=O à esquerda",
+      "Na vertical, com o C=O no topo",
+      "Na vertical, com o C=O em baixo"
     ],
     "correctIndex": 2,
-    "explanation": "Compara-se o número atómico do átomo ligado diretamente ao carbono quiral. O maior é o O do –OH. A ordem é –OH > –COOH > –CH<sub>3</sub> > –H.",
+    "explanation": "Na projeção de Fischer, a cadeia desenha-se na vertical, com o C=O no topo. Só assim se pode ver se o –OH está à direita (D) ou à esquerda (L).",
     "distractorAnalysis": [
-      "Está incorreta: o átomo ligado ao carbono quiral é C (número atómico 6), menor do que o do O (8).",
-      "Está incorreta: o átomo ligado é C, e os seus outros ligantes são só H; fica depois do –COOH.",
-      "Está incorreta: o H tem o menor número atómico (1): é o grupo de menor prioridade."
+      "Está incorreta: na horizontal ficam os grupos ligados a cada carbono, e não a cadeia.",
+      "Está incorreta: a cadeia fica na vertical, com o C=O no topo.",
+      "Está incorreta: a orientação está certa, mas o C=O fica no topo."
     ],
-    "nursingApplication": "O L-lactato, produzido pelo músculo em esforço intenso, corresponde à configuração S."
+    "nursingApplication": "Esta representação permite distinguir a D-glicose, usada pelo organismo e presente nos soros glicosados, da L-glicose."
   },
   {
     "id": 12069,
     "topicId": 12,
     "question": "Na projeção de Fischer da glicose, o que indica a letra D?",
     "options": [
-      "O –OH do carbono 5 está à direita.",
-      "O –OH do carbono 1 está à direita.",
-      "A molécula roda a luz para a direita.",
-      "Todos os grupos –OH estão à direita."
+      "O –OH do C quiral mais afastado do C=O está à direita.",
+      "O –OH do C mais próximo do C=O está à direita.",
+      "A molécula roda a luz polarizada para a direita.",
+      "Todos os grupos –OH da molécula estão à direita."
     ],
     "correctIndex": 0,
-    "explanation": "Nos açúcares, D ou L depende do carbono quiral mais afastado do –CHO. Na glicose, é o carbono 5: com o –OH à direita, o açúcar é D.",
+    "explanation": "A letra D ou L é dada pelo carbono quiral mais afastado do C=O. Se o seu –OH estiver à direita na projeção de Fischer, o açúcar é D.",
     "distractorAnalysis": [
-      "Está incorreta: o carbono 1 é o aldeído (–CHO) na forma aberta; não serve para distinguir D de L.",
-      "Está incorreta: esse efeito indica-se por (+); a D-frutose, por exemplo, roda a luz para a esquerda.",
-      "Está incorreta: na D-glicose, o –OH do carbono 3 está à esquerda."
+      "Está incorreta: conta o C quiral mais afastado do C=O, e não o mais próximo.",
+      "Está incorreta: o sentido da rotação indica-se por (+) ou (–), e não por D ou L.",
+      "Está incorreta: basta o –OH do C quiral mais afastado do C=O; na D-glicose há um –OH à esquerda."
     ],
     "nursingApplication": "As células humanas usam a D-glicose; a L-glicose tem sabor doce, mas quase não é aproveitada como fonte de energia."
   },
@@ -1346,21 +1340,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12071,
     "topicId": 12,
-    "question": "Que particularidade da parede das bactérias Gram-positivas explica que a vancomicina as ataque sem se ligar às proteínas humanas?",
+    "question": "Que efeitos têm os dois enantiómeros da talidomida?",
     "options": [
-      "A parede é feita de L-aminoácidos ligados a colesterol.",
-      "A parede tem as mesmas proteínas da pele humana.",
-      "A parede tem apenas L-glicose e nenhum aminoácido.",
-      "A parede tem a sequência D-Ala–D-Ala."
+      "O R e o S são ambos inativos.",
+      "O R é teratogénico e o S é sedativo.",
+      "O R e o S são ambos teratogénicos.",
+      "O R é sedativo e o S é teratogénico."
     ],
     "correctIndex": 3,
-    "explanation": "A vancomicina liga-se às duas D-alaninas terminais do precursor da parede e impede a sua construção. As proteínas humanas são feitas de L-aminoácidos e não têm esta sequência.",
+    "explanation": "O enantiómero R da talidomida é sedativo e o S é teratogénico, isto é, causa malformações no feto. No organismo, os dois convertem-se um no outro.",
     "distractorAnalysis": [
-      "Está incorreta: a parede das bactérias é de peptidoglicano e não tem colesterol.",
-      "Está incorreta: se fossem as mesmas, o antibiótico também se ligaria às nossas.",
-      "Está incorreta: o peptidoglicano tem açúcares e pequenos péptidos."
+      "Está incorreta: os dois enantiómeros têm efeito no organismo.",
+      "Está incorreta: os efeitos estão trocados.",
+      "Está incorreta: só o S está associado às malformações; o R é sedativo."
     ],
-    "nursingApplication": "A vancomicina intravenosa administra-se lentamente: uma perfusão rápida pode causar rubor e prurido na face, no pescoço e no tronco."
+    "nursingApplication": "A talidomida ainda é usada no mieloma múltiplo e na lepra, por isso é obrigatório excluir e prevenir a gravidez durante o tratamento."
   },
   {
     "id": 12072,
@@ -1403,15 +1397,15 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12074,
     "topicId": 12,
-    "question": "Na doença de Parkinson usa-se a levodopa (L-DOPA), e não a forma D. Qual é a razão bioquímica?",
+    "question": "Na doença de Parkinson usa-se a levodopa (forma L), e não a forma D. Porquê?",
     "options": [
-      "A forma D é um composto com outra fórmula molecular.",
+      "A forma D tem outra fórmula molecular.",
       "A forma L é a única que se dissolve na água.",
-      "As proteínas do corpo reconhecem a forma L.",
+      "As enzimas só convertem a forma L em dopamina.",
       "A forma L não tem nenhum carbono quiral."
     ],
     "correctIndex": 2,
-    "explanation": "O transportador que leva a levodopa para o cérebro e a enzima que a transforma em dopamina reconhecem L-aminoácidos. A forma D quase não é convertida.",
+    "explanation": "As enzimas distinguem os enantiómeros. A forma L é a única que convertem em dopamina, por isso é a única usada como fármaco.",
     "distractorAnalysis": [
       "Está incorreta: as formas D e L têm a mesma fórmula; são enantiómeros.",
       "Está incorreta: os enantiómeros têm a mesma solubilidade em água.",
@@ -1479,28 +1473,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12078,
     "topicId": 12,
-    "question": "Um composto tem três carbonos quirais. Qual é o número máximo de estereoisómeros?",
+    "question": "O que têm em comum os fármacos escitalopram, esomeprazol e levocetirizina?",
     "options": [
-      "6",
-      "9",
-      "3",
-      "8"
+      "São misturas racémicas.",
+      "Não têm carbonos quirais.",
+      "Têm todos o mesmo efeito.",
+      "Contêm um só enantiómero."
     ],
     "correctIndex": 3,
-    "explanation": "Cada carbono quiral pode ser R ou S. As combinações multiplicam-se: 2 × 2 × 2 = 8.",
-    "solution": [
-      "Dados: n = 3 carbonos quirais",
-      "Fórmula: número máximo de estereoisómeros = 2<sup>n</sup>",
-      "Substituição: 2<sup>3</sup> = 2 × 2 × 2",
-      "Resultado: 8",
-      "Conclusão: são, no máximo, quatro pares de enantiómeros."
-    ],
+    "explanation": "Estes três fármacos são vendidos com um só enantiómero, em vez da mistura dos dois.",
     "distractorAnalysis": [
-      "Está incorreta: resulta de multiplicar 2 × 3, em vez de calcular 2<sup>3</sup>.",
-      "Está incorreta: resulta de calcular 3<sup>2</sup>, em vez de 2<sup>3</sup>.",
-      "Está incorreta: é o número de carbonos quirais, e não o de combinações."
+      "Está incorreta: uma mistura racémica tem os dois enantiómeros em partes iguais; estes fármacos têm só um.",
+      "Está incorreta: se existe um só enantiómero no fármaco, a molécula é quiral.",
+      "Está incorreta: são fármacos com ações diferentes; têm em comum a forma como são apresentados."
     ],
-    "nursingApplication": "Produzir só um destes isómeros é difícil, o que ajuda a explicar o custo de alguns medicamentos com vários carbonos quirais."
+    "nursingApplication": "O omeprazol e o esomeprazol têm nomes parecidos mas não são o mesmo medicamento, por isso confirma-se sempre o nome completo."
   },
   {
     "id": 12079,
@@ -1570,7 +1557,7 @@ const BQ_TOPIC_2_QUESTIONS = [
       "Um N–H e o O de um C=O"
     ],
     "correctIndex": 3,
-    "explanation": "É preciso um H ligado a um átomo muito eletronegativo (O, N ou F) e outro átomo destes com um par de eletrões livre. O N–H fornece o H e o O do C=O recebe-o.",
+    "explanation": "É preciso um H ligado a um átomo muito eletronegativo (O ou N) e outro átomo destes com um par de eletrões livre. O N–H fornece o H e o O do C=O recebe-o.",
     "distractorAnalysis": [
       "Está incorreta: o H ligado a C quase não tem carga parcial, e o carbono não tem pares não ligantes.",
       "Está incorreta: os dois grupos são apolares; entre eles só há interações de van der Waals.",
@@ -1638,19 +1625,19 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12086,
     "topicId": 12,
-    "question": "Que pontes de hidrogénio mantêm a hélice α de uma proteína?",
+    "question": "Na hélice α de uma proteína, que grupos de dois aminoácidos podem formar uma ponte de hidrogénio?",
     "options": [
-      "Entre as cadeias laterais de dois aminoácidos ácidos vizinhos",
-      "Entre o C–H de um aminoácido e o C–H de outro, na volta seguinte",
-      "Entre as moléculas de água que ocupam o centro da hélice",
-      "Entre o C=O de um aminoácido e o N–H de outro, quatro posições à frente"
+      "O –CH<sub>3</sub> de um e o –CH<sub>3</sub> de outro",
+      "O C–H de um e o N–H de outro",
+      "O C=O de um e o C=O de outro",
+      "O C=O de um e o N–H de outro"
     ],
     "correctIndex": 3,
-    "explanation": "O oxigénio do C=O de cada aminoácido aceita o H do N–H que está quatro posições à frente. Estas pontes, paralelas ao eixo, estabilizam a hélice.",
+    "explanation": "A ponte de hidrogénio precisa de um H ligado a O ou N e de um O ou N com um par de eletrões livre. O N–H fornece o H, e o O do C=O recebe-o. Muitas destas pontes estabilizam a hélice.",
     "distractorAnalysis": [
-      "Está incorreta: as cadeias laterais ficam viradas para fora; a hélice mantém-se pelos grupos da cadeia principal.",
-      "Está incorreta: o H ligado a carbono não forma pontes de hidrogénio deste tipo.",
-      "Está incorreta: o interior da hélice está preenchido pela própria cadeia, e não por água."
+      "Está incorreta: nos grupos –CH<sub>3</sub>, o H está ligado a carbono, e não há O nem N para o receber.",
+      "Está incorreta: o C–H não tem um O ou N que receba o H do N–H.",
+      "Está incorreta: os dois C=O podem receber um H, mas nenhum o fornece."
     ],
     "nursingApplication": "A queratina do cabelo, das unhas e da camada externa da pele é formada sobretudo por hélices α."
   },
@@ -1778,21 +1765,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12093,
     "topicId": 12,
-    "question": "Numa ponte de hidrogénio, em que disposição dos três átomos (O–H···O) é maior a força?",
+    "question": "Entre a água e o amoníaco forma-se a ponte de hidrogénio O–H···N. Qual é o grupo dador?",
     "options": [
-      "Em ângulo de 90°",
-      "Em ângulo de 104,5°",
-      "Em qualquer ângulo",
-      "Em linha reta"
+      "O N do amoníaco",
+      "O N–H do amoníaco",
+      "O O da água",
+      "O O–H da água"
     ],
     "correctIndex": 3,
-    "explanation": "A ponte é mais forte quando o H aponta diretamente para o par de eletrões do outro átomo. Por isso se diz que é direcional.",
+    "explanation": "O dador é o grupo que tem o hidrogénio da ponte: o O–H da água. O aceitador é o azoto do amoníaco, com um par de eletrões livre.",
     "distractorAnalysis": [
-      "Está incorreta: a ponte fica muito mais fraca quando o H não aponta para o outro oxigénio.",
-      "Está incorreta: esse é o ângulo H–O–H dentro da molécula de água.",
-      "Está incorreta: a ponte de hidrogénio é direcional: a força depende do alinhamento."
+      "Está incorreta: o N do amoníaco é o aceitador desta ponte.",
+      "Está incorreta: o N–H também pode ser dador, mas nesta ponte o hidrogénio é o da água.",
+      "Está incorreta: o oxigénio só seria o aceitador se o hidrogénio viesse de outra molécula."
     ],
-    "nursingApplication": "Esta exigência de alinhamento ajuda cada fármaco a encaixar num recetor específico e não noutros."
+    "nursingApplication": "Muitos fármacos ligam-se ao recetor por pontes de hidrogénio, com grupos O–H e N–H como dadores."
   },
   {
     "id": 12094,
@@ -1816,21 +1803,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12095,
     "topicId": 12,
-    "question": "Porque é que a queimadura por vapor de água a 100 °C pode ser mais grave do que a causada pela mesma massa de água líquida a 100 °C?",
+    "question": "Porque é que a transpiração arrefece o corpo?",
     "options": [
-      "O vapor, ao tocar na pele, atinge uma temperatura superior a 100 °C.",
-      "O vapor, ao condensar na pele, liberta muito calor.",
-      "O vapor, ao condensar na pele, absorve calor dos tecidos.",
-      "O vapor, ao tocar na pele, separa-se em hidrogénio e oxigénio."
+      "O suor sai do corpo a uma temperatura muito baixa.",
+      "A água, ao evaporar, retira calor à pele.",
+      "A água, ao evaporar, liberta calor para a pele.",
+      "O suor impede a circulação do sangue na pele."
     ],
     "correctIndex": 1,
-    "explanation": "Para evaporar, a água absorve muito calor. Ao condensar, devolve-o. O vapor cede primeiro este calor e só depois arrefece como água líquida.",
+    "explanation": "A água tem um calor de vaporização elevado: precisa de muito calor para evaporar. Esse calor é retirado à pele, e o corpo arrefece.",
     "distractorAnalysis": [
-      "Está incorreta: os dois estão à mesma temperatura; a diferença está no calor libertado.",
-      "Está incorreta: é a evaporação que absorve calor; a condensação liberta-o.",
-      "Está incorreta: as moléculas de água não se decompõem a esta temperatura."
+      "Está incorreta: o suor sai a uma temperatura próxima da do corpo; é a evaporação que arrefece.",
+      "Está incorreta: para evaporar, a água absorve calor, em vez de o libertar.",
+      "Está incorreta: o arrefecimento deve-se à evaporação, e não à interrupção da circulação."
     ],
-    "nursingApplication": "Ao abrir uma autoclave ou um recipiente com água a ferver, devem afastar-se a face e as mãos da saída do vapor."
+    "nursingApplication": "Num utente com febre e muita transpiração, é preciso vigiar a hidratação, porque se perde água pelo suor."
   },
   {
     "id": 12096,
@@ -1854,21 +1841,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12097,
     "topicId": 12,
-    "question": "Porque é que a água sobe sozinha num tubo de vidro muito fino, como o capilar usado para recolher sangue?",
+    "question": "No inverno, os seres vivos de um lago gelado sobrevivem na água por baixo do gelo. Que propriedade o permite?",
     "options": [
-      "As moléculas de água são repelidas pela superfície do vidro.",
-      "As moléculas de água reagem com o vidro e formam um gás.",
-      "As moléculas são atraídas pelo vidro e umas pelas outras.",
-      "As moléculas perdem as suas pontes de hidrogénio no tubo."
+      "O gelo é mais denso e fica no fundo.",
+      "O gelo aquece a água com que contacta.",
+      "O gelo flutua e isola a água por baixo.",
+      "O gelo dissolve o oxigénio do ar."
     ],
     "correctIndex": 2,
-    "explanation": "A água forma pontes de hidrogénio com o vidro (adesão), o que a faz subir pelas paredes. As pontes entre moléculas de água (coesão) puxam as restantes.",
+    "explanation": "No gelo, as pontes de hidrogénio formam uma rede aberta, menos densa do que a água líquida. O gelo flutua e isola a água por baixo, que não congela.",
     "distractorAnalysis": [
-      "Está incorreta: se fossem repelidas, o nível dentro do tubo descia.",
-      "Está incorreta: não há reação química; trata-se de atração entre moléculas.",
-      "Está incorreta: são estas pontes que permitem às moléculas puxar as seguintes."
+      "Está incorreta: o gelo é menos denso do que a água líquida, por isso flutua.",
+      "Está incorreta: o gelo está mais frio do que a água; protege porque isola, e não porque aquece.",
+      "Está incorreta: o que protege a água por baixo é a camada de gelo que flutua e isola."
     ],
-    "nursingApplication": "Na glicemia capilar, a gota de sangue entra sozinha no canal da tira por este efeito: basta encostá-la."
+    "nursingApplication": "A água aumenta de volume ao congelar, por isso as soluções em frasco e muitas vacinas não devem ser congeladas."
   },
   {
     "id": 12098,
@@ -1911,21 +1898,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12100,
     "topicId": 12,
-    "question": "Qual é a diferença entre dissociação e ionização em água?",
+    "question": "O que acontece ao NaCl quando se dissolve na água?",
     "options": [
-      "Na dissociação, os iões formam-se; na ionização, já existiam.",
-      "A dissociação ocorre nos ácidos e a ionização ocorre nos sais.",
-      "A dissociação é uma mudança de cor e a ionização, de cheiro.",
-      "Na dissociação, os iões já existiam; na ionização, formam-se."
+      "As moléculas de NaCl ficam inteiras na água.",
+      "O Na e o Cl passam a átomos sem carga.",
+      "O NaCl reage com a água e forma um ácido.",
+      "Separa-se em iões, rodeados por água."
     ],
     "correctIndex": 3,
-    "explanation": "O NaCl é feito de iões, que a água apenas separa: dissociação. O HCl é uma molécula que reage com a água e origina H<sub>3</sub>O<sup>+</sup> e Cl<sup>−</sup>: ionização.",
+    "explanation": "O NaCl dissocia-se em Na<sup>+</sup> e Cl<sup>−</sup>. As moléculas de água, polares, rodeiam cada ião: são os iões hidratados.",
     "distractorAnalysis": [
-      "Está incorreta: está trocado: no NaCl sólido, os iões já existem; no HCl, só se formam na água.",
-      "Está incorreta: é o contrário: os sais dissociam-se e os ácidos moleculares ionizam-se.",
-      "Está incorreta: nenhum dos termos se refere à cor ou ao cheiro."
+      "Está incorreta: o NaCl é um sal formado por iões, que se separam na água.",
+      "Está incorreta: os iões mantêm a carga: Na<sup>+</sup> e Cl<sup>−</sup>.",
+      "Está incorreta: o NaCl separa-se em iões, sem formar um ácido."
     ],
-    "nursingApplication": "Os dois processos dão iões em solução: são os eletrólitos que se medem no ionograma."
+    "nursingApplication": "No soro fisiológico (NaCl a 0,9 %), o sódio e o cloro estão na forma de iões."
   },
   {
     "id": 12101,
@@ -1949,21 +1936,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12102,
     "topicId": 12,
-    "question": "O propofol é quase insolúvel em água. Como é possível administrá-lo na veia?",
+    "question": "Porque é que o óleo não se mistura com a água?",
     "options": [
-      "Em gotículas de gordura dispersas em água (emulsão)",
-      "Dissolvido em água destilada, sem mais componentes",
-      "Em pequenos cristais sólidos, suspensos em água",
-      "Convertido em gás e misturado com o oxigénio"
+      "É apolar e não forma pontes de H com a água.",
+      "É polar e repele as moléculas de água.",
+      "É formado por iões com a mesma carga.",
+      "É mais denso e fica no fundo do copo."
     ],
     "correctIndex": 0,
-    "explanation": "O propofol é hidrofóbico e dissolve-se em óleo. Na emulsão, o óleo está dividido em gotículas muito pequenas, estabilizadas por fosfolípidos. Isto dá-lhe o aspeto branco e leitoso.",
+    "explanation": "A água é polar e dissolve bem substâncias polares e iões. O óleo é apolar (hidrofóbico) e não forma pontes de hidrogénio com a água.",
     "distractorAnalysis": [
-      "Está incorreta: não se dissolve em água, e a água destilada na veia causa hemólise.",
-      "Está incorreta: partículas sólidas na veia podem bloquear capilares; não é assim que se apresenta.",
-      "Está incorreta: os anestésicos inalados existem, mas o propofol é dado por via intravenosa."
+      "Está incorreta: o óleo é apolar; as substâncias polares misturam-se bem com a água.",
+      "Está incorreta: o óleo é formado por moléculas apolares, e não por iões.",
+      "Está incorreta: o óleo é menos denso e flutua; além disso, a densidade não explica a falta de mistura."
     ],
-    "nursingApplication": "Os lípidos da emulsão favorecem o crescimento de bactérias: exige-se técnica assética e respeito pelo prazo após a abertura."
+    "nursingApplication": "As vitaminas lipossolúveis, como a vitamina D, são muitas vezes administradas em gotas oleosas."
   },
   {
     "id": 12103,
@@ -1978,7 +1965,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "correctIndex": 1,
     "explanation": "As moléculas anfipáticas têm uma região que se dá bem com a água (hidrofílica) e outra que a evita (hidrofóbica). Os fosfolípidos e os sabões são exemplos.",
     "distractorAnalysis": [
-      "Está incorreta: essa é uma molécula anfotérica (anfiprótica), como a água.",
+      "Está incorreta: essa pode atuar como ácido ou como base, como a água.",
       "Está incorreta: isso descreve uma molécula com carga total nula, e não uma anfipática.",
       "Está incorreta: essa é a noção de enantiómeros."
     ],
@@ -1991,7 +1978,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "options": [
       "Caudas viradas para a água e cabeças para o interior",
       "Cabeças e caudas misturadas, sem ordem definida",
-      "Cabeças e caudas unidas por ligações covalentes",
+      "Moléculas vizinhas unidas por ligações covalentes",
       "Cabeças viradas para a água e caudas para o interior"
     ],
     "correctIndex": 3,
@@ -2126,21 +2113,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12111,
     "topicId": 12,
-    "question": "Que enzima inicia a hidrólise do amido na boca?",
+    "question": "Depois de a lactase hidrolisar a lactose, onde são absorvidas a glicose e a galactose?",
     "options": [
-      "Lipase",
-      "Lactase",
-      "Amílase",
-      "Pepsina"
+      "No estômago",
+      "No fígado",
+      "No intestino delgado",
+      "No intestino grosso"
     ],
     "correctIndex": 2,
-    "explanation": "A amílase da saliva quebra ligações do amido e forma cadeias mais curtas, como a maltose. A digestão continua no intestino com a amílase do pâncreas.",
+    "explanation": "A lactase separa a lactose em glicose e galactose, que são absorvidas no intestino delgado.",
     "distractorAnalysis": [
-      "Está incorreta: as lipases hidrolisam gorduras.",
-      "Está incorreta: a lactase hidrolisa a lactose, no intestino delgado.",
-      "Está incorreta: a pepsina hidrolisa proteínas, no estômago."
+      "Está incorreta: a glicose e a galactose são absorvidas no intestino delgado, e não no estômago.",
+      "Está incorreta: o fígado recebe os açúcares depois de serem absorvidos no intestino.",
+      "Está incorreta: é a lactose não digerida que chega ao intestino grosso, na intolerância."
     ],
-    "nursingApplication": "Um valor de amílase ou de lipase muito elevado no sangue, com dor abdominal intensa, sugere pancreatite aguda."
+    "nursingApplication": "Na intolerância à lactose, os leites sem lactose são uma opção, porque já contêm a glicose e a galactose separadas."
   },
   {
     "id": 12112,
@@ -2164,21 +2151,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12113,
     "topicId": 12,
-    "question": "Uma pessoa com intolerância à lactose bebe leite e tem gases e diarreia. O que explica a diarreia?",
+    "question": "Porque é que a lactose não é digerida na intolerância à lactose?",
     "options": [
-      "A lactose não digerida entra no sangue sem alteração.",
-      "As proteínas do leite provocam uma reação alérgica.",
-      "A lactose não digerida retém água no intestino.",
-      "A lactose digerida em excesso acidifica o estômago."
+      "Há excesso de lactase no intestino.",
+      "A lactose não se dissolve na água.",
+      "Falta lactase para a hidrolisar.",
+      "A lactose é uma molécula apolar."
     ],
     "correctIndex": 2,
-    "explanation": "Falta lactase, e a lactose segue até ao cólon. Atrai água por osmose (diarreia), e as bactérias fermentam-na, produzindo gases.",
+    "explanation": "A lactase catalisa a hidrólise da lactose em glicose e galactose. Quando falta esta enzima, a lactose não é digerida.",
     "distractorAnalysis": [
-      "Está incorreta: sem ser hidrolisada, a lactose quase não é absorvida; fica no intestino.",
-      "Está incorreta: essa é a alergia às proteínas do leite, um problema diferente.",
-      "Está incorreta: o problema é a falta de digestão, e no intestino, não no estômago."
+      "Está incorreta: com lactase em excesso, a lactose seria hidrolisada.",
+      "Está incorreta: a lactose é um açúcar com muitos –OH e dissolve-se na água.",
+      "Está incorreta: a lactose é polar, com muitos grupos –OH."
     ],
-    "nursingApplication": "Na colheita de dados, perguntar que alimentos precedem os sintomas ajuda a distinguir a intolerância à lactose de uma alergia ao leite."
+    "nursingApplication": "Perante gases, cólicas e diarreia depois de beber leite, regista-se a relação entre os sintomas e os alimentos."
   },
   {
     "id": 12114,
@@ -2227,7 +2214,7 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12116,
     "topicId": 12,
-    "question": "Um utente com insuficiência cardíaca em tratamento com diurético pesa hoje menos 2 kg do que há dois dias. O que indica esta perda rápida de peso?",
+    "question": "Um utente com insuficiência cardíaca em tratamento com diurético pesa hoje menos 2 kg do que há dois dias. O que indica esta perda rápida de peso (1 L de água ≈ 1 kg)?",
     "options": [
       "Perdeu cerca de 2 kg de gordura.",
       "Perdeu cerca de 2 L de líquido.",
@@ -2265,21 +2252,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12118,
     "topicId": 12,
-    "question": "Colocam-se glóbulos vermelhos numa solução hipotónica. O que acontece?",
+    "question": "Qual destas soluções de NaCl é hipotónica em relação aos glóbulos vermelhos?",
     "options": [
-      "Entra água, incham e podem rebentar.",
-      "Sai água, encolhem e ficam enrugados.",
-      "Entra sal, incham e podem rebentar.",
-      "Não há movimento de água e mantêm a forma."
+      "NaCl a 0,45 %",
+      "NaCl a 0,9 %",
+      "NaCl a 1,8 %",
+      "NaCl a 3 %"
     ],
     "correctIndex": 0,
-    "explanation": "Numa solução hipotónica, há menos soluto fora do que dentro. A água entra por osmose, a célula incha e pode rebentar: é a hemólise.",
+    "explanation": "O NaCl a 0,9 % é isotónico. Uma solução menos concentrada, como a de 0,45 %, é hipotónica: há menos soluto fora do que dentro da célula, e entra água.",
     "distractorAnalysis": [
-      "Está incorreta: isto acontece numa solução hipertónica.",
-      "Está incorreta: os iões quase não atravessam a membrana por si; é a água que entra.",
-      "Está incorreta: há mais soluto dentro da célula do que fora, por isso a água entra."
+      "Está incorreta: é o soro fisiológico, isotónico: os glóbulos mantêm a forma.",
+      "Está incorreta: é mais concentrada do que 0,9 %, por isso é hipertónica.",
+      "Está incorreta: é mais concentrada do que 0,9 %, por isso é hipertónica e faz sair água das células."
     ],
-    "nursingApplication": "É por este motivo que não se administra água destilada diretamente na veia, sem lhe juntar um soluto."
+    "nursingApplication": "Antes de iniciar uma perfusão, confirma-se no rótulo a concentração de NaCl, porque 0,45 %, 0,9 % e 3 % têm efeitos diferentes nas células."
   },
   {
     "id": 12119,
@@ -2328,59 +2315,59 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12121,
     "topicId": 12,
-    "question": "A glicose a 5 % é isotónica no frasco, mas comporta-se como hipotónica no corpo. Porquê?",
+    "question": "Um eritrócito encolhe quando é colocado numa solução. O que se conclui?",
     "options": [
-      "A glicose separa-se em muitos iões no sangue.",
-      "Os rins eliminam toda a água da solução.",
-      "A glicose transforma-se em sal no plasma.",
-      "As células consomem a glicose e fica só água."
+      "A solução é isotónica e a água não se deslocou.",
+      "A solução é hipotónica e a água entrou na célula.",
+      "A solução é hipertónica e a água entrou na célula.",
+      "A solução é hipertónica e a água saiu da célula."
     ],
     "correctIndex": 3,
-    "explanation": "No início, a glicose equilibra a tonicidade. À medida que as células a captam e a usam, resta a água, que se distribui por todos os compartimentos, incluindo o interior das células.",
+    "explanation": "Num meio hipertónico, há mais solutos fora do que dentro da célula. A água sai por osmose e o eritrócito encolhe.",
     "distractorAnalysis": [
-      "Está incorreta: a glicose não se separa em iões; e mais partículas tornariam a solução mais concentrada.",
-      "Está incorreta: se a água saísse, a solução ficaria mais concentrada, e não hipotónica.",
-      "Está incorreta: a glicose é usada para obter energia ou é armazenada; não dá origem a sal."
+      "Está incorreta: num meio isotónico, o eritrócito mantém a forma.",
+      "Está incorreta: num meio hipotónico, o eritrócito incha e pode rebentar.",
+      "Está incorreta: se a água entrasse, a célula aumentava de volume, em vez de encolher."
     ],
-    "nursingApplication": "Em excesso, pode baixar o sódio do sangue; é preciso vigiar a natremia, sobretudo em crianças e em pessoas idosas."
+    "nursingApplication": "Antes de iniciar uma perfusão, confirma-se no rótulo se a solução é isotónica, hipotónica ou hipertónica."
   },
   {
     "id": 12122,
     "topicId": 12,
-    "question": "Um doente com hiponatremia grave e convulsões recebe NaCl a 3 %. Qual é o efeito procurado no cérebro?",
+    "question": "Um utente com edema cerebral recebe na veia uma solução hipertónica de NaCl. Qual é o efeito nas células do cérebro?",
     "options": [
-      "A água sai das células e o edema diminui.",
-      "A água entra nas células e o edema diminui.",
-      "O sódio entra nas células e retém água nelas.",
-      "A água sai do plasma e o edema aumenta."
+      "A água sai das células, que diminuem de volume.",
+      "A água entra nas células, que diminuem de volume.",
+      "A água entra nas células, que aumentam de volume.",
+      "A água não se desloca, e o volume mantém-se."
     ],
     "correctIndex": 0,
-    "explanation": "O NaCl a 3 % é hipertónico: aumenta o sódio fora das células. A água sai das células do cérebro por osmose, e o inchaço diminui.",
+    "explanation": "A solução hipertónica aumenta a concentração de solutos fora das células. A água sai das células por osmose, e o inchaço diminui.",
     "distractorAnalysis": [
-      "Está incorreta: se a água entrasse nas células, o edema aumentava.",
-      "Está incorreta: o sódio fica quase todo fora das células; é esse o motivo do efeito.",
-      "Está incorreta: o plasma fica mais concentrado e atrai água, em vez de a perder."
+      "Está incorreta: se a água entrasse, as células aumentavam de volume.",
+      "Está incorreta: a água entraria se a solução fosse hipotónica.",
+      "Está incorreta: a água só não se deslocaria se a solução fosse isotónica."
     ],
-    "nursingApplication": "A perfusão faz-se com bomba e com controlo frequente do sódio: uma correção demasiado rápida pode causar lesões graves no cérebro."
+    "nursingApplication": "Esta perfusão faz-se com bomba e com controlo frequente do sódio, porque uma correção demasiado rápida pode lesar o cérebro."
   },
   {
     "id": 12123,
     "topicId": 12,
-    "question": "Como é que o manitol reduz o edema cerebral?",
+    "question": "O que mede a osmolaridade de uma solução?",
     "options": [
-      "Entra nas células do cérebro e atrai água para dentro delas.",
-      "Fica no sangue e atrai água do tecido.",
-      "Dilui o sangue e envia água para o tecido.",
-      "Impede os rins de filtrar água para a urina."
+      "A massa de soluto por litro",
+      "As partículas osmoticamente ativas por litro",
+      "O volume de água por quilograma",
+      "A quantidade de iões H<sup>+</sup> por litro"
     ],
     "correctIndex": 1,
-    "explanation": "O manitol passa mal do sangue para o cérebro. Aumenta a osmolaridade do plasma, e a água passa do tecido cerebral para o sangue. Depois é eliminado na urina, arrastando mais água.",
+    "explanation": "A osmolaridade é o número de partículas osmoticamente ativas por litro de solução. Quanto maior for, mais a solução atrai água.",
     "distractorAnalysis": [
-      "Está incorreta: o manitol quase não entra nas células; se entrasse, agravava o edema.",
-      "Está incorreta: o manitol aumenta a concentração de soluto no sangue; não o dilui.",
-      "Está incorreta: faz o contrário: é um diurético osmótico e aumenta o volume de urina."
+      "Está incorreta: conta o número de partículas, e não a sua massa.",
+      "Está incorreta: é o número de partículas dissolvidas, e não o volume de água.",
+      "Está incorreta: a concentração de H<sup>+</sup> é medida pelo pH."
     ],
-    "nursingApplication": "Durante o tratamento, vigia-se o débito urinário e os eletrólitos. O manitol pode cristalizar com o frio, por isso inspeciona-se o frasco e usa-se um filtro."
+    "nursingApplication": "A osmolaridade vem indicada nos rótulos dos soros e ajuda a decidir se podem ser dados numa veia periférica."
   },
   {
     "id": 12124,
@@ -2411,45 +2398,38 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12125,
     "topicId": 12,
-    "question": "Um utente com diabetes tem Na<sup>+</sup> 140 mmol/L, glicose 40 mmol/L e ureia 10 mmol/L. Qual é a osmolalidade estimada e o que acontece às células?",
+    "question": "Um utente com hiperglicemia grave tem 330 mOsm/L no plasma (normal: cerca de 275 a 295). O que acontece às células?",
     "options": [
-      "330 mOsm/kg; as células ganham água.",
-      "190 mOsm/kg; as células ganham água.",
-      "290 mOsm/kg; as células mantêm a água.",
-      "330 mOsm/kg; as células perdem água."
+      "O plasma está hipotónico; elas ganham água.",
+      "O plasma está hipertónico; elas ganham água.",
+      "O plasma está isotónico; elas mantêm a água.",
+      "O plasma está hipertónico; elas perdem água."
     ],
     "correctIndex": 3,
-    "explanation": "A glicose elevada fica fora das células, porque falta insulina, e torna o plasma hipertónico. A água sai das células por osmose.",
-    "solution": [
-      "Dados: Na<sup>+</sup> = 140; glicose = 40; ureia = 10 (mmol/L)",
-      "Fórmula: osmolalidade ≈ 2 × [Na<sup>+</sup>] + [glicose] + [ureia]",
-      "Substituição: 2 × 140 + 40 + 10",
-      "Resultado: 330 mOsm/kg",
-      "Conclusão: acima do normal (275 a 295); as células perdem água."
-    ],
+    "explanation": "O valor está acima do normal: há mais partículas osmoticamente ativas no plasma. O plasma está hipertónico e a água sai das células por osmose.",
     "distractorAnalysis": [
-      "Está incorreta: o valor está certo, mas o plasma mais concentrado retira água às células.",
-      "Está incorreta: faltou multiplicar o sódio por dois; o valor real está acima do normal.",
-      "Está incorreta: faltou somar a glicose (2 × 140 + 10 = 290); o valor parece normal, mas está errado."
+      "Está incorreta: 330 está acima do normal, por isso o plasma está hipertónico.",
+      "Está incorreta: o plasma está hipertónico, mas a água desloca-se para o lado mais concentrado, ou seja, sai das células.",
+      "Está incorreta: o plasma só seria isotónico com um valor dentro do intervalo normal."
     ],
     "nursingApplication": "A hiperglicemia grave provoca muita sede, urina abundante e, se não for tratada, alteração do estado de consciência."
   },
   {
     "id": 12126,
     "topicId": 12,
-    "question": "Que consequências pode ter a administração de água destilada diretamente na veia?",
+    "question": "O que pode acontecer aos glóbulos vermelhos se for administrada água destilada diretamente na veia?",
     "options": [
-      "Encolhimento dos glóbulos e entrada de potássio",
-      "Coagulação do sangue e descida do potássio",
-      "Hemólise e saída de potássio das células",
-      "Nenhuma, porque a água é o principal componente do plasma"
+      "Encolhem, porque perdem água.",
+      "Mantêm a forma, porque o meio é isotónico.",
+      "Rebentam, porque entra água.",
+      "Rebentam, porque saem solutos para a água."
     ],
     "correctIndex": 2,
-    "explanation": "A água destilada não tem solutos. A água entra nos glóbulos vermelhos, que rebentam. Libertam hemoglobina, que pode lesar os rins, e potássio, que pode alterar o ritmo do coração.",
+    "explanation": "A água destilada não tem solutos, por isso é hipotónica. A água entra nos glóbulos vermelhos, que incham e podem rebentar (hemólise).",
     "distractorAnalysis": [
       "Está incorreta: encolher é próprio de um meio hipertónico; a água destilada é hipotónica.",
-      "Está incorreta: o problema é a rutura dos glóbulos, que liberta potássio e o faz subir.",
-      "Está incorreta: o plasma tem solutos que equilibram as células; a água destilada não tem."
+      "Está incorreta: isotónico é o soro fisiológico (NaCl a 0,9 %); a água destilada não tem solutos.",
+      "Está incorreta: a hemólise deve-se à entrada de água por osmose, e não à saída de solutos."
     ],
     "nursingApplication": "A água para preparações injetáveis serve para dissolver ou diluir medicamentos, e não para perfusão isolada; o rótulo deve ser confirmado."
   },
@@ -2500,135 +2480,135 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12129,
     "topicId": 12,
-    "question": "Porque é que um recém-nascido desidrata mais facilmente do que um adulto?",
+    "question": "Qual é a percentagem aproximada de água no corpo de um recém-nascido e de um adulto?",
     "options": [
-      "Tem menor percentagem de água e perde-a mais devagar.",
-      "Tem mais gordura e, por isso, mais água nas células.",
-      "Tem rins que concentram a urina melhor do que os do adulto.",
-      "Tem maior percentagem de água e perde-a mais depressa."
+      "60 % no recém-nascido e 75 % no adulto",
+      "50 % no recém-nascido e 50 % no adulto",
+      "90 % no recém-nascido e 40 % no adulto",
+      "75 % no recém-nascido e 60 % no adulto"
     ],
     "correctIndex": 3,
-    "explanation": "O recém-nascido tem cerca de 75 % de água. Perde muita pela pele, que é grande em relação ao peso, e os seus rins ainda poupam pouca água.",
+    "explanation": "A água representa cerca de 75 % do peso do recém-nascido e 60 % do peso do adulto.",
     "distractorAnalysis": [
-      "Está incorreta: é o contrário: cerca de 75 % do seu corpo é água.",
-      "Está incorreta: o tecido adiposo tem pouca água; não é essa a explicação.",
-      "Está incorreta: os rins do recém-nascido ainda são imaturos e concentram pior a urina."
+      "Está incorreta: os valores estão trocados: é o recém-nascido que tem maior percentagem de água.",
+      "Está incorreta: a percentagem é diferente nas duas idades, e maior no recém-nascido.",
+      "Está incorreta: os valores são cerca de 75 % e 60 %; a diferença entre as idades não é tão grande."
     ],
-    "nursingApplication": "Fraldas pouco molhadas, fontanela deprimida e choro sem lágrimas são sinais de alerta de desidratação num bebé."
+    "nursingApplication": "Num recém-nascido com vómitos ou diarreia, a desidratação pode instalar-se depressa, por isso vigiam-se o peso e as fraldas molhadas."
   },
   {
     "id": 12130,
     "topicId": 12,
-    "question": "O que é um edema?",
+    "question": "Que sinais podem indicar que um utente está desidratado?",
     "options": [
-      "Excesso de líquido entre as células",
-      "Excesso de gordura entre as células",
-      "Falta de líquido entre as células",
-      "Excesso de sangue dentro das veias"
+      "Mucosas secas, pouca urina e sede",
+      "Mucosas húmidas e muita urina",
+      "Aumento rápido do peso e pés inchados",
+      "Hálito a acetona e glicemia normal"
     ],
     "correctIndex": 0,
-    "explanation": "O edema aparece quando sai mais líquido dos capilares do que aquele que regressa ao sangue ou é drenado pela linfa. O tecido fica inchado. No cérebro, também se chama edema ao inchaço das próprias células.",
+    "explanation": "Na desidratação falta água ao organismo. As mucosas ficam secas, a diurese diminui, surge a sede e o peso baixa.",
     "distractorAnalysis": [
-      "Está incorreta: a gordura acumula-se dentro dos adipócitos e não se chama edema.",
-      "Está incorreta: a falta de líquido corresponde a desidratação.",
-      "Está incorreta: o edema está no tecido, fora dos vasos."
+      "Está incorreta: mucosas húmidas sugerem hidratação adequada; na desidratação a urina diminui.",
+      "Está incorreta: esses sinais sugerem retenção de líquidos; na desidratação o peso baixa.",
+      "Está incorreta: o hálito a acetona está associado aos corpos cetónicos, e não à falta de água."
     ],
-    "nursingApplication": "Avalia-se pressionando a pele com o dedo durante alguns segundos: se ficar uma depressão, o edema tem «sinal de Godet» positivo."
+    "nursingApplication": "Numa pessoa idosa com febre, regista-se a ingestão de líquidos e a diurese, e oferecem-se bebidas ao longo do dia."
   },
   {
     "id": 12131,
     "topicId": 12,
-    "question": "Uma pessoa com o fígado doente produz pouca albumina. Porque é que pode ter edemas?",
+    "question": "Onde se encontra o líquido extracelular?",
     "options": [
-      "O plasma atrai mais água dos tecidos.",
-      "A albumina acumula-se dentro das células.",
-      "O plasma atrai menos água dos tecidos.",
-      "A água do plasma passa para os ossos."
+      "Apenas no plasma",
+      "No interior das células",
+      "No plasma e entre as células",
+      "Na urina e no suor"
     ],
     "correctIndex": 2,
-    "explanation": "A albumina quase não sai dos capilares e retém água no sangue (pressão oncótica). Com pouca albumina, passa mais água para o espaço entre as células.",
+    "explanation": "O líquido extracelular é cerca de 1/3 da água do corpo. Inclui o plasma e o líquido intersticial, que fica entre as células.",
     "distractorAnalysis": [
-      "Está incorreta: isso reduziria o edema; é o que acontece quando há mais albumina.",
-      "Está incorreta: o fígado produz menos albumina; ela não se acumula nas células.",
-      "Está incorreta: a água passa para o espaço entre as células, e não para os ossos."
+      "Está incorreta: o plasma faz parte, mas falta o líquido intersticial, entre as células.",
+      "Está incorreta: no interior das células está o líquido intracelular, cerca de 2/3 da água.",
+      "Está incorreta: a urina e o suor são líquidos eliminados, e não o compartimento extracelular."
     ],
-    "nursingApplication": "Nestes doentes, registar o peso diário e o perímetro abdominal ajuda a detetar a acumulação de líquido (ascite)."
+    "nursingApplication": "O edema dos tornozelos corresponde a um excesso de líquido entre as células e avalia-se pressionando a pele."
   },
   {
     "id": 12132,
     "topicId": 12,
     "question": "A solução de reidratação oral tem glicose e sais em proporções definidas. O que acontece se for preparada com pouca água?",
     "options": [
-      "Fica hipotónica e pode provocar hemólise.",
-      "Fica hipertónica e pode agravar a diarreia.",
-      "Fica isotónica e hidrata mais depressa.",
-      "Fica sem glicose, que não se dissolve."
+      "Fica hipotónica, com menos soluto por litro.",
+      "Fica hipertónica, com mais soluto por litro.",
+      "Fica isotónica, com o mesmo soluto por litro.",
+      "Fica sem sais, que não se dissolvem."
     ],
     "correctIndex": 1,
-    "explanation": "Com pouca água, a solução fica demasiado concentrada. A água passa do sangue para o intestino por osmose, o que piora a diarreia e a desidratação.",
+    "explanation": "A quantidade de soluto é a mesma, mas há menos água. A solução fica mais concentrada, isto é, com maior osmolaridade.",
     "distractorAnalysis": [
-      "Está incorreta: com menos água, a solução fica mais concentrada, e não mais diluída.",
-      "Está incorreta: com menos água do que o indicado, a solução deixa de ter a concentração certa.",
-      "Está incorreta: a glicose é muito solúvel e continua presente na solução."
+      "Está incorreta: com menos água, há mais soluto por litro, e não menos.",
+      "Está incorreta: ao mudar o volume de água, muda a quantidade de soluto por litro.",
+      "Está incorreta: os sais são iónicos e dissolvem-se bem na água."
     ],
     "nursingApplication": "Ao ensinar os pais, deve insistir-se no volume exato de água por saqueta e em não juntar açúcar nem sal."
   },
   {
     "id": 12133,
     "topicId": 12,
-    "question": "Duas soluções têm 300 mOsm/L: uma de NaCl e outra de ureia. A ureia atravessa a membrana e o NaCl não. O que acontece aos glóbulos vermelhos em cada uma?",
+    "question": "Uma membrana semipermeável separa a solução A (200 mOsm/L) da solução B (400 mOsm/L). O que acontece à água?",
     "options": [
-      "Rebentam no NaCl e mantêm-se na ureia.",
-      "Mantêm-se nas duas, por terem igual osmolaridade.",
-      "Encolhem nas duas, por terem igual osmolaridade.",
-      "Mantêm-se no NaCl e rebentam na ureia."
+      "Passa de B para A.",
+      "Não atravessa a membrana.",
+      "Sai das duas soluções.",
+      "Passa de A para B."
     ],
     "correctIndex": 3,
-    "explanation": "O efeito sobre a célula (tonicidade) depende só dos solutos que não atravessam a membrana. A ureia entra, a água segue-a e a célula incha até rebentar.",
+    "explanation": "Na osmose, a água passa do meio menos concentrado em solutos (A) para o mais concentrado (B).",
     "distractorAnalysis": [
-      "Está incorreta: está trocado: o NaCl fica fora e equilibra; a ureia entra e leva água consigo.",
-      "Está incorreta: conta apenas o soluto que não atravessa a membrana; a ureia atravessa-a.",
-      "Está incorreta: nenhuma das soluções retira água à célula de forma duradoura."
+      "Está incorreta: a água desloca-se para o lado com mais solutos, que é B.",
+      "Está incorreta: a membrana semipermeável deixa passar a água.",
+      "Está incorreta: a água passa de uma solução para a outra, através da membrana."
     ],
-    "nursingApplication": "É o que se passa com a glicose a 5 %: a osmolaridade no frasco não basta para prever o efeito no doente."
+    "nursingApplication": "Este princípio explica porque se escolhem soros com osmolaridade próxima da do plasma para a maioria das perfusões."
   },
   {
     "id": 12134,
     "topicId": 12,
-    "question": "Um corredor bebe vários litros de água, sem sais, durante uma prova longa e fica confuso, com dores de cabeça. Qual é a explicação mais provável?",
+    "question": "Um corredor bebe vários litros de água, sem sais, durante uma prova e fica confuso, com o sódio do sangue baixo. O que aconteceu às células do cérebro?",
     "options": [
-      "O sódio do sangue subiu e o cérebro encolheu.",
-      "O sódio entrou nas células e o cérebro inchou.",
-      "O sódio do sangue baixou e o cérebro inchou.",
-      "O sódio do sangue manteve-se e faltou água."
+      "O plasma ficou hipertónico e saiu água das células.",
+      "O plasma ficou hipertónico e entrou água nas células.",
+      "O plasma ficou hipotónico e entrou água nas células.",
+      "O plasma ficou isotónico e a água não se deslocou."
     ],
     "correctIndex": 2,
-    "explanation": "O excesso de água dilui o sódio do plasma, que fica hipotónico. A água entra nas células, incluindo as do cérebro, que incham dentro do crânio.",
+    "explanation": "O excesso de água dilui o plasma, que fica hipotónico. A água entra nas células por osmose, e elas incham.",
     "distractorAnalysis": [
-      "Está incorreta: beber muita água dilui o sódio, em vez de o concentrar.",
-      "Está incorreta: é a água que entra nas células; o sódio fica quase todo fora.",
-      "Está incorreta: a pessoa bebeu água em excesso; os sintomas indicam sódio baixo."
+      "Está incorreta: beber muita água dilui o plasma, em vez de o concentrar.",
+      "Está incorreta: o plasma ficou mais diluído; além disso, num meio hipertónico a água sairia das células.",
+      "Está incorreta: o sódio baixo mostra que o plasma ficou menos concentrado do que as células."
     ],
     "nursingApplication": "Perante confusão após esforço prolongado, convém perguntar o que a pessoa bebeu: dar mais água pode agravar uma hiponatremia."
   },
   {
     "id": 12135,
     "topicId": 12,
-    "question": "Qual destas interações une dois grupos com cargas opostas, como –COO<sup>−</sup> e –NH<sub>3</sub><sup>+</sup>?",
+    "question": "A heparina tem muitas cargas negativas. O que acontece entre duas moléculas de heparina próximas uma da outra?",
     "options": [
-      "Interação hidrofóbica",
-      "Interação iónica",
-      "Ligação covalente",
-      "Força de London"
+      "Atraem-se, porque têm cargas iguais.",
+      "Repelem-se, porque têm cargas iguais.",
+      "Atraem-se, porque têm cargas opostas.",
+      "Unem-se, porque partilham eletrões."
     ],
     "correctIndex": 1,
-    "explanation": "Cargas de sinal contrário atraem-se. Nas proteínas, esta atração liga, por exemplo, o aspartato (–) à lisina (+).",
+    "explanation": "Cargas do mesmo sinal repelem-se; cargas de sinal contrário atraem-se. Por isso, a heparina liga-se à protamina, que tem muitas cargas positivas.",
     "distractorAnalysis": [
-      "Está incorreta: ocorre entre partes apolares, que não têm carga.",
-      "Está incorreta: exige a partilha de eletrões entre dois átomos, e não apenas atração entre cargas.",
-      "Está incorreta: resulta de cargas passageiras e existe em todas as moléculas; aqui há cargas permanentes."
+      "Está incorreta: cargas iguais repelem-se; só cargas de sinal contrário se atraem.",
+      "Está incorreta: as duas moléculas têm cargas do mesmo sinal, negativas.",
+      "Está incorreta: partilhar eletrões é próprio da ligação covalente, que não resulta da aproximação de cargas iguais."
     ],
-    "nursingApplication": "A heparina, com muitas cargas negativas, é neutralizada pela protamina, com muitas cargas positivas, através deste tipo de interação."
+    "nursingApplication": "Numa hemorragia por excesso de heparina, pode ser administrada protamina, que se liga à heparina e neutraliza o seu efeito."
   },
   {
     "id": 12136,
@@ -2663,7 +2643,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "explanation": "À volta de uma parte apolar, a água fica mais ordenada. Quando as partes apolares se juntam, parte dessa água é libertada e a desordem (entropia) aumenta, o que é favorável.",
     "distractorAnalysis": [
       "Está incorreta: as partes apolares não têm cargas.",
-      "Está incorreta: falta-lhes H ligado a O, N ou F.",
+      "Está incorreta: falta-lhes H ligado a O ou N.",
       "Está incorreta: a água não reage com as partes apolares nestas condições."
     ],
     "nursingApplication": "É este efeito que mantém as membranas celulares fechadas, mesmo sem ligações covalentes entre os fosfolípidos."
@@ -2681,7 +2661,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "correctIndex": 1,
     "explanation": "Os eletrões movem-se e, por instantes, ficam mais de um lado do átomo. Forma-se uma polaridade passageira, que provoca outra no átomo vizinho: é a força de London.",
     "distractorAnalysis": [
-      "Está incorreta: o hélio não tem hidrogénio ligado a O, N ou F.",
+      "Está incorreta: o hélio não tem hidrogénio ligado a O ou N.",
       "Está incorreta: exigem moléculas com polaridade permanente, o que não acontece no hélio.",
       "Está incorreta: exigem cargas inteiras, e o hélio é neutro."
     ],
@@ -2728,59 +2708,59 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12141,
     "topicId": 12,
-    "question": "O calor da autoclave desnatura as proteínas dos microrganismos. O que acontece às proteínas na desnaturação?",
+    "question": "Qual é um exemplo de ponte salina numa proteína?",
     "options": [
-      "Perdem os aminoácidos, mas a forma mantém-se.",
-      "Separam-se em aminoácidos livres, por hidrólise.",
-      "Passam a ter ligações mais fortes e ficam ativas.",
-      "Perdem a forma, mas a cadeia de aminoácidos mantém-se."
+      "Entre duas cadeias laterais de lisina (+)",
+      "Entre duas cadeias laterais de aspartato (–)",
+      "Entre duas cadeias laterais de fenilalanina",
+      "Entre um aspartato (–) e uma lisina (+)"
     ],
     "correctIndex": 3,
-    "explanation": "O calor vence as interações fracas que dão forma à proteína: pontes de hidrogénio e interações iónicas e hidrofóbicas. As ligações peptídicas, covalentes, resistem.",
+    "explanation": "A ponte salina é uma interação iónica entre grupos com cargas opostas, como o aspartato ou o glutamato (–) e a lisina ou a arginina (+).",
     "distractorAnalysis": [
-      "Está incorreta: o que se perde primeiro é a forma; a sequência de aminoácidos fica.",
-      "Está incorreta: isso é a hidrólise das ligações peptídicas, e não a desnaturação.",
-      "Está incorreta: sem a forma correta, a proteína perde a função."
+      "Está incorreta: as duas têm carga positiva e repelem-se.",
+      "Está incorreta: as duas têm carga negativa e repelem-se.",
+      "Está incorreta: a fenilalanina é apolar e participa em interações hidrofóbicas, e não iónicas."
     ],
-    "nursingApplication": "O calor húmido desnatura as proteínas a temperaturas mais baixas do que o calor seco; por isso, a autoclave usa vapor, por exemplo a 134 °C."
+    "nursingApplication": "As mudanças de pH alteram estas interações e podem fazer com que uma proteína, como uma enzima, perca a sua função."
   },
   {
     "id": 12142,
     "topicId": 12,
-    "question": "Uma grande descida do pH pode desnaturar uma proteína. Qual é a razão?",
+    "question": "Uma ponte salina liga um –COO<sup>−</sup> a um –NH<sub>3</sub><sup>+</sup>. O que acontece se o pH descer muito?",
     "options": [
-      "Quebram-se todas as ligações peptídicas.",
-      "Aumenta o número de aminoácidos.",
-      "Alteram-se as cargas das cadeias laterais.",
-      "Transformam-se L-aminoácidos em D-aminoácidos."
+      "O –NH<sub>3</sub><sup>+</sup> perde H<sup>+</sup> e a ligação fica mais forte.",
+      "As cargas não mudam e a ligação mantém-se.",
+      "O –COO<sup>−</sup> passa a –COOH e a ligação desfaz-se.",
+      "A ligação iónica passa a ligação covalente."
     ],
     "correctIndex": 2,
-    "explanation": "Com mais H<sup>+</sup>, os grupos –COO<sup>−</sup> passam a –COOH e perdem a carga. As interações iónicas que mantinham a forma desaparecem, e a proteína desdobra-se.",
+    "explanation": "Com pH muito baixo há muito H<sup>+</sup>. O –COO<sup>−</sup> capta H<sup>+</sup>, passa a –COOH e perde a carga negativa. Sem cargas opostas, a ponte salina desfaz-se.",
     "distractorAnalysis": [
-      "Está incorreta: a mudança de pH, só por si, altera a forma; a hidrólise da cadeia é muito mais lenta.",
-      "Está incorreta: o pH não acrescenta aminoácidos à cadeia.",
-      "Está incorreta: o pH do estômago não inverte a configuração dos aminoácidos."
+      "Está incorreta: com muito H<sup>+</sup> no meio, o –NH<sub>3</sub><sup>+</sup> mantém o seu H<sup>+</sup>.",
+      "Está incorreta: o pH altera a carga dos grupos ácidos e básicos.",
+      "Está incorreta: a descida do pH muda as cargas, mas não cria uma ligação covalente."
     ],
-    "nursingApplication": "O ácido do estômago desnatura as proteínas dos alimentos, o que facilita a ação da pepsina."
+    "nursingApplication": "Este é um dos motivos pelos quais a acidose grave prejudica o funcionamento de proteínas do organismo."
   },
   {
     "id": 12143,
     "topicId": 12,
-    "question": "Porque é que a manteiga (rica em gordura saturada) é sólida e o azeite (rico em gordura insaturada cis) é líquido à temperatura ambiente?",
+    "question": "Qual destas ligações NÃO é uma interação fraca (não covalente)?",
     "options": [
-      "As cadeias retas têm mais pontes de hidrogénio.",
-      "As cadeias retas encostam-se melhor umas às outras.",
-      "As cadeias dobradas têm mais ligações iónicas.",
-      "As cadeias dobradas encaixam melhor umas nas outras."
+      "A ponte de hidrogénio na água",
+      "A ligação C–C do etano",
+      "A ponte salina entre Asp e Lys",
+      "As forças de London entre alcanos"
     ],
     "correctIndex": 1,
-    "explanation": "As cadeias saturadas são direitas e ficam muito próximas, com muitas interações de van der Waals. A ligação dupla cis cria uma dobra que as afasta, e a gordura funde a temperatura mais baixa.",
+    "explanation": "A ligação C–C é covalente, com cerca de 350 kJ/mol. As interações não covalentes são muito mais fracas e reversíveis.",
     "distractorAnalysis": [
-      "Está incorreta: as cadeias de carbono não formam pontes de hidrogénio entre si.",
-      "Está incorreta: as cadeias de carbono não têm carga.",
-      "Está incorreta: a dobra afasta as cadeias e enfraquece as interações entre elas."
+      "Está incorreta: a ponte de hidrogénio é uma interação fraca, com cerca de 10 a 30 kJ/mol.",
+      "Está incorreta: a ponte salina é uma interação iónica, não covalente.",
+      "Está incorreta: as forças de London são as mais fracas, com cerca de 0,4 a 4 kJ/mol."
     ],
-    "nursingApplication": "A Direção-Geral da Saúde recomenda dar preferência ao azeite, que ajuda a reduzir a ingestão de gordura saturada."
+    "nursingApplication": "Muitos fármacos ligam-se ao recetor por interações fracas e reversíveis, por isso o efeito passa com o tempo."
   },
   {
     "id": 12144,
@@ -2877,7 +2857,7 @@ const BQ_TOPIC_2_QUESTIONS = [
     "correctIndex": 3,
     "explanation": "O C=O é polar: o O fica δ– e o C fica δ+. A parte negativa de uma molécula atrai a parte positiva da outra. É uma das interações de van der Waals.",
     "distractorAnalysis": [
-      "Está incorreta: falta um H ligado a O, N ou F.",
+      "Está incorreta: falta um H ligado a O ou N.",
       "Está incorreta: as cargas do C=O são parciais, e não inteiras.",
       "Está incorreta: as duas moléculas não partilham eletrões."
     ],
@@ -2886,21 +2866,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12149,
     "topicId": 12,
-    "question": "A albumina transporta no sangue fármacos pouco solúveis, como a varfarina. Que propriedade da albumina o permite?",
+    "question": "Numa proteína dissolvida em água, onde fica a maioria das cadeias laterais apolares?",
     "options": [
-      "Tem bolsas hidrofóbicas onde o fármaco encaixa.",
-      "Tem ligações covalentes com cada fármaco.",
-      "Tem uma bicamada de fosfolípidos à sua volta.",
-      "Tem apenas grupos polares em toda a molécula."
+      "No interior, afastadas da água",
+      "À superfície, em contacto com a água",
+      "À superfície, ligadas a iões",
+      "Fora da proteína, dissolvidas na água"
     ],
     "correctIndex": 0,
-    "explanation": "A superfície da albumina é polar e mantém-na dissolvida. No interior tem bolsas apolares, onde as moléculas pouco solúveis se ligam por interações fracas.",
+    "explanation": "As cadeias laterais apolares são hidrofóbicas e juntam-se no interior da proteína, longe da água. Formam o núcleo hidrofóbico.",
     "distractorAnalysis": [
-      "Está incorreta: a ligação é reversível: o fármaco solta-se à medida que a parte livre é usada.",
-      "Está incorreta: a albumina é uma proteína, e não uma partícula com membrana.",
-      "Está incorreta: se só tivesse grupos polares, não fixava bem moléculas apolares."
+      "Está incorreta: à superfície ficam sobretudo as cadeias polares e com carga.",
+      "Está incorreta: as cadeias apolares não têm carga e não se ligam a iões.",
+      "Está incorreta: as cadeias laterais fazem parte da proteína e não se separam dela."
     ],
-    "nursingApplication": "Só a parte livre do fármaco tem efeito. Com a albumina baixa, a mesma dose pode ter um efeito mais forte, o que exige mais vigilância."
+    "nursingApplication": "O calor pode desfazer esta organização das proteínas, por isso a insulina deve ser guardada à temperatura indicada."
   },
   {
     "id": 12150,
@@ -2908,18 +2888,18 @@ const BQ_TOPIC_2_QUESTIONS = [
     "question": "Um estudante diz: «As interações fracas não são importantes para a vida.» Que exemplo o contradiz melhor?",
     "options": [
       "A ligação C–C mantém-se estável a 37 °C no corpo.",
-      "As duas cadeias do ADN separam-se para serem copiadas.",
+      "As pontes de hidrogénio unem as duas cadeias do ADN.",
       "A glicose tem seis átomos de carbono ligados em cadeia.",
-      "O sal de cozinha seco é um sólido duro e quebradiço."
+      "Os átomos da água estão unidos por ligações O–H."
     ],
     "correctIndex": 1,
-    "explanation": "As cadeias do ADN estão unidas por interações fracas. São estáveis em conjunto, mas podem abrir-se sem destruir a molécula, o que permite copiar a informação genética.",
+    "explanation": "O ADN guarda a informação genética, e as suas duas cadeias estão unidas por pontes de hidrogénio. Cada uma é fraca, mas muitas em conjunto mantêm a dupla hélice e permitem separar as cadeias quando é preciso.",
     "distractorAnalysis": [
       "Está incorreta: este exemplo mostra a força de uma ligação covalente.",
       "Está incorreta: os carbonos da glicose estão unidos por ligações covalentes.",
-      "Está incorreta: num cristal seco, as ligações iónicas são fortes; não é um exemplo de interação fraca nas células."
+      "Está incorreta: a ligação O–H dentro da molécula de água é covalente, e não uma interação fraca."
     ],
-    "nursingApplication": "Alguns antivirais, como o aciclovir, atuam nesta fase: impedem o vírus do herpes de copiar o seu ADN."
+    "nursingApplication": "Alguns antivirais, como o aciclovir, impedem o vírus do herpes de copiar o seu ADN, processo em que as duas cadeias têm de se separar."
   },
   {
     "id": 12151,
@@ -2951,7 +2931,7 @@ const BQ_TOPIC_2_QUESTIONS = [
       "Nenhum, porque é o solvente"
     ],
     "correctIndex": 2,
-    "explanation": "A água cede um H<sup>+</sup> ao amoníaco e transforma-se em OH<sup>−</sup>. Com o HCl, faz o contrário: recebe H<sup>+</sup> e forma H<sub>3</sub>O<sup>+</sup>. Por isso se diz que é anfotérica.",
+    "explanation": "A água cede um H<sup>+</sup> ao amoníaco e transforma-se em OH<sup>−</sup>. Com o HCl, faz o contrário: recebe H<sup>+</sup> e forma H<sub>3</sub>O<sup>+</sup>. Pode, por isso, atuar como ácido ou como base.",
     "distractorAnalysis": [
       "Está incorreta: quem cede H<sup>+</sup> é o ácido; a base recebe-o.",
       "Está incorreta: nesta reação, quem recebe o H<sup>+</sup> é o NH<sub>3</sub>; a água fica OH<sup>−</sup>.",
@@ -3019,21 +2999,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12156,
     "topicId": 12,
-    "question": "O ácido A tem pKa = 3 e o ácido B tem pKa = 5. O que se conclui?",
+    "question": "O HCl é um ácido forte. O que se conclui sobre a sua base conjugada, o Cl<sup>−</sup>?",
     "options": [
-      "O A é 100 vezes mais forte do que o B.",
-      "O B é 100 vezes mais forte do que o A.",
-      "O A é 2 vezes mais forte do que o B.",
-      "O B é 2 vezes mais forte do que o A."
+      "É uma base muito fraca.",
+      "É uma base forte.",
+      "É um ácido fraco.",
+      "É um tampão do sangue."
     ],
     "correctIndex": 0,
-    "explanation": "pKa = −log K<sub>a</sub>. Cada unidade de pKa corresponde a uma diferença de 10 vezes em K<sub>a</sub>. Duas unidades correspondem a 100 vezes.",
+    "explanation": "Quanto mais forte é o ácido, mais fraca é a sua base conjugada. Como o HCl é forte, o Cl<sup>−</sup> quase não capta H<sup>+</sup>.",
     "distractorAnalysis": [
-      "Está incorreta: quanto maior o pKa, mais fraco é o ácido.",
-      "Está incorreta: a escala é logarítmica: 2 unidades correspondem a 10<sup>2</sup>.",
-      "Está incorreta: o ácido mais forte é o de menor pKa, e a diferença é de 100 vezes."
+      "Está incorreta: uma base conjugada forte corresponde a um ácido muito fraco.",
+      "Está incorreta: o Cl<sup>−</sup> não tem H<sup>+</sup> para ceder, por isso não é um ácido.",
+      "Está incorreta: os tampões são formados por um ácido fraco e pela sua base conjugada."
     ],
-    "nursingApplication": "O pKa ajuda a prever onde um fármaco é absorvido: a parte sem carga atravessa melhor as membranas."
+    "nursingApplication": "O Cl<sup>−</sup> do soro fisiológico é uma base tão fraca que não capta H<sup>+</sup> de forma relevante."
   },
   {
     "id": 12157,
@@ -3232,14 +3212,14 @@ const BQ_TOPIC_2_QUESTIONS = [
       "Suco gástrico",
       "Sangue arterial",
       "Suco pancreático",
-      "Urina"
+      "Líquido na superfície da pele"
     ],
     "correctIndex": 0,
-    "explanation": "O estômago em jejum tem pH entre 1,5 e 3,5, por causa do HCl. É esta acidez que ativa a pepsina e destrói muitos microrganismos.",
+    "explanation": "O suco gástrico tem pH entre 1,5 e 3,5, por causa do HCl. É o mais ácido destes líquidos.",
     "distractorAnalysis": [
       "Está incorreta: o pH é de 7,35 a 7,45, ligeiramente básico.",
-      "Está incorreta: é rico em bicarbonato e tem pH próximo de 8.",
-      "Está incorreta: o pH varia entre 4,5 e 8, acima do pH do estômago em jejum."
+      "Está incorreta: tem pH próximo de 8, por isso é básico.",
+      "Está incorreta: tem pH de cerca de 5,5, ácido, mas menos do que o suco gástrico."
     ],
     "nursingApplication": "Os vómitos repetidos fazem perder este ácido e podem provocar alcalose, além de desidratação."
   },
@@ -3265,21 +3245,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12167,
     "topicId": 12,
-    "question": "A pele saudável tem pH de cerca de 5 a 5,5. Que vantagem tem esta acidez?",
+    "question": "A pele tem pH 5,5 e o sangue tem pH 7,4. Como se classificam?",
     "options": [
-      "Facilita o crescimento de todas as bactérias.",
-      "Neutraliza os ácidos que existem no sangue.",
-      "Dissolve a camada de gordura que cobre a pele.",
-      "Dificulta o crescimento de muitas bactérias."
+      "São os dois ácidos.",
+      "São os dois ligeiramente básicos.",
+      "A pele é básica e o sangue é ácido.",
+      "A pele é ácida e o sangue é ligeiramente básico."
     ],
     "correctIndex": 3,
-    "explanation": "O «manto ácido» da pele dificulta a multiplicação de vários microrganismos e ajuda as enzimas que mantêm a barreira da pele.",
+    "explanation": "Um pH inferior a 7 é ácido e um pH superior a 7 é básico. A pele (5,5) é ácida e o sangue (7,4) é ligeiramente básico.",
     "distractorAnalysis": [
-      "Está incorreta: muitas bactérias que causam doença crescem melhor com pH próximo do neutro.",
-      "Está incorreta: o pH do sangue é regulado pelos tampões, pelos pulmões e pelos rins.",
-      "Está incorreta: a acidez ajuda a manter a barreira da pele, em vez de a dissolver."
+      "Está incorreta: o sangue tem pH superior a 7, por isso não é ácido.",
+      "Está incorreta: a pele tem pH inferior a 7, por isso é ácida.",
+      "Está incorreta: a classificação está trocada."
     ],
-    "nursingApplication": "Na pele em contacto com urina e fezes, o pH sobe e a barreira enfraquece; limpar depressa com um produto de pH próximo do da pele ajuda a protegê-la."
+    "nursingApplication": "Na higiene do utente, preferem-se produtos com pH próximo do da pele, para respeitar a sua acidez natural."
   },
   {
     "id": 12168,
@@ -3373,21 +3353,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12172,
     "topicId": 12,
-    "question": "Uma pessoa entorna um produto muito ácido na mão. Porque não se deve tentar neutralizá-lo com uma base forte?",
+    "question": "Qual destas substâncias é uma base forte?",
     "options": [
-      "A reação liberta calor e a base também queima.",
-      "A reação absorve calor e a pele congela.",
-      "A reação aumenta a força do ácido na pele.",
-      "A reação não ocorre fora de um laboratório."
+      "Hidróxido de sódio (NaOH)",
+      "Amoníaco (NH<sub>3</sub>)",
+      "Ião bicarbonato (HCO<sub>3</sub><sup>−</sup>)",
+      "Ácido carbónico (H<sub>2</sub>CO<sub>3</sub>)"
     ],
     "correctIndex": 0,
-    "explanation": "Um ácido e uma base fortes reagem e libertam muito calor, o que agrava a queimadura. Se houver base a mais, também ela lesa a pele.",
+    "explanation": "O NaOH dissocia-se por completo na água e liberta OH<sup>−</sup>. Por isso, é uma base forte, tal como o KOH.",
     "distractorAnalysis": [
-      "Está incorreta: a neutralização liberta calor, não o absorve.",
-      "Está incorreta: a base consome o H<sup>+</sup>; o perigo está no calor e na própria base.",
-      "Está incorreta: a neutralização ocorre em qualquer lugar onde os dois se encontrem."
+      "Está incorreta: o amoníaco é uma base fraca: só uma parte capta H<sup>+</sup> da água.",
+      "Está incorreta: o bicarbonato é uma base fraca, que faz parte de um tampão do sangue.",
+      "Está incorreta: o ácido carbónico é um ácido fraco, e não uma base."
     ],
-    "nursingApplication": "O primeiro cuidado na maioria das queimaduras químicas é retirar a roupa contaminada e lavar com água corrente abundante, durante bastante tempo."
+    "nursingApplication": "O hidróxido de sódio existe em desentupidores e desengordurantes, e a sua ingestão acidental provoca queimaduras graves."
   },
   {
     "id": 12173,
@@ -3430,84 +3410,78 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12175,
     "topicId": 12,
-    "question": "Em que condições um tampão funciona melhor?",
+    "question": "Junta-se um pouco de OH<sup>−</sup> a uma solução tampão com HA e A<sup>−</sup>. O que acontece?",
     "options": [
-      "Quando o pH está muito acima do seu pKa",
-      "Quando o pH está próximo do seu pKa",
-      "Quando o pH está muito abaixo do seu pKa",
-      "Quando o tampão está muito diluído"
+      "O A<sup>−</sup> capta OH<sup>−</sup> e forma-se HA.",
+      "O HA cede H<sup>+</sup> ao OH<sup>−</sup> e forma-se água.",
+      "O HA capta OH<sup>−</sup> e o pH sobe muito.",
+      "O A<sup>−</sup> cede H<sup>+</sup> e o pH desce muito."
     ],
     "correctIndex": 1,
-    "explanation": "Perto do pKa, há quantidades parecidas do ácido e da base conjugada. O tampão consegue responder nos dois sentidos.",
+    "explanation": "O ácido fraco neutraliza a base: HA + OH<sup>−</sup> → A<sup>−</sup> + H<sub>2</sub>O. Assim, o pH quase não muda.",
     "distractorAnalysis": [
-      "Está incorreta: quase só existe a forma básica, e falta ácido para ceder H<sup>+</sup>.",
-      "Está incorreta: quase só existe a forma ácida, e falta base para captar H<sup>+</sup>.",
-      "Está incorreta: quanto menor a concentração, menos H<sup>+</sup> consegue captar ou ceder."
+      "Está incorreta: o A<sup>−</sup> é uma base: capta H<sup>+</sup>, e não OH<sup>−</sup>.",
+      "Está incorreta: o HA cede H<sup>+</sup>, em vez de captar OH<sup>−</sup>, e o pH varia pouco.",
+      "Está incorreta: o A<sup>−</sup> não tem H<sup>+</sup> para ceder; quem o cede é o HA."
     ],
-    "nursingApplication": "O tampão fosfato (pKa ≈ 6,8) é, por isso, eficaz dentro das células e na urina."
+    "nursingApplication": "Os tampões do sangue ajudam a manter o pH entre 7,35 e 7,45 quando o organismo produz ácidos ou bases."
   },
   {
     "id": 12176,
     "topicId": 12,
-    "question": "O tampão bicarbonato tem pKa de cerca de 6,1, longe de 7,4. Porque é, mesmo assim, tão importante no sangue?",
+    "question": "Que órgãos regulam o tampão bicarbonato e de que forma?",
     "options": [
-      "Os pulmões e os rins ajustam os seus componentes.",
-      "O seu pKa passa a 7,4 quando entra no sangue.",
-      "O bicarbonato é um ácido forte e abundante.",
-      "As proteínas do sangue não têm efeito tampão."
+      "Os pulmões regulam o CO<sub>2</sub> e os rins o HCO<sub>3</sub><sup>−</sup>.",
+      "Os pulmões regulam o HCO<sub>3</sub><sup>−</sup> e os rins o CO<sub>2</sub>.",
+      "O fígado regula o CO<sub>2</sub> e o coração o HCO<sub>3</sub><sup>−</sup>.",
+      "O estômago regula o CO<sub>2</sub> e a pele o HCO<sub>3</sub><sup>−</sup>."
     ],
     "correctIndex": 0,
-    "explanation": "Os pulmões eliminam CO<sub>2</sub> e os rins regulam o HCO<sub>3</sub><sup>−</sup>. Como os dois componentes são renovados e o bicarbonato é abundante, o sistema é muito eficaz.",
+    "explanation": "Os pulmões eliminam ou retêm CO<sub>2</sub> em minutos. Os rins regulam o HCO<sub>3</sub><sup>−</sup> e a eliminação de H<sup>+</sup> em horas a dias.",
     "distractorAnalysis": [
-      "Está incorreta: o pKa mantém-se em cerca de 6,1 no plasma.",
-      "Está incorreta: o HCO<sub>3</sub><sup>−</sup> atua como base no sangue; não é um ácido forte.",
-      "Está incorreta: têm: a hemoglobina, por exemplo, é um tampão importante."
+      "Está incorreta: as funções estão trocadas.",
+      "Está incorreta: o CO<sub>2</sub> é eliminado pelos pulmões e o HCO<sub>3</sub><sup>−</sup> é regulado pelos rins.",
+      "Está incorreta: o estômago e a pele não são os órgãos que regulam este tampão."
     ],
-    "nursingApplication": "É por isto que a gasometria mede a PaCO<sub>2</sub> e o HCO<sub>3</sub><sup>−</sup>: um reflete o trabalho dos pulmões e o outro o dos rins."
+    "nursingApplication": "Por isso, um utente com doença pulmonar ou renal grave tem maior risco de alterações do pH do sangue."
   },
   {
     "id": 12177,
     "topicId": 12,
-    "question": "No sangue normal, qual é a proporção aproximada entre HCO<sub>3</sub><sup>−</sup> e ácido carbónico (com o CO<sub>2</sub> dissolvido)?",
+    "question": "Além do bicarbonato, que outros tampões existem no sangue?",
     "options": [
-      "1 para 1",
-      "1 para 20",
-      "20 para 1",
-      "2 para 1"
+      "A glicose e o colesterol",
+      "O sódio e o cloro",
+      "As proteínas e o fosfato",
+      "A ureia e o oxigénio"
     ],
     "correctIndex": 2,
-    "explanation": "Com HCO<sub>3</sub><sup>−</sup> de 24 mmol/L e CO<sub>2</sub> dissolvido de 1,2 mmol/L, a razão é 20. É esta razão que fixa o pH em cerca de 7,4.",
-    "solution": [
-      "Dados: [HCO<sub>3</sub><sup>−</sup>] = 24 mmol/L; [CO<sub>2</sub> dissolvido] = 1,2 mmol/L",
-      "Fórmula: razão = [HCO<sub>3</sub><sup>−</sup>] / [CO<sub>2</sub>]",
-      "Substituição: 24 / 1,2",
-      "Resultado: 20 para 1"
-    ],
+    "explanation": "As proteínas, como a hemoglobina, e o fosfato também captam e cedem H<sup>+</sup>. Juntamente com o bicarbonato, mantêm o pH do sangue estável.",
     "distractorAnalysis": [
-      "Está incorreta: só acontece quando o pH é igual ao pKa (6,1), um valor incompatível com a vida.",
-      "Está incorreta: está trocado: há muito mais bicarbonato do que ácido.",
-      "Está incorreta: com esta proporção, o pH seria de cerca de 6,4."
+      "Está incorreta: não são pares ácido fraco/base conjugada e não estabilizam o pH.",
+      "Está incorreta: estes iões quase não captam nem cedem H<sup>+</sup>.",
+      "Está incorreta: nenhum dos dois funciona como tampão do sangue."
     ],
-    "nursingApplication": "Se os dois valores mudarem na mesma proporção, o pH fica quase normal: é o que o corpo procura ao compensar."
+    "nursingApplication": "Num utente com hemoglobina muito baixa, também diminui a capacidade do sangue para captar H<sup>+</sup>."
   },
   {
     "id": 12178,
     "topicId": 12,
-    "question": "Que função tem a anidrase carbónica dos glóbulos vermelhos?",
+    "question": "Pela reação CO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> ⇌ H<sup>+</sup> + HCO<sub>3</sub><sup>−</sup>, o que acontece quando aumenta o CO<sub>2</sub> no sangue?",
     "options": [
-      "Transporta o oxigénio até aos tecidos.",
-      "Quebra o bicarbonato em carbono e oxigénio.",
-      "Impede a saída de CO<sub>2</sub> pelos pulmões.",
-      "Acelera a reação entre CO<sub>2</sub> e água."
+      "Forma-se menos H<sup>+</sup> e o pH sobe.",
+      "Forma-se menos H<sup>+</sup> e o pH desce.",
+      "Forma-se mais H<sup>+</sup> e o pH sobe.",
+      "Forma-se mais H<sup>+</sup> e o pH desce."
     ],
     "correctIndex": 3,
-    "explanation": "A enzima acelera muito a reação CO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub>, nos dois sentidos. O H<sub>2</sub>CO<sub>3</sub> dá depois HCO<sub>3</sub><sup>−</sup> e H<sup>+</sup>.",
+    "explanation": "Mais CO<sub>2</sub> desloca o equilíbrio para a direita. Forma-se mais ácido carbónico, que liberta H<sup>+</sup>, e o pH desce.",
     "distractorAnalysis": [
-      "Está incorreta: essa função é da hemoglobina.",
-      "Está incorreta: a enzima não separa os átomos; interliga CO<sub>2</sub>, água e HCO<sub>3</sub><sup>−</sup>.",
-      "Está incorreta: pelo contrário, nos pulmões ajuda a formar CO<sub>2</sub>, que é expirado."
+      "Está incorreta: mais CO<sub>2</sub> leva à formação de mais H<sup>+</sup>, e não de menos.",
+      "Está incorreta: com menos H<sup>+</sup>, o pH subiria.",
+      "Está incorreta: forma-se mais H<sup>+</sup>, mas isso faz descer o pH."
     ],
-    "nursingApplication": "A acetazolamida, usada no glaucoma e no mal de altitude, inibe esta enzima e faz aumentar a perda de bicarbonato na urina."
+    "nursingApplication": "Um utente que respira pouco, por exemplo por efeito de opioides, retém CO<sub>2</sub> e pode ficar em acidose respiratória."
   },
   {
     "id": 12179,
@@ -3607,7 +3581,7 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12184,
     "topicId": 12,
-    "question": "Na respiração de Kussmaul, profunda e rápida, da cetoacidose diabética, o que está o corpo a tentar fazer?",
+    "question": "Um utente com cetoacidose diabética respira de forma rápida e profunda. O que está o corpo a tentar fazer?",
     "options": [
       "Eliminar CO<sub>2</sub> para descer o pH",
       "Eliminar CO<sub>2</sub> para subir o pH",
@@ -3626,21 +3600,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12185,
     "topicId": 12,
-    "question": "Vómitos intensos e prolongados provocam, em geral, que alteração?",
+    "question": "Como estão o pH e o HCO<sub>3</sub><sup>−</sup> do sangue na alcalose metabólica?",
     "options": [
-      "Acidose metabólica",
-      "Alcalose respiratória",
-      "Alcalose metabólica",
-      "Acidose respiratória"
+      "O pH e o HCO<sub>3</sub><sup>−</sup> estão baixos.",
+      "O pH está alto e o HCO<sub>3</sub><sup>−</sup> está baixo.",
+      "O pH e o HCO<sub>3</sub><sup>−</sup> estão altos.",
+      "O pH está baixo e o HCO<sub>3</sub><sup>−</sup> está alto."
     ],
     "correctIndex": 2,
-    "explanation": "Com os vómitos, perde-se HCl do estômago. Fica menos H<sup>+</sup> e mais HCO<sub>3</sub><sup>−</sup> no sangue, e o pH sobe.",
+    "explanation": "Na alcalose, o pH é superior a 7,45. Quando a causa é metabólica, o HCO<sub>3</sub><sup>−</sup> está elevado, acima de 26 mmol/L.",
     "distractorAnalysis": [
-      "Está incorreta: é a alteração típica da diarreia, em que se perde bicarbonato.",
-      "Está incorreta: esta resulta de respirar em excesso, e não de perder ácido gástrico.",
-      "Está incorreta: esta resulta de respirar pouco e reter CO<sub>2</sub>."
+      "Está incorreta: estes valores correspondem à acidose metabólica.",
+      "Está incorreta: com HCO<sub>3</sub><sup>−</sup> baixo, a causa da alcalose não é metabólica.",
+      "Está incorreta: o pH baixo indica acidose, e não alcalose."
     ],
-    "nursingApplication": "Perde-se também potássio, sobretudo pela urina; por isso se vigiam os eletrólitos e o ritmo cardíaco."
+    "nursingApplication": "Os vómitos repetidos fazem perder o ácido do estômago e podem causar alcalose metabólica, por isso vigia-se a gasometria."
   },
   {
     "id": 12186,
@@ -3759,21 +3733,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12192,
     "topicId": 12,
-    "question": "Qual destas estruturas é um complexo de ARN e proteínas, sem membrana?",
+    "question": "Os ribossomas e os cromossomas são exemplos de que nível de organização?",
     "options": [
-      "Mitocôndria",
-      "Ribossoma",
-      "Lisossoma",
-      "Núcleo"
+      "Monómeros",
+      "Complexos supramoleculares",
+      "Precursores inorgânicos",
+      "Tecidos"
     ],
     "correctIndex": 1,
-    "explanation": "O ribossoma junta ARN ribossómico e proteínas. É onde se fabricam as proteínas da célula.",
+    "explanation": "Um complexo supramolecular é formado por várias macromoléculas associadas, em grande parte por interações não covalentes. São exemplos os ribossomas, os cromossomas e as membranas.",
     "distractorAnalysis": [
-      "Está incorreta: é um organelo com duas membranas.",
-      "Está incorreta: é um organelo rodeado por uma membrana, com enzimas digestivas.",
-      "Está incorreta: é um organelo com um invólucro de duas membranas."
+      "Está incorreta: os monómeros são moléculas pequenas, como os aminoácidos.",
+      "Está incorreta: os precursores são moléculas simples, como H<sub>2</sub>O, CO<sub>2</sub> e NH<sub>3</sub>.",
+      "Está incorreta: os tecidos são formados por células, um nível acima destes complexos."
     ],
-    "nursingApplication": "Alguns antibióticos, como a azitromicina e a gentamicina, atuam nos ribossomas das bactérias, que são diferentes dos nossos."
+    "nursingApplication": "Alguns antibióticos atuam nos ribossomas das bactérias e impedem-nas de produzir proteínas."
   },
   {
     "id": 12193,
@@ -3835,21 +3809,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12196,
     "topicId": 12,
-    "question": "Além do núcleo, que organelo das células humanas tem ADN próprio?",
+    "question": "Que organelo contém os cromossomas, formados por ADN e proteínas?",
     "options": [
-      "O ribossoma",
       "A mitocôndria",
-      "O complexo de Golgi",
-      "O lisossoma"
+      "O núcleo",
+      "O ribossoma",
+      "A membrana celular"
     ],
     "correctIndex": 1,
-    "explanation": "A mitocôndria tem uma pequena molécula de ADN circular, herdada em regra da mãe. Nas plantas, os cloroplastos também têm ADN próprio.",
+    "explanation": "O núcleo contém os cromossomas, onde se encontra o ADN com a informação genética da célula.",
     "distractorAnalysis": [
-      "Está incorreta: tem ARN e proteínas, mas não tem ADN.",
-      "Está incorreta: modifica e distribui proteínas; não tem ADN.",
-      "Está incorreta: digere materiais da célula; não tem ADN."
+      "Está incorreta: a mitocôndria está ligada à produção de energia; os cromossomas da célula estão no núcleo.",
+      "Está incorreta: o ribossoma é um complexo onde se formam as proteínas.",
+      "Está incorreta: a membrana delimita a célula e não contém os cromossomas."
     ],
-    "nursingApplication": "As doenças mitocondriais afetam sobretudo os órgãos que gastam mais energia, como o cérebro, o coração e os músculos."
+    "nursingApplication": "O cariótipo, usado no diagnóstico da trissomia 21, observa os cromossomas do núcleo das células."
   },
   {
     "id": 12197,
@@ -3873,21 +3847,21 @@ const BQ_TOPIC_2_QUESTIONS = [
   {
     "id": 12198,
     "topicId": 12,
-    "question": "Em jejum, que macromolécula do fígado ajuda a manter a glicemia durante as primeiras 12 a 24 horas?",
+    "question": "Que macromolécula serve de reserva de glicose no corpo humano?",
     "options": [
-      "Amido",
-      "ADN",
-      "Celulose",
-      "Glicogénio"
+      "A hemoglobina",
+      "O ADN",
+      "O colesterol",
+      "O glicogénio"
     ],
     "correctIndex": 3,
-    "explanation": "O glicogénio é um polímero de glicose. O fígado degrada-o e liberta glicose para o sangue. À medida que esta reserva diminui, o fígado fabrica cada vez mais glicose a partir de outras moléculas.",
+    "explanation": "O glicogénio é um polissacárido formado por muitas unidades de glicose. O organismo degrada-o quando precisa de glicose.",
     "distractorAnalysis": [
-      "Está incorreta: é a reserva de glicose das plantas; no corpo humano, é apenas digerido.",
-      "Está incorreta: guarda informação genética e não serve de reserva de energia.",
-      "Está incorreta: os seres humanos não têm enzimas para a digerir."
+      "Está incorreta: a hemoglobina é uma proteína de transporte, formada por aminoácidos.",
+      "Está incorreta: o ADN guarda a informação genética e não serve de reserva de energia.",
+      "Está incorreta: o colesterol é um lípido e não é formado por glicose."
     ],
-    "nursingApplication": "O glucagon usado na hipoglicemia grave liberta esta reserva; se o glicogénio estiver esgotado, o efeito é menor."
+    "nursingApplication": "O glucagon usado na hipoglicemia grave faz o fígado libertar glicose a partir desta reserva."
   },
   {
     "id": 12199,
